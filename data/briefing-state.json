@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-11-29T18:23:55.006Z",
+  "generated_at": "2026-11-30T22:59:54.695Z",
   "sourceStates": {
     "fomo": {
       "id": "fomo",
@@ -14,15 +14,15 @@
         "new external freight-risk signals",
         "source titles and links"
       ],
-      "retrievedAt": "2026-11-29T18:23:55.006Z",
+      "retrievedAt": "2026-11-30T22:59:54.695Z",
       "sourceTimestamp": "2026-11-27T15:30:42.000Z",
-      "freshness": "source timestamp 2026-11-27T15:30:42.000Z; checked 2026-11-29T18:23:55.006Z",
+      "freshness": "source timestamp 2026-11-27T15:30:42.000Z; checked 2026-11-30T22:59:54.695Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
       ],
       "origin": "GitHub raw snapshot",
-      "recordCount": 1405,
-      "fingerprint": "cf427a2b35800fcfe557b5e2bfcf71765a56b68bc19a72cc60bcc308919bb0df",
+      "recordCount": 1410,
+      "fingerprint": "74bfe273b75ad7dad1a8690d22d69502329276f2a333eee7da78aa03a7b507fd",
       "records": {
         "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGQTJVX2Uxajk1OU95QjlCanZtR01rZ0k4T0k1SDdNTDBlM3B6d3RLMVpXc056eTlkOFJOYWtkMktmdzFTbnJ6X1RtYi04Ymo3SVZTZFRmcw?oc=5": "6d0448978fb26ed82decc3444796019c52412248179b5157ba609a0101b0cf0c",
         "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMWd5SUtZcC1BUmVvdkxPU1BPdWJDWUpNMGpua3pKMDl5ZFhJZkJSaVNacWhIUktHVjhVajdNQ3RWTGFJSFZ1Y0lfM0Z6RmxoYW9yOTBfSmZ4OV8xbVZaZ21yZ25jN1A5UUN5djBTV3d3aTJpdUVVTHRSNEJvVzBRcg?oc=5": "64eb9fbfbd598648f99d5c973780aab2529733f101fb5135c16d681da833bb5b",
@@ -1428,7 +1428,12 @@
         "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXlXeDhLQnU2RmpkR2I1ZlhMeDdQanNWZFVhN1gwRFdwdU4zNnlkTnA3dXY2aHBMaEw2a2RWOWJMVDZabkY4MUxGZWhJUGNoQnp2UnRFSk5lU1BMaE9lbTFtQUtmOUNGanBUV3dHVERVWTRYb3JQRDBZaHk0MGhOSEN5LWhyRmo5SFdwRnJDUEZrdGFLNkdLelZvOFF1RVNZLWUxOTZR?oc=5": "41e311f62f77f7257bcf3b1f3d5841a50e7d6fa2ff1b6386c65fd172c1507e6f",
         "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSTdQbk8zMXpQMUJ3eEVqWTlHVU1LMWRPcy1OUU1MaTNQNENyZVFBbTZHc0VNRUhDM016S3Y1ZEtDbW9sX0tJdy1BV0JETjhFM191VlZMTmIxbjRSQnRCVlR5YUZrRTg5R0pwZG1VWnpuckcyZm5FZTU4WGtVZWlyZkdhX1BTV0NPeVVXbWxzdFRZd3RGTmJTM3h3WDFtazRtbUZNa1pHaUVVTTNxc1lZcGhZSWI?oc=5": "613ce551324179d672759fcaea9d54bf3c7902e8f8cdf580d1c79ef4e8fc3017",
         "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcFAzd3BPbGpxTlVOZ3ZRUkcyRGhiclNUZkpGek1pRk4tZ1VUZy00X2FPMl9JcTE0QmtfQ1ZWeG5kaURaTVYyeTM5cVRVdTRvWG5oaVFzQzItc2R5R09hNU1teFFYQXJ6MEYwSHhXbF9sdnE5VVFmOUo3R0R4cUZZT1lTSGNtZ2pQNUZFeWFLbTVjRjUxVVhhRndTcWFweG42VVJSMlZES1owOVdYaFVpNVk2anpfZWluRmtRdlViWWVvek5QMm9qRFB3?oc=5": "571132a05f59ea328777b3021f82095536aa227cb6e44a98564fc9ccaa148a8e",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlBwTnluTEhMd2NHS2p2Qnd4S2FVclA4LUpFLTF4U2JCWTNDNnkwb2RZX0RMazkzaWlnWmFuQUZEYWl5dzl4RnRzQjF0VUZXbHpTYldoM1dYTHgwY0NwVnFjS19OVEFtek9sbUtsRjBaY3EtUzlVUlQzNEZoLURYTE13SkZ0QURSMFV2dUgwcnFvamxYOUZqNnVIdjZ6dV9Qb284emJROXpPYVZyLXVOT3JNclRpdw?oc=5": "d5d0d24437468fcea4ea700a4c4f3efff879ac725f4834c750bc83397ce56cc0"
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlBwTnluTEhMd2NHS2p2Qnd4S2FVclA4LUpFLTF4U2JCWTNDNnkwb2RZX0RMazkzaWlnWmFuQUZEYWl5dzl4RnRzQjF0VUZXbHpTYldoM1dYTHgwY0NwVnFjS19OVEFtek9sbUtsRjBaY3EtUzlVUlQzNEZoLURYTE13SkZ0QURSMFV2dUgwcnFvamxYOUZqNnVIdjZ6dV9Qb284emJROXpPYVZyLXVOT3JNclRpdw?oc=5": "d5d0d24437468fcea4ea700a4c4f3efff879ac725f4834c750bc83397ce56cc0",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHpOOUpST1ZBSXAxMnNOeVV4YU51eTk3dkNYckJlWVRaZFhJYVJGOVVGT1loUWlFb0FmQW92TTRRV2xYdENPR1djc1dLQkJZRERZYVNrWFo4LXZFYVZzSFl5WXRPT3NERW9zdm5UMVgxWjd0MjFlejVwMUZpTHJsN0JmM21xOG1CSllHd0oyY01jVmxua2E2UXg4Z1RmQ1Axc3EyM01mMA?oc=5": "6c4c95637b92a0114f3e7cbefba4e04121856df8a2073d5913e098017eba9f88",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yMTdkYXVNVVNaSFA5R3RPLV9ZemJZUFplaWotalBXa0Z6NUtlTTBhM2xrSEVPWGJ3ZUtSMllJSFdEbi1TRmNuRnRKbERhaDdyUzhyUUcwTXZFRXJubERaaUhRTnpCVEFwbjVQMA?oc=5": "0bf66a34d33317bce78b01509136959114b9194e5f1db99fc04cf1567ba433bf",
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSVN0eVhETFllS3JNY0NwQThhTHRqWERMVzVCc0I5d0MySEsxdzFQVWF0YW5GYW9CWG1iaVZCQjNZbUxsRWUwWnpZeWcxa1JKMUt6YzdhVTFURS01M2xybllEVXRzRHd2MjM3NFk3QVZwRGIyZlJaZENkUjZGa0VhUEhJdVlqTGU1d09oSTVxMHVJcEhqOGIxbVMtZ1QzaktuczhrRURMWGxvRUtTcW1sbmJhOENwaldZS2h4SEYtc3pHcFRFd2hZWTFiLTRhYnRmRjBySE5EOXBLcnRwd1Q1alIxVG04V3k4eHZzbVZ1Yi3SAfYBQVVfeXFMUGk1N0xkWGdlNFpNNVFJb3BmcjlEXzAtSkVxMlAtUHo3V2FRNVBsZXFvd2hfcXRXby0tdUVWZVdYS3pRcTdDWmZ3a2lHLW1fMnRpTV9kR1RidDFrMFRIVDE0RHd0ZHRsZGRwTEtRX1dqTll5VFdNOWhfZndlMVdEZFRNa1g1TXFVZTIzZGNkbXhyWFh5b0xxXzd0cWNFSklBaWdjcWwyN2VQWjFmRHEza01EOTNtQkJnQUJrM2FuYThZbnZacS1qRm1xR1ZVb2YxQVNtc0tKaExtUTZfTWl5ZG1QS3Q5OXJmRHUyQXE1WWMyRmhVNlVn?oc=5": "28a4b5a1df7690c9210ff7e61be788c3968584152ebfce39e81510d708622fd0",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajl2NWpsME9GMThiSmU0WENXdFlUTDFrVWVYQWxZUTZnZE9OMmFYTWRyVzV4WnFZUUNxeWh6WWhwa1Q1TDRMRUh2S0xXN0Y1YmYwWWV5Tmk1QTF3dC1YRFFsWVVzNnliV2ExYlpCM1QwUTNiMHllYmRVT0RZZnRMS3Y3OWJIMTV1djhvR0FhQmxfSjJQdGpDZDB2NHBZWVVQSnFMaQ?oc=5": "af9126b3b35e89f2d7180a4259d824a52dd2147dbee937a9511babac1746257c",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1N0TVRIU2k2T3l6VDdMZWNzdzV3c29JT28waHVoV2xEa2JUd0hmMDdqLWNwcHFleDZ3dTQxVmx6N1V3NXgyWDBKbEo5dDlCX1FVUjlQU3lrQkVfclM5bi04VnY4eW02ZDdfZFYwb2xPTWtNVktQaWpFRDJkanRzUTZWTW1sa3FCOTFidTBrc2ZNa3pBSGdWWmJUV0R4Wkl3U0NIaU45X21ydw?oc=5": "1c24a77401c01b7a9ecfb8f91873b855e42ef57e0f977cad59c9884710066ab1"
       },
       "error": null
     },
@@ -1444,17 +1449,17 @@
         "synthetic MO and candidate counts",
         "simulation freshness and state"
       ],
-      "retrievedAt": "2026-11-29T18:23:55.006Z",
-      "sourceTimestamp": "simulation day 69, 06:00:00",
-      "freshness": "source timestamp simulation day 69, 06:00:00; checked 2026-11-29T18:23:55.006Z",
+      "retrievedAt": "2026-11-30T22:59:54.695Z",
+      "sourceTimestamp": "simulation day 70, 06:00:00",
+      "freshness": "source timestamp simulation day 70, 06:00:00; checked 2026-11-30T22:59:54.695Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
       ],
       "origin": "GitHub raw snapshot",
-      "recordCount": 140,
-      "simulationDay": 69,
-      "fingerprint": "006a2fa3c0d36d09ff64b1742b38c1cfd84824cb759bbfde91a6a5e839bb1d71",
+      "recordCount": 145,
+      "simulationDay": 70,
+      "fingerprint": "970e8f312a6e80bdc7e39b4db7aa0299dcfacf23d19e3a0dd59d812a8a0eaa9b",
       "records": {
         "MO-0001": "0feb7d5b5575064bfb3b54504f56dbe31c377f593a989fab72e8962e0bf7f548",
         "MO-0002": "1c57dce81bfef1cfc493e2e6a7b537a4a1c12ef1d29e196d24f1a4bb1a89a4c0",
@@ -1574,8 +1579,12 @@
         "MO-0116": "ba0f38ac78592253793cd58c628d40b26a32a21e81b0f9be16e7f213989cc384",
         "MO-0117": "e74aa9b5946fc3d624b021f0f398c37bffec0b88a8ed0fd29c43b1a9abb53e12",
         "MO-0118": "1c925aef3d568f4a3cd509ed6be9d00035d1a5a40707c9ff8871c2fc8f24a539",
-        "MO-0119": "1a46ccf2f152e10c522001316511ff96bdbf10af124f497afbb1efeaed122f66",
-        "MO-0120": "ad5f3dfb05767fac2edcc642f2421b432cc5de55df686f066dd1835225aff4f4",
+        "MO-0119": "ce38ee8603db4d1d0a5369cc1c0e4c4247050cabce6b368c18aeb74a2b9d3555",
+        "MO-0120": "aa1447f789167189a7bc96f10530f34e8e5123cc8a2590aefa960ccfe05e0c7b",
+        "MO-0121": "2bc2bf1b544ce75c5b3776bee8f439dd32b7094ee53cccfc17581a0aba35294a",
+        "MO-0122": "fa590be3a4d7581e3eb3604bfc04dd702e7bce75f800115336209144d49ea897",
+        "MO-0123": "add6cc70a6d7b2644b9be12caa216728ec9e2b946576ecd34a8fa75da9c3e806",
+        "MO-0124": "b692ee1262793fedce298e49f78f8af031fdba68540222de1a16c3afb388cea3",
         "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED": "315d0ddbe5e150bbabdd5c50a243af93934c253224131d9ff656f01939007e5e",
         "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN+UNEXPECTED_STOP": "d07e41fe4ea1b0fd276782c28adcb60cb1e86d488adf55f69a065087d8023cb4",
         "fraud-watch:CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP": "2f7060f90d7f25327b5711aabe7d9336c4f6e97a3cc82bf08e7bd31bd865e62a",
@@ -1595,7 +1604,8 @@
         "fraud-watch:ACCOUNT_TAKEOVER+DUPLICATE_ASSET_ID": "691b0bdf8e482d313d0d14922fdeda79ea27fdcc21555e77ed9b0a8e2db98e9a",
         "fraud-watch:SEAL_MISMATCH+STAGED_BREAKDOWN+UNEXPECTED_STOP": "e6a2e6b3d95802e9080c1edf4a25ce2f16a6ccbdbea80ce40ec82152c0d4bbc1",
         "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN": "ded88f00a81f42ce9257f334c02969de6664ea84cf62cec995c871c96294c091",
-        "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+GPS_SIGNAL_LOST+MANIFEST_CHANGED": "afc3605b62660cdaf60b38b6d9f534a48dff200351baea8590103d150f25a81b"
+        "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+GPS_SIGNAL_LOST+MANIFEST_CHANGED": "afc3605b62660cdaf60b38b6d9f534a48dff200351baea8590103d150f25a81b",
+        "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH": "0b447851caa63409f5c4d9b27040eca9d121627e6c26770f74c2210f6d1c3a25"
       },
       "error": null
     },
@@ -1611,18 +1621,18 @@
         "synthetic day, incidents and verdicts",
         "carrier-network snapshot"
       ],
-      "retrievedAt": "2026-11-29T18:23:55.006Z",
-      "sourceTimestamp": "2026-11-29T12:09:57.113Z",
-      "freshness": "source timestamp 2026-11-29T12:09:57.113Z; checked 2026-11-29T18:23:55.006Z",
+      "retrievedAt": "2026-11-30T22:59:54.695Z",
+      "sourceTimestamp": "2026-11-30T13:57:11.762Z",
+      "freshness": "source timestamp 2026-11-30T13:57:11.762Z; checked 2026-11-30T22:59:54.695Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 1,
-      "simulationDay": 69,
-      "fingerprint": "38b6822d9876c930aacdf1b2c6986917bb8afbe7443ff43dae99350b92a495c3",
+      "simulationDay": 70,
+      "fingerprint": "c687d5b18ada5a8c1255a7e00aefc987e02da789188f569d78440cda2722d1a6",
       "records": {
-        "snapshot": "ce36db97f26dc1f39568bee35714920e08b79a57e719f80d89f8e80ba754fba5"
+        "snapshot": "3776f333023918e7ee0da8ab8cf4018d7041dac75507a346aaacb59f7a8938ac"
       },
       "error": null
     },
@@ -1667,9 +1677,9 @@
         "synthetic alerts and rings",
         "model and graph metrics"
       ],
-      "retrievedAt": "2026-11-23T21:49:55.136Z",
+      "retrievedAt": "2026-11-30T22:59:54.695Z",
       "sourceTimestamp": null,
-      "freshness": "checked 2026-11-23T21:49:55.136Z",
+      "freshness": "checked 2026-11-30T22:59:54.695Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/alerts.json",
         "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/rings.json",
@@ -1678,9 +1688,9 @@
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 50,
-      "fingerprint": "6700a5114b02b935a704f53d12b86acf0cb781b9dcaf40bd1cfcf76aac1af9ee",
+      "fingerprint": "3ee485ec7981f0aead8e496537f32c338923b5b263045c807a3169d609c4063a",
       "records": {
-        "analysis": "adfd1788e44ceb362bcb5c2e1929cbbcb6c338443c6920be3e83add84c8c8a09"
+        "analysis": "c511273ff7a4c8d37f28c6f4371818024812d1685f922e06ca5eb15031cfac5c"
       },
       "error": null
     },
@@ -1696,17 +1706,17 @@
         "sealed and graded forecast counts",
         "explicit eligibility refusals"
       ],
-      "retrievedAt": "2026-11-23T21:49:55.136Z",
-      "sourceTimestamp": "2026-11-21T11:00:00+0100",
-      "freshness": "source timestamp 2026-11-21T11:00:00+0100; checked 2026-11-23T21:49:55.136Z",
+      "retrievedAt": "2026-11-30T22:59:54.695Z",
+      "sourceTimestamp": "2026-11-28T11:00:00+0100",
+      "freshness": "source timestamp 2026-11-28T11:00:00+0100; checked 2026-11-30T22:59:54.695Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/Forecast-Ledger/main/site/data.json"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 2,
-      "fingerprint": "2bd9171bf6a143f5758eb49a9cedd2ad370e217b56f69cfb9c98c01e624461db",
+      "fingerprint": "681607716deccbefaf0abb6ac6ef36b7cf5029c726996986eb718874b2eeba91",
       "records": {
-        "ledger": "974b5c4ed57b9de5022e08b9edcca7595afa696e10ce0eba2b955d89172e39ab"
+        "ledger": "42e5438749fc14b4e5057c34bbe6ddb69c65c23aa16fe2ca79048c310aeb60db"
       },
       "error": null
     },
@@ -1770,7 +1780,7 @@
   },
   "payload": {
     "schema_version": "1.2",
-    "generatedAt": "2026-11-29T18:23:55.006Z",
+    "generatedAt": "2026-11-30T22:59:54.695Z",
     "headline": "Good morning, Jeevan. 7 source updates are ready.",
     "sources": [
       {
@@ -1785,14 +1795,14 @@
           "new external freight-risk signals",
           "source titles and links"
         ],
-        "retrievedAt": "2026-11-29T18:23:55.006Z",
+        "retrievedAt": "2026-11-30T22:59:54.695Z",
         "sourceTimestamp": "2026-11-27T15:30:42.000Z",
-        "freshness": "source timestamp 2026-11-27T15:30:42.000Z; checked 2026-11-29T18:23:55.006Z",
+        "freshness": "source timestamp 2026-11-27T15:30:42.000Z; checked 2026-11-30T22:59:54.695Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
         ],
         "origin": "GitHub raw snapshot",
-        "recordCount": 1405,
+        "recordCount": 1410,
         "error": null
       },
       {
@@ -1807,16 +1817,16 @@
           "synthetic MO and candidate counts",
           "simulation freshness and state"
         ],
-        "retrievedAt": "2026-11-29T18:23:55.006Z",
-        "sourceTimestamp": "simulation day 69, 06:00:00",
-        "freshness": "source timestamp simulation day 69, 06:00:00; checked 2026-11-29T18:23:55.006Z",
+        "retrievedAt": "2026-11-30T22:59:54.695Z",
+        "sourceTimestamp": "simulation day 70, 06:00:00",
+        "freshness": "source timestamp simulation day 70, 06:00:00; checked 2026-11-30T22:59:54.695Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
         ],
         "origin": "GitHub raw snapshot",
-        "recordCount": 140,
-        "simulationDay": 69,
+        "recordCount": 145,
+        "simulationDay": 70,
         "error": null
       },
       {
@@ -1831,15 +1841,15 @@
           "synthetic day, incidents and verdicts",
           "carrier-network snapshot"
         ],
-        "retrievedAt": "2026-11-29T18:23:55.006Z",
-        "sourceTimestamp": "2026-11-29T12:09:57.113Z",
-        "freshness": "source timestamp 2026-11-29T12:09:57.113Z; checked 2026-11-29T18:23:55.006Z",
+        "retrievedAt": "2026-11-30T22:59:54.695Z",
+        "sourceTimestamp": "2026-11-30T13:57:11.762Z",
+        "freshness": "source timestamp 2026-11-30T13:57:11.762Z; checked 2026-11-30T22:59:54.695Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
         ],
         "origin": "GitHub raw snapshot",
         "recordCount": 1,
-        "simulationDay": 69,
+        "simulationDay": 70,
         "error": null
       },
       {
@@ -1878,9 +1888,9 @@
           "synthetic alerts and rings",
           "model and graph metrics"
         ],
-        "retrievedAt": "2026-11-23T21:49:55.136Z",
+        "retrievedAt": "2026-11-30T22:59:54.695Z",
         "sourceTimestamp": null,
-        "freshness": "checked 2026-11-23T21:49:55.136Z",
+        "freshness": "checked 2026-11-30T22:59:54.695Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/alerts.json",
           "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/rings.json",
@@ -1903,9 +1913,9 @@
           "sealed and graded forecast counts",
           "explicit eligibility refusals"
         ],
-        "retrievedAt": "2026-11-23T21:49:55.136Z",
-        "sourceTimestamp": "2026-11-21T11:00:00+0100",
-        "freshness": "source timestamp 2026-11-21T11:00:00+0100; checked 2026-11-23T21:49:55.136Z",
+        "retrievedAt": "2026-11-30T22:59:54.695Z",
+        "sourceTimestamp": "2026-11-28T11:00:00+0100",
+        "freshness": "source timestamp 2026-11-28T11:00:00+0100; checked 2026-11-30T22:59:54.695Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/Forecast-Ledger/main/site/data.json"
         ],
@@ -1971,9 +1981,9 @@
       {
         "id": "fomo:briefing",
         "sourceProject": "FOMO",
-        "timestamp": "2026-11-29T18:23:55.006Z",
+        "timestamp": "2026-11-30T22:59:54.695Z",
         "title": "New external freight-risk signals",
-        "summary": "9 new and 0 updated external freight-risk reports detected.",
+        "summary": "5 new and 0 updated external freight-risk reports detected.",
         "category": "risk-intelligence",
         "importance": "high",
         "evidenceType": "EXTERNAL_SOURCE",
@@ -1996,27 +2006,113 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
           ],
-          "retrievedAt": "2026-11-29T18:23:55.006Z",
+          "retrievedAt": "2026-11-30T22:59:54.695Z",
           "status": "SNAPSHOT",
           "origin": "GitHub raw snapshot",
           "freshness": "source timestamp 2026-11-27T15:30:42.000Z",
           "changedRecords": [
-            "https://news.google.com/rss/articles/CBMizwFBVV95cUxPczhPaFA5VjFHZ1o2eWZqQ3I0ckdxLVQyOVdOQzVDT3JFaEU5dGdhcWJKdFU4a01NVER6d2YwQWV3U09CU3pxMnlkTzVWeFFSS0Rja3R6eVB0cE1XT0dtSlM2Z3pxWWMyQURHY2ZwSnFoRWhtbWVGX0NVZlMxejlubTBBQ3NUZndxMWZXblJrTnFTV09Td0lkYnFIclBzclQ3dWc0ckJuNGd0QnpPYWg3ME01WnhxOXlCYktaTlVqSjZVbWx6VV9FVW9ucFAzMGM?oc=5",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUFPaC01cUkzM1FFYkczMmxtdG5QdzU3ZU0yQS03Tm5uUDM5OFpleDRYMWhHd1JJanpsTFdETnNQSmQ4U1ctYWo3YkJTQUZPSEpDaFRDTXJvNndsdWN2c0tHUFVkVjJ5cWVHcDFJaHRteVNaTVFsZW1kQlhub09PVHAyd0U4d0R0RUFRM3lfcC1yNXEtb0RIZ2xSeTM1NGlTWU4zUHRMS0VDYzg?oc=5",
-            "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1LLXVWNUhxdjdEY0x6ODZEbERIWUprdEk3c2RGRElTN29ub2VoREtfSFo0d3ZXcllaNVhFTW8zLXJMMW9BLTJ4V1M0Yk9SWnhJZF94eEFnbEowNE16dG1TRTlBUUFua3dJMEt1ampPWUswS0ZJZFlEWE9LZy1MVy1KOTUwVkhfNENyb2hmUnBfalFZdHfSAZsBQVVfeXFMTWpLdDg0Y3BVRXVYRU1nY0prbjFGOURQR1pUUVdDaFVOQWdDRmZFS2JxOGU3U1pKQVpMdkYwS0FGcEZ6LTdFZUhJV25Ma0pjSjZuUlQwVGhSdDZPbVRBT291SXdRYmozMGljTFJiT3dCQl9YNnpwTEJHeURnbGlDSEhhRE0wMHVmbFkwVG16UVlqekV0OXBycmM1b1E?oc=5",
-            "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVJKdHZ6R2dJYzRGa01FcjhocU85ZEx5UERqV2ZVMEgxa0tGYWh2YUVZQ280UWh3VUxSUHNkWW90T0JHVG9YTnBSQjJDTERocTdmVXktemlIVktIMHdWcUFNUWtKUEd5bmVuNERNTnotOVNyR2F1anJoVlFIR3h3TzlsZk1malFCV3ZubzZqQzNMQUYtdjZ4aEdaNEVjRG9QMDJtMnN3?oc=5",
-            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeVNJLVpfeHpWMy10MHdPalhocGR1eXlvX1JmTWVzRmxVNGdHZ2RMWkJqZzJWbVd2X3RiNGZfaklrcjRLOHlMTERSYUNxR21jV0hoM1RWYVNBUi1YZkhTZkoteFNzZ0VnZmMtZGlaakx5ci1JNDNTYzNLX3R0ajliU3dqR1VGbHkxZ0NrU1hvakcxQVNrcGVKRW9aLWF3WThYd19OTXFiOEM0eVJCa0ZqZUpWX3Buci1Y0gG-AUFVX3lxTE0zZS1wWlJaNmhBRGQ4RGw0SWdMNUNrYlFCQVl4MDl6ZU43NndmRjlza3dDOEtmWXlRbXZObjdGSTdBNFZGSFNZaFYyTVpIc29TWk9YSDNhQl9TNGZBSEdMN3VPQjNvMnZ3TVQ4ek4wY090aENwYXpuSnZCZ1MyT1B5RnNtVngtaXVfWGpLSGRiQWRIdDdPR0ptdHdqR041V19QakMzZWpfNTJpVlEzUEM1dkNHdkxsTWdQXzJRcFE?oc=5",
-            "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXlXeDhLQnU2RmpkR2I1ZlhMeDdQanNWZFVhN1gwRFdwdU4zNnlkTnA3dXY2aHBMaEw2a2RWOWJMVDZabkY4MUxGZWhJUGNoQnp2UnRFSk5lU1BMaE9lbTFtQUtmOUNGanBUV3dHVERVWTRYb3JQRDBZaHk0MGhOSEN5LWhyRmo5SFdwRnJDUEZrdGFLNkdLelZvOFF1RVNZLWUxOTZR?oc=5",
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSTdQbk8zMXpQMUJ3eEVqWTlHVU1LMWRPcy1OUU1MaTNQNENyZVFBbTZHc0VNRUhDM016S3Y1ZEtDbW9sX0tJdy1BV0JETjhFM191VlZMTmIxbjRSQnRCVlR5YUZrRTg5R0pwZG1VWnpuckcyZm5FZTU4WGtVZWlyZkdhX1BTV0NPeVVXbWxzdFRZd3RGTmJTM3h3WDFtazRtbUZNa1pHaUVVTTNxc1lZcGhZSWI?oc=5",
-            "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcFAzd3BPbGpxTlVOZ3ZRUkcyRGhiclNUZkpGek1pRk4tZ1VUZy00X2FPMl9JcTE0QmtfQ1ZWeG5kaURaTVYyeTM5cVRVdTRvWG5oaVFzQzItc2R5R09hNU1teFFYQXJ6MEYwSHhXbF9sdnE5VVFmOUo3R0R4cUZZT1lTSGNtZ2pQNUZFeWFLbTVjRjUxVVhhRndTcWFweG42VVJSMlZES1owOVdYaFVpNVk2anpfZWluRmtRdlViWWVvek5QMm9qRFB3?oc=5",
-            "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlBwTnluTEhMd2NHS2p2Qnd4S2FVclA4LUpFLTF4U2JCWTNDNnkwb2RZX0RMazkzaWlnWmFuQUZEYWl5dzl4RnRzQjF0VUZXbHpTYldoM1dYTHgwY0NwVnFjS19OVEFtek9sbUtsRjBaY3EtUzlVUlQzNEZoLURYTE13SkZ0QURSMFV2dUgwcnFvamxYOUZqNnVIdjZ6dV9Qb284emJROXpPYVZyLXVOT3JNclRpdw?oc=5"
+            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHpOOUpST1ZBSXAxMnNOeVV4YU51eTk3dkNYckJlWVRaZFhJYVJGOVVGT1loUWlFb0FmQW92TTRRV2xYdENPR1djc1dLQkJZRERZYVNrWFo4LXZFYVZzSFl5WXRPT3NERW9zdm5UMVgxWjd0MjFlejVwMUZpTHJsN0JmM21xOG1CSllHd0oyY01jVmxua2E2UXg4Z1RmQ1Axc3EyM01mMA?oc=5",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yMTdkYXVNVVNaSFA5R3RPLV9ZemJZUFplaWotalBXa0Z6NUtlTTBhM2xrSEVPWGJ3ZUtSMllJSFdEbi1TRmNuRnRKbERhaDdyUzhyUUcwTXZFRXJubERaaUhRTnpCVEFwbjVQMA?oc=5",
+            "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSVN0eVhETFllS3JNY0NwQThhTHRqWERMVzVCc0I5d0MySEsxdzFQVWF0YW5GYW9CWG1iaVZCQjNZbUxsRWUwWnpZeWcxa1JKMUt6YzdhVTFURS01M2xybllEVXRzRHd2MjM3NFk3QVZwRGIyZlJaZENkUjZGa0VhUEhJdVlqTGU1d09oSTVxMHVJcEhqOGIxbVMtZ1QzaktuczhrRURMWGxvRUtTcW1sbmJhOENwaldZS2h4SEYtc3pHcFRFd2hZWTFiLTRhYnRmRjBySE5EOXBLcnRwd1Q1alIxVG04V3k4eHZzbVZ1Yi3SAfYBQVVfeXFMUGk1N0xkWGdlNFpNNVFJb3BmcjlEXzAtSkVxMlAtUHo3V2FRNVBsZXFvd2hfcXRXby0tdUVWZVdYS3pRcTdDWmZ3a2lHLW1fMnRpTV9kR1RidDFrMFRIVDE0RHd0ZHRsZGRwTEtRX1dqTll5VFdNOWhfZndlMVdEZFRNa1g1TXFVZTIzZGNkbXhyWFh5b0xxXzd0cWNFSklBaWdjcWwyN2VQWjFmRHEza01EOTNtQkJnQUJrM2FuYThZbnZacS1qRm1xR1ZVb2YxQVNtc0tKaExtUTZfTWl5ZG1QS3Q5OXJmRHUyQXE1WWMyRmhVNlVn?oc=5",
+            "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajl2NWpsME9GMThiSmU0WENXdFlUTDFrVWVYQWxZUTZnZE9OMmFYTWRyVzV4WnFZUUNxeWh6WWhwa1Q1TDRMRUh2S0xXN0Y1YmYwWWV5Tmk1QTF3dC1YRFFsWVVzNnliV2ExYlpCM1QwUTNiMHllYmRVT0RZZnRMS3Y3OWJIMTV1djhvR0FhQmxfSjJQdGpDZDB2NHBZWVVQSnFMaQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1N0TVRIU2k2T3l6VDdMZWNzdzV3c29JT28waHVoV2xEa2JUd0hmMDdqLWNwcHFleDZ3dTQxVmx6N1V3NXgyWDBKbEo5dDlCX1FVUjlQU3lrQkVfclM5bi04VnY4eW02ZDdfZFYwb2xPTWtNVktQaWpFRDJkanRzUTZWTW1sa3FCOTFidTBrc2ZNa3pBSGdWWmJUV0R4Wkl3U0NIaU45X21ydw?oc=5"
           ]
         },
         "details": {
-          "recordCount": 1405,
-          "newCount": 9,
+          "recordCount": 1410,
+          "newCount": 5,
           "updatedCount": 0,
           "records": [
+            {
+              "id": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSVN0eVhETFllS3JNY0NwQThhTHRqWERMVzVCc0I5d0MySEsxdzFQVWF0YW5GYW9CWG1iaVZCQjNZbUxsRWUwWnpZeWcxa1JKMUt6YzdhVTFURS01M2xybllEVXRzRHd2MjM3NFk3QVZwRGIyZlJaZENkUjZGa0VhUEhJdVlqTGU1d09oSTVxMHVJcEhqOGIxbVMtZ1QzaktuczhrRURMWGxvRUtTcW1sbmJhOENwaldZS2h4SEYtc3pHcFRFd2hZWTFiLTRhYnRmRjBySE5EOXBLcnRwd1Q1alIxVG04V3k4eHZzbVZ1Yi3SAfYBQVVfeXFMUGk1N0xkWGdlNFpNNVFJb3BmcjlEXzAtSkVxMlAtUHo3V2FRNVBsZXFvd2hfcXRXby0tdUVWZVdYS3pRcTdDWmZ3a2lHLW1fMnRpTV9kR1RidDFrMFRIVDE0RHd0ZHRsZGRwTEtRX1dqTll5VFdNOWhfZndlMVdEZFRNa1g1TXFVZTIzZGNkbXhyWFh5b0xxXzd0cWNFSklBaWdjcWwyN2VQWjFmRHEza01EOTNtQkJnQUJrM2FuYThZbnZacS1qRm1xR1ZVb2YxQVNtc0tKaExtUTZfTWl5ZG1QS3Q5OXJmRHUyQXE1WWMyRmhVNlVn?oc=5",
+              "title": "AXISCADES to liquidate German subsidiary add-solution, exits automotive engineering - ET Manufacturing",
+              "summary": null,
+              "timestamp": "2026-10-05T07:00:00.000Z",
+              "foundAt": "2026-11-30T07:30:43.092Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "ET Manufacturing",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSVN0eVhETFllS3JNY0NwQThhTHRqWERMVzVCc0I5d0MySEsxdzFQVWF0YW5GYW9CWG1iaVZCQjNZbUxsRWUwWnpZeWcxa1JKMUt6YzdhVTFURS01M2xybllEVXRzRHd2MjM3NFk3QVZwRGIyZlJaZENkUjZGa0VhUEhJdVlqTGU1d09oSTVxMHVJcEhqOGIxbVMtZ1QzaktuczhrRURMWGxvRUtTcW1sbmJhOENwaldZS2h4SEYtc3pHcFRFd2hZWTFiLTRhYnRmRjBySE5EOXBLcnRwd1Q1alIxVG04V3k4eHZzbVZ1Yi3SAfYBQVVfeXFMUGk1N0xkWGdlNFpNNVFJb3BmcjlEXzAtSkVxMlAtUHo3V2FRNVBsZXFvd2hfcXRXby0tdUVWZVdYS3pRcTdDWmZ3a2lHLW1fMnRpTV9kR1RidDFrMFRIVDE0RHd0ZHRsZGRwTEtRX1dqTll5VFdNOWhfZndlMVdEZFRNa1g1TXFVZTIzZGNkbXhyWFh5b0xxXzd0cWNFSklBaWdjcWwyN2VQWjFmRHEza01EOTNtQkJnQUJrM2FuYThZbnZacS1qRm1xR1ZVb2YxQVNtc0tKaExtUTZfTWl5ZG1QS3Q5OXJmRHUyQXE1WWMyRmhVNlVn?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajl2NWpsME9GMThiSmU0WENXdFlUTDFrVWVYQWxZUTZnZE9OMmFYTWRyVzV4WnFZUUNxeWh6WWhwa1Q1TDRMRUh2S0xXN0Y1YmYwWWV5Tmk1QTF3dC1YRFFsWVVzNnliV2ExYlpCM1QwUTNiMHllYmRVT0RZZnRMS3Y3OWJIMTV1djhvR0FhQmxfSjJQdGpDZDB2NHBZWVVQSnFMaQ?oc=5",
+              "title": "Supply Chain Act: How best to prepare now - Roland Berger",
+              "summary": null,
+              "timestamp": "2021-03-31T07:00:00.000Z",
+              "foundAt": "2026-11-30T07:30:43.092Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Roland Berger",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajl2NWpsME9GMThiSmU0WENXdFlUTDFrVWVYQWxZUTZnZE9OMmFYTWRyVzV4WnFZUUNxeWh6WWhwa1Q1TDRMRUh2S0xXN0Y1YmYwWWV5Tmk1QTF3dC1YRFFsWVVzNnliV2ExYlpCM1QwUTNiMHllYmRVT0RZZnRMS3Y3OWJIMTV1djhvR0FhQmxfSjJQdGpDZDB2NHBZWVVQSnFMaQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1N0TVRIU2k2T3l6VDdMZWNzdzV3c29JT28waHVoV2xEa2JUd0hmMDdqLWNwcHFleDZ3dTQxVmx6N1V3NXgyWDBKbEo5dDlCX1FVUjlQU3lrQkVfclM5bi04VnY4eW02ZDdfZFYwb2xPTWtNVktQaWpFRDJkanRzUTZWTW1sa3FCOTFidTBrc2ZNa3pBSGdWWmJUV0R4Wkl3U0NIaU45X21ydw?oc=5",
+              "title": "Analysis: Understanding Germany’s new Supply Chain Act impact on Albanian companies - Tirana Times",
+              "summary": null,
+              "timestamp": "2023-02-20T08:00:00.000Z",
+              "foundAt": "2026-11-30T07:30:43.092Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Tirana Times",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1N0TVRIU2k2T3l6VDdMZWNzdzV3c29JT28waHVoV2xEa2JUd0hmMDdqLWNwcHFleDZ3dTQxVmx6N1V3NXgyWDBKbEo5dDlCX1FVUjlQU3lrQkVfclM5bi04VnY4eW02ZDdfZFYwb2xPTWtNVktQaWpFRDJkanRzUTZWTW1sa3FCOTFidTBrc2ZNa3pBSGdWWmJUV0R4Wkl3U0NIaU45X21ydw?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHpOOUpST1ZBSXAxMnNOeVV4YU51eTk3dkNYckJlWVRaZFhJYVJGOVVGT1loUWlFb0FmQW92TTRRV2xYdENPR1djc1dLQkJZRERZYVNrWFo4LXZFYVZzSFl5WXRPT3NERW9zdm5UMVgxWjd0MjFlejVwMUZpTHJsN0JmM21xOG1CSllHd0oyY01jVmxua2E2UXg4Z1RmQ1Axc3EyM01mMA?oc=5",
+              "title": "Record number of incidents and damage from cargo theft in summer - Warehouse Totaal",
+              "summary": null,
+              "timestamp": "2024-10-08T07:00:00.000Z",
+              "foundAt": "2026-11-29T20:15:03.233Z",
+              "location": null,
+              "category": "Cargo Theft",
+              "severity": "high",
+              "source": "Warehouse Totaal",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHpOOUpST1ZBSXAxMnNOeVV4YU51eTk3dkNYckJlWVRaZFhJYVJGOVVGT1loUWlFb0FmQW92TTRRV2xYdENPR1djc1dLQkJZRERZYVNrWFo4LXZFYVZzSFl5WXRPT3NERW9zdm5UMVgxWjd0MjFlejVwMUZpTHJsN0JmM21xOG1CSllHd0oyY01jVmxua2E2UXg4Z1RmQ1Axc3EyM01mMA?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yMTdkYXVNVVNaSFA5R3RPLV9ZemJZUFplaWotalBXa0Z6NUtlTTBhM2xrSEVPWGJ3ZUtSMllJSFdEbi1TRmNuRnRKbERhaDdyUzhyUUcwTXZFRXJubERaaUhRTnpCVEFwbjVQMA?oc=5",
+              "title": "Lieferkettensorgfaltspflichtengesetz - AWO Köln",
+              "summary": null,
+              "timestamp": "2023-12-15T14:31:54.000Z",
+              "foundAt": "2026-11-29T20:15:03.233Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "AWO Köln",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yMTdkYXVNVVNaSFA5R3RPLV9ZemJZUFplaWotalBXa0Z6NUtlTTBhM2xrSEVPWGJ3ZUtSMllJSFdEbi1TRmNuRnRKbERhaDdyUzhyUUcwTXZFRXJubERaaUhRTnpCVEFwbjVQMA?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
             {
               "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXlXeDhLQnU2RmpkR2I1ZlhMeDdQanNWZFVhN1gwRFdwdU4zNnlkTnA3dXY2aHBMaEw2a2RWOWJMVDZabkY4MUxGZWhJUGNoQnp2UnRFSk5lU1BMaE9lbTFtQUtmOUNGanBUV3dHVERVWTRYb3JQRDBZaHk0MGhOSEN5LWhyRmo5SFdwRnJDUEZrdGFLNkdLelZvOFF1RVNZLWUxOTZR?oc=5",
               "title": "16 trucking companies filed for bankruptcy amid high diesel prices: Report - Yahoo Finance",
@@ -27314,9 +27410,9 @@
       {
         "id": "fraud-watch:briefing",
         "sourceProject": "Fraud Watch",
-        "timestamp": "2026-11-29T18:23:55.006Z",
+        "timestamp": "2026-11-30T22:59:54.695Z",
         "title": "Fraud Watch simulation state changed",
-        "summary": "Synthetic simulation day 69 contains 20 candidate methods of operation and 2 open investigations.",
+        "summary": "Synthetic simulation day 70 contains 21 candidate methods of operation and 3 open investigations.",
         "category": "risk-intelligence",
         "importance": "medium",
         "evidenceType": "SIMULATION",
@@ -27345,25 +27441,27 @@
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
           ],
-          "retrievedAt": "2026-11-29T18:23:55.006Z",
+          "retrievedAt": "2026-11-30T22:59:54.695Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp simulation day 69, 06:00:00",
+          "freshness": "source timestamp simulation day 70, 06:00:00",
           "changedRecords": [
-            "MO-0117",
-            "MO-0118",
+            "MO-0121",
+            "MO-0122",
+            "MO-0123",
+            "MO-0124",
+            "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH",
             "MO-0119",
-            "MO-0120",
-            "MO-0116"
+            "MO-0120"
           ]
         },
         "details": {
           "simulation": {
-            "day": 69,
+            "day": 70,
             "timeOfDay": "06:00:00",
-            "activeSignals": 3,
-            "openInvestigations": 2,
-            "totalCases": 120
+            "activeSignals": 1,
+            "openInvestigations": 3,
+            "totalCases": 124
           },
           "candidates": [
             {
@@ -27465,345 +27563,14 @@
               "id": "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+GPS_SIGNAL_LOST+MANIFEST_CHANGED",
               "lifecycle_state": "DISCOVERED",
               "file": "candidate-mo-6dc21fde5931110c1cdedb0e3f18d62c.json"
+            },
+            {
+              "id": "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH",
+              "lifecycle_state": "DISCOVERED",
+              "file": "candidate-mo-6b1d60a95d9edbd407b93db1f55c37b2.json"
             }
           ],
           "methods": [
-            {
-              "id": "MO-0109",
-              "status": "DISMISSED",
-              "classification": "KNOWN_MO",
-              "confidenceBand": "MINIMAL",
-              "noveltyScore": 5,
-              "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-              "entities": {
-                "truckId": "TRU-003",
-                "driverId": "DRI-014",
-                "trailerId": "TRA-028",
-                "carrierId": "CAR-005",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 5369947,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 5370000,
-                  "type": "FALSE_MILESTONE_STAMP"
-                },
-                {
-                  "t": 5370900,
-                  "type": "HANDOVER_GAP"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-003586",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 5369947,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003585",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 5370000,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003587",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 5370900,
-                  "facilityId": "FAC-026",
-                  "facilityName": "Yard 7 (transit north)"
-                }
-              ]
-            },
-            {
-              "id": "MO-0110",
-              "status": "DISMISSED",
-              "classification": "MO_VARIANT",
-              "confidenceBand": "MINIMAL",
-              "noveltyScore": 100,
-              "signature": "ACCOUNT_TAKEOVER+MANIFEST_CHANGED",
-              "entities": {
-                "truckId": "TRU-024",
-                "driverId": "DRI-029",
-                "trailerId": "TRA-026",
-                "carrierId": "CAR-005",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 5406600,
-                  "type": "ACCOUNT_TAKEOVER"
-                },
-                {
-                  "t": 5407800,
-                  "type": "MANIFEST_CHANGED"
-                },
-                {
-                  "t": 5408100,
-                  "type": "MANIFEST_CHANGED"
-                },
-                {
-                  "t": 5437500,
-                  "type": "ROUTE_DEVIATION"
-                },
-                {
-                  "t": 5463000,
-                  "type": "DRIVER_CHANGED"
-                },
-                {
-                  "t": 5479200,
-                  "type": "MANIFEST_CHANGED"
-                },
-                {
-                  "t": 5507400,
-                  "type": "CARRIER_UNRESPONSIVE"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-003620",
-                  "signalType": "ACCOUNT_TAKEOVER",
-                  "contribution": 1.8,
-                  "reliability": 0.6,
-                  "at": 5406600,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003621",
-                  "signalType": "MANIFEST_CHANGED",
-                  "contribution": 1.3,
-                  "reliability": 0.65,
-                  "at": 5407800,
-                  "facilityId": "FAC-001",
-                  "facilityName": "North Gate"
-                },
-                {
-                  "signalId": "SIG-003622",
-                  "signalType": "MANIFEST_CHANGED",
-                  "contribution": 1.3,
-                  "reliability": 0.65,
-                  "at": 5408100,
-                  "facilityId": "FAC-001",
-                  "facilityName": "North Gate"
-                },
-                {
-                  "signalId": "SIG-003644",
-                  "signalType": "ROUTE_DEVIATION",
-                  "contribution": 1.4,
-                  "reliability": 0.7,
-                  "at": 5437500,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003656",
-                  "signalType": "DRIVER_CHANGED",
-                  "contribution": 0.5,
-                  "reliability": 0.5,
-                  "at": 5463000,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003671",
-                  "signalType": "MANIFEST_CHANGED",
-                  "contribution": 1.3,
-                  "reliability": 0.65,
-                  "at": 5479200,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003688",
-                  "signalType": "CARRIER_UNRESPONSIVE",
-                  "contribution": 1,
-                  "reliability": 0.5,
-                  "at": 5507400,
-                  "facilityId": "FAC-015",
-                  "facilityName": "Inland Depot Nord"
-                }
-              ]
-            },
-            {
-              "id": "MO-0111",
-              "status": "DISMISSED",
-              "classification": "MO_VARIANT",
-              "confidenceBand": "WATCH",
-              "noveltyScore": 100,
-              "signature": "DRIVER_CHANGED+FALSE_MILESTONE_STAMP+HANDOVER_GAP+TRAILER_SWAPPED",
-              "entities": {
-                "truckId": "TRU-016",
-                "driverId": "DRI-005",
-                "trailerId": "TRA-019",
-                "carrierId": "CAR-007",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 5461200,
-                  "type": "TRAILER_SWAPPED"
-                },
-                {
-                  "t": 5464800,
-                  "type": "DRIVER_CHANGED"
-                },
-                {
-                  "t": 5466438,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 5466600,
-                  "type": "FALSE_MILESTONE_STAMP"
-                },
-                {
-                  "t": 5470200,
-                  "type": "GPS_SIGNAL_LOST"
-                },
-                {
-                  "t": 5480700,
-                  "type": "SEAL_MISMATCH"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-003655",
-                  "signalType": "TRAILER_SWAPPED",
-                  "contribution": 0.5,
-                  "reliability": 0.5,
-                  "at": 5461200,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003659",
-                  "signalType": "DRIVER_CHANGED",
-                  "contribution": 0.5,
-                  "reliability": 0.5,
-                  "at": 5464800,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003662",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 5466438,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003661",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 5466600,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003667",
-                  "signalType": "GPS_SIGNAL_LOST",
-                  "contribution": 1.2,
-                  "reliability": 0.6,
-                  "at": 5470200,
-                  "facilityId": "FAC-008",
-                  "facilityName": "Inland Depot Ost"
-                },
-                {
-                  "signalId": "SIG-003672",
-                  "signalType": "SEAL_MISMATCH",
-                  "contribution": 2.3,
-                  "reliability": 0.75,
-                  "at": 5480700,
-                  "facilityId": "FAC-018",
-                  "facilityName": "Central Gate"
-                }
-              ]
-            },
-            {
-              "id": "MO-0112",
-              "status": "DISMISSED",
-              "classification": "KNOWN_MO",
-              "confidenceBand": "MINIMAL",
-              "noveltyScore": 28,
-              "signature": "EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED",
-              "entities": {
-                "truckId": "TRU-015",
-                "driverId": "DRI-016",
-                "trailerId": "TRA-030",
-                "carrierId": "CAR-003",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 5572130,
-                  "type": "MANIFEST_CHANGED"
-                },
-                {
-                  "t": 5572200,
-                  "type": "EQUIPMENT_CARRIER_MISMATCH"
-                },
-                {
-                  "t": 5573964,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 5574000,
-                  "type": "FALSE_MILESTONE_STAMP"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-003720",
-                  "signalType": "MANIFEST_CHANGED",
-                  "contribution": 1.3,
-                  "reliability": 0.65,
-                  "at": 5572130,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003719",
-                  "signalType": "EQUIPMENT_CARRIER_MISMATCH",
-                  "contribution": 2.1,
-                  "reliability": 0.7,
-                  "at": 5572200,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003724",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 5573964,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-003723",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 5574000,
-                  "facilityId": null,
-                  "facilityName": null
-                }
-              ]
-            },
             {
               "id": "MO-0113",
               "status": "DISMISSED",
@@ -28180,7 +27947,7 @@
             },
             {
               "id": "MO-0119",
-              "status": "NEW",
+              "status": "DISMISSED",
               "classification": "KNOWN_MO",
               "confidenceBand": "WATCH",
               "noveltyScore": 28,
@@ -28316,9 +28083,9 @@
             },
             {
               "id": "MO-0120",
-              "status": "NEW",
+              "status": "DISMISSED",
               "classification": "KNOWN_MO",
-              "confidenceBand": "WATCH",
+              "confidenceBand": "MINIMAL",
               "noveltyScore": 5,
               "signature": "EQUIPMENT_CARRIER_MISMATCH+HANDOVER_GAP+MANIFEST_CHANGED",
               "entities": {
@@ -28348,6 +28115,10 @@
                 {
                   "t": 5896800,
                   "type": "ACCOUNT_TAKEOVER"
+                },
+                {
+                  "t": 5915700,
+                  "type": "UNEXPECTED_STOP"
                 }
               ],
               "evidence": [
@@ -28395,6 +28166,299 @@
                   "at": 5896800,
                   "facilityId": null,
                   "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003949",
+                  "signalType": "UNEXPECTED_STOP",
+                  "contribution": 0.6,
+                  "reliability": 0.6,
+                  "at": 5915700,
+                  "facilityId": null,
+                  "facilityName": null
+                }
+              ]
+            },
+            {
+              "id": "MO-0121",
+              "status": "NEW",
+              "classification": "KNOWN_MO",
+              "confidenceBand": "WATCH",
+              "noveltyScore": 28,
+              "signature": "DUPLICATE_ASSET_ID+SEAL_MISMATCH",
+              "entities": {
+                "truckId": "TRU-020",
+                "driverId": "DRI-021",
+                "trailerId": "TRA-002",
+                "carrierId": "CAR-005",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 5904300,
+                  "type": "SEAL_MISMATCH"
+                },
+                {
+                  "t": 5904600,
+                  "type": "DUPLICATE_ASSET_ID"
+                },
+                {
+                  "t": 5935078,
+                  "type": "HANDOVER_GAP"
+                },
+                {
+                  "t": 5935200,
+                  "type": "FALSE_MILESTONE_STAMP"
+                },
+                {
+                  "t": 5958600,
+                  "type": "UNEXPECTED_STOP"
+                },
+                {
+                  "t": 5963400,
+                  "type": "SEAL_MISMATCH"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-003937",
+                  "signalType": "SEAL_MISMATCH",
+                  "contribution": 2.3,
+                  "reliability": 0.75,
+                  "at": 5904300,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003938",
+                  "signalType": "DUPLICATE_ASSET_ID",
+                  "contribution": 2,
+                  "reliability": 0.65,
+                  "at": 5904600,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003964",
+                  "signalType": "HANDOVER_GAP",
+                  "contribution": 1.1,
+                  "reliability": 0.55,
+                  "at": 5935078,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003963",
+                  "signalType": "FALSE_MILESTONE_STAMP",
+                  "contribution": 1.7,
+                  "reliability": 0.55,
+                  "at": 5935200,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003980",
+                  "signalType": "UNEXPECTED_STOP",
+                  "contribution": 0.6,
+                  "reliability": 0.6,
+                  "at": 5958600,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003984",
+                  "signalType": "SEAL_MISMATCH",
+                  "contribution": 2.3,
+                  "reliability": 0.75,
+                  "at": 5963400,
+                  "facilityId": null,
+                  "facilityName": null
+                }
+              ]
+            },
+            {
+              "id": "MO-0122",
+              "status": "DISMISSED",
+              "classification": "POTENTIAL_NEW_MO",
+              "confidenceBand": "WATCH",
+              "noveltyScore": 64,
+              "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH",
+              "entities": {
+                "truckId": "TRU-013",
+                "driverId": "DRI-024",
+                "trailerId": "TRA-007",
+                "carrierId": "CAR-008",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 5904900,
+                  "type": "SEAL_MISMATCH"
+                },
+                {
+                  "t": 5904900,
+                  "type": "HANDOVER_GAP"
+                },
+                {
+                  "t": 5905200,
+                  "type": "FALSE_MILESTONE_STAMP"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-003939",
+                  "signalType": "SEAL_MISMATCH",
+                  "contribution": 2.3,
+                  "reliability": 0.75,
+                  "at": 5904900,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003941",
+                  "signalType": "HANDOVER_GAP",
+                  "contribution": 1.1,
+                  "reliability": 0.55,
+                  "at": 5904900,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003940",
+                  "signalType": "FALSE_MILESTONE_STAMP",
+                  "contribution": 1.7,
+                  "reliability": 0.55,
+                  "at": 5905200,
+                  "facilityId": null,
+                  "facilityName": null
+                }
+              ]
+            },
+            {
+              "id": "MO-0123",
+              "status": "NEW",
+              "classification": "POTENTIAL_NEW_MO",
+              "confidenceBand": "MINIMAL",
+              "noveltyScore": 82,
+              "signature": "FALSE_MILESTONE_STAMP+GPS_SIGNAL_LOST+HANDOVER_GAP",
+              "entities": {
+                "truckId": "TRU-022",
+                "driverId": "DRI-009",
+                "trailerId": "TRA-008",
+                "carrierId": "CAR-002",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 5926800,
+                  "type": "GPS_SIGNAL_LOST"
+                },
+                {
+                  "t": 5926931,
+                  "type": "HANDOVER_GAP"
+                },
+                {
+                  "t": 5927100,
+                  "type": "FALSE_MILESTONE_STAMP"
+                },
+                {
+                  "t": 5955900,
+                  "type": "TRAILER_SWAPPED"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-003956",
+                  "signalType": "GPS_SIGNAL_LOST",
+                  "contribution": 1.2,
+                  "reliability": 0.6,
+                  "at": 5926800,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003958",
+                  "signalType": "HANDOVER_GAP",
+                  "contribution": 1.1,
+                  "reliability": 0.55,
+                  "at": 5926931,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003957",
+                  "signalType": "FALSE_MILESTONE_STAMP",
+                  "contribution": 1.7,
+                  "reliability": 0.55,
+                  "at": 5927100,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003977",
+                  "signalType": "TRAILER_SWAPPED",
+                  "contribution": 0.5,
+                  "reliability": 0.5,
+                  "at": 5955900,
+                  "facilityId": null,
+                  "facilityName": null
+                }
+              ]
+            },
+            {
+              "id": "MO-0124",
+              "status": "NEW",
+              "classification": "KNOWN_MO",
+              "confidenceBand": "MINIMAL",
+              "noveltyScore": 46,
+              "signature": "SEAL_MISMATCH+STAGED_BREAKDOWN+UNEXPECTED_STOP",
+              "entities": {
+                "truckId": "TRU-007",
+                "driverId": "DRI-033",
+                "trailerId": "TRA-019",
+                "carrierId": "CAR-007",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 5959500,
+                  "type": "SEAL_MISMATCH"
+                },
+                {
+                  "t": 5964479,
+                  "type": "UNEXPECTED_STOP"
+                },
+                {
+                  "t": 5964600,
+                  "type": "STAGED_BREAKDOWN"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-003981",
+                  "signalType": "SEAL_MISMATCH",
+                  "contribution": 2.3,
+                  "reliability": 0.75,
+                  "at": 5959500,
+                  "facilityId": "FAC-024",
+                  "facilityName": "Inland Depot Nordwest"
+                },
+                {
+                  "signalId": "SIG-003986",
+                  "signalType": "UNEXPECTED_STOP",
+                  "contribution": 0.6,
+                  "reliability": 0.6,
+                  "at": 5964479,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-003985",
+                  "signalType": "STAGED_BREAKDOWN",
+                  "contribution": 1,
+                  "reliability": 0.5,
+                  "at": 5964600,
+                  "facilityId": null,
+                  "facilityName": null
                 }
               ]
             }
@@ -28406,11 +28470,11 @@
       {
         "id": "shadow-network:briefing",
         "sourceProject": "Shadow Network",
-        "timestamp": "2026-11-29T18:23:55.006Z",
+        "timestamp": "2026-11-30T22:59:54.695Z",
         "title": "Shadow Network synthetic snapshot changed",
-        "summary": "Synthetic network day 69 was refreshed: 1 incident and 1 verdict are recorded in the latest state.",
+        "summary": "Synthetic network day 70 was refreshed: 0 incidents and 0 verdicts are recorded in the latest state.",
         "category": "risk-intelligence",
-        "importance": "medium",
+        "importance": "low",
         "evidenceType": "SIMULATION",
         "sourceType": "SYNTHETIC",
         "links": [
@@ -28431,59 +28495,19 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
           ],
-          "retrievedAt": "2026-11-29T18:23:55.006Z",
+          "retrievedAt": "2026-11-30T22:59:54.695Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-11-29T12:09:57.113Z",
+          "freshness": "source timestamp 2026-11-30T13:57:11.762Z",
           "changedRecords": [
             "snapshot"
           ]
         },
         "details": {
-          "day": 69,
-          "generatedAt": "2026-11-29T12:09:57.113Z",
-          "incidents": [
-            {
-              "id": "INC-69-1",
-              "day": 69,
-              "kind": "anomaly",
-              "severity": "low",
-              "carrierIds": [
-                "CAR-0098"
-              ],
-              "laneId": "LN-005",
-              "groundTruthFraud": false,
-              "causalTrace": [
-                "Carrier CAR-0098 legitimacy 100.0 is well above the corruption threshold.",
-                "A one-off operational anomaly on lane LN-005 tripped a detection rule with no corroborating signal."
-              ]
-            }
-          ],
-          "verdicts": [
-            {
-              "event": {
-                "id": "INC-69-1",
-                "day": 69,
-                "kind": "anomaly",
-                "severity": "low",
-                "carrierIds": [
-                  "CAR-0098"
-                ],
-                "laneId": "LN-005",
-                "groundTruthFraud": false,
-                "causalTrace": [
-                  "Carrier CAR-0098 legitimacy 100.0 is well above the corruption threshold.",
-                  "A one-off operational anomaly on lane LN-005 tripped a detection rule with no corroborating signal."
-                ]
-              },
-              "verdict": {
-                "eventId": "INC-69-1",
-                "decision": "clear",
-                "confidence": 0.95,
-                "reasoning": "CAR-0098 shows an average legitimacy signal of 100.0 on a low severity flag. Recommending clear."
-              }
-            }
-          ],
+          "day": 70,
+          "generatedAt": "2026-11-30T13:57:11.762Z",
+          "incidents": [],
+          "verdicts": [],
           "carrierCount": 120,
           "relationshipCount": 0,
           "label": "SYNTHETIC SIMULATION — not real carrier-network intelligence"
@@ -28652,7 +28676,7 @@
       {
         "id": "risk-ring:briefing",
         "sourceProject": "Risk Ring",
-        "timestamp": "2026-11-23T21:49:55.136Z",
+        "timestamp": "2026-11-30T22:59:54.695Z",
         "title": "Risk Ring synthetic analysis changed",
         "summary": "Synthetic analysis contains 30 alerts across 20 rings; graph recovery covers 20 of 20 synthetic rings.",
         "category": "risk-intelligence",
@@ -28687,7 +28711,7 @@
             "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/metrics.json",
             "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/graph_metrics.json"
           ],
-          "retrievedAt": "2026-11-23T21:49:55.136Z",
+          "retrievedAt": "2026-11-30T22:59:54.695Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
           "freshness": "timestamp not supplied by source",
@@ -28706,27 +28730,27 @@
               "test_rows": 6112
             },
             "logistic_regression": {
-              "precision": 0.7402,
+              "precision": 0.755,
               "recall": 1,
-              "f1": 0.8507,
+              "f1": 0.8604,
               "roc_auc": 0.9994,
-              "pr_auc": 0.9615
+              "pr_auc": 0.9622
             },
             "xgboost": {
-              "precision": 0.7853,
-              "recall": 0.9934,
-              "f1": 0.8772,
-              "roc_auc": 0.9998,
-              "pr_auc": 0.9937
+              "precision": 0.7744,
+              "recall": 1,
+              "f1": 0.8728,
+              "roc_auc": 0.9999,
+              "pr_auc": 0.9941
             }
           },
           "graphMetrics": {
             "seed_percentile": 0.95,
             "subgraph_nodes": 2104,
-            "subgraph_edges": 10322,
-            "communities_detected": 223,
-            "avg_ring_recall": 0.758,
-            "avg_ring_precision": 0.772,
+            "subgraph_edges": 10345,
+            "communities_detected": 219,
+            "avg_ring_recall": 0.754,
+            "avg_ring_precision": 0.766,
             "rings_recovered_ge_30pct": 20,
             "total_true_rings": 20,
             "per_ring": [
@@ -28734,49 +28758,49 @@
                 "ring_id": "010",
                 "typology": "layering",
                 "recall": 1,
-                "precision": 0.714,
+                "precision": 0.5,
                 "true_size": 5,
-                "matched_community_size": 7
+                "matched_community_size": 10
               },
               {
                 "ring_id": "015",
                 "typology": "smurfing",
                 "recall": 0.545,
-                "precision": 0.667,
+                "precision": 0.4,
                 "true_size": 11,
-                "matched_community_size": 9
+                "matched_community_size": 15
               },
               {
                 "ring_id": "007",
                 "typology": "layering",
-                "recall": 0.667,
-                "precision": 0.333,
+                "recall": 1,
+                "precision": 0.857,
                 "true_size": 6,
-                "matched_community_size": 12
+                "matched_community_size": 7
               },
               {
                 "ring_id": "013",
                 "typology": "layering",
                 "recall": 0.833,
-                "precision": 0.714,
+                "precision": 0.833,
                 "true_size": 6,
-                "matched_community_size": 7
+                "matched_community_size": 6
               },
               {
                 "ring_id": "000",
                 "typology": "smurfing",
                 "recall": 0.429,
-                "precision": 0.6,
+                "precision": 0.75,
                 "true_size": 14,
-                "matched_community_size": 10
+                "matched_community_size": 8
               },
               {
                 "ring_id": "004",
                 "typology": "layering",
-                "recall": 1,
+                "recall": 0.833,
                 "precision": 1,
                 "true_size": 6,
-                "matched_community_size": 6
+                "matched_community_size": 5
               },
               {
                 "ring_id": "008",
@@ -28789,10 +28813,10 @@
               {
                 "ring_id": "001",
                 "typology": "layering",
-                "recall": 0.833,
-                "precision": 0.625,
+                "recall": 0.5,
+                "precision": 0.3,
                 "true_size": 6,
-                "matched_community_size": 8
+                "matched_community_size": 10
               },
               {
                 "ring_id": "005",
@@ -28806,25 +28830,25 @@
                 "ring_id": "012",
                 "typology": "smurfing",
                 "recall": 0.444,
-                "precision": 0.444,
+                "precision": 0.8,
                 "true_size": 9,
-                "matched_community_size": 9
+                "matched_community_size": 5
               },
               {
                 "ring_id": "009",
                 "typology": "smurfing",
-                "recall": 0.364,
-                "precision": 0.571,
+                "recall": 0.455,
+                "precision": 0.5,
                 "true_size": 11,
-                "matched_community_size": 7
+                "matched_community_size": 10
               },
               {
                 "ring_id": "019",
                 "typology": "layering",
                 "recall": 0.833,
-                "precision": 0.833,
+                "precision": 1,
                 "true_size": 6,
-                "matched_community_size": 6
+                "matched_community_size": 5
               },
               {
                 "ring_id": "017",
@@ -28838,9 +28862,9 @@
                 "ring_id": "006",
                 "typology": "smurfing",
                 "recall": 0.5,
-                "precision": 0.857,
+                "precision": 0.75,
                 "true_size": 12,
-                "matched_community_size": 7
+                "matched_community_size": 8
               },
               {
                 "ring_id": "011",
@@ -28870,29 +28894,174 @@
                 "ring_id": "003",
                 "typology": "smurfing",
                 "recall": 0.5,
-                "precision": 0.833,
+                "precision": 0.385,
                 "true_size": 10,
-                "matched_community_size": 6
+                "matched_community_size": 13
               },
               {
                 "ring_id": "018",
                 "typology": "smurfing",
                 "recall": 0.385,
-                "precision": 0.833,
+                "precision": 1,
                 "true_size": 13,
-                "matched_community_size": 6
+                "matched_community_size": 5
               },
               {
                 "ring_id": "016",
                 "typology": "layering",
                 "recall": 0.833,
-                "precision": 0.625,
+                "precision": 0.455,
                 "true_size": 6,
-                "matched_community_size": 8
+                "matched_community_size": 11
               }
             ]
           },
           "alerts": [
+            {
+              "tx_id": "T0015610",
+              "orig": "R013_hop1",
+              "dest": "R013_hop2",
+              "amount": 32800.27,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "013",
+              "typology": "layering",
+              "top_factors": [
+                {
+                  "feature": "amount",
+                  "shap_value": 5.9475
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.191
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 2.9174
+                },
+                {
+                  "feature": "near_threshold",
+                  "shap_value": 0.9637
+                }
+              ]
+            },
+            {
+              "tx_id": "T0017306",
+              "orig": "R005_loop1",
+              "dest": "R005_loop2",
+              "amount": 7156.25,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "005",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "amount",
+                  "shap_value": 3.7097
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.5567
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 2.018
+                },
+                {
+                  "feature": "orig_tx_count_prior",
+                  "shap_value": 1.18
+                }
+              ]
+            },
+            {
+              "tx_id": "T0018003",
+              "orig": "R005_loop1",
+              "dest": "R005_loop2",
+              "amount": 5442.63,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "005",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "amount",
+                  "shap_value": 3.717
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.4202
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 2.7324
+                },
+                {
+                  "feature": "orig_tx_count_prior",
+                  "shap_value": 1.2065
+                }
+              ]
+            },
+            {
+              "tx_id": "T0017181",
+              "orig": "R005_loop0",
+              "dest": "R005_loop1",
+              "amount": 7304.57,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "005",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.8042
+                },
+                {
+                  "feature": "amount",
+                  "shap_value": 3.3738
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.2282
+                },
+                {
+                  "feature": "orig_tx_count_prior",
+                  "shap_value": 1.5397
+                }
+              ]
+            },
+            {
+              "tx_id": "T0017069",
+              "orig": "R002_loop0",
+              "dest": "R002_loop1",
+              "amount": 7137.04,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "002",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.6213
+                },
+                {
+                  "feature": "amount",
+                  "shap_value": 3.5809
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.3269
+                },
+                {
+                  "feature": "orig_tx_count_prior",
+                  "shap_value": 1.2737
+                }
+              ]
+            },
             {
               "tx_id": "T0017875",
               "orig": "R005_loop0",
@@ -28905,20 +29074,107 @@
               "typology": "round_trip",
               "top_factors": [
                 {
-                  "feature": "amount",
-                  "shap_value": 3.8878
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.9641
                 },
                 {
                   "feature": "dest_tx_count_prior",
-                  "shap_value": 3.8857
+                  "shap_value": 3.4983
                 },
                 {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.8298
+                  "feature": "amount",
+                  "shap_value": 3.4021
                 },
                 {
                   "feature": "orig_tx_count_prior",
-                  "shap_value": 1.213
+                  "shap_value": 1.7348
+                }
+              ]
+            },
+            {
+              "tx_id": "T0017122",
+              "orig": "R002_loop2",
+              "dest": "R002_loop0",
+              "amount": 7087.89,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "002",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 4.7454
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.4985
+                },
+                {
+                  "feature": "amount",
+                  "shap_value": 3.3422
+                },
+                {
+                  "feature": "orig_tx_count_prior",
+                  "shap_value": 1.8168
+                }
+              ]
+            },
+            {
+              "tx_id": "T0017256",
+              "orig": "R017_loop1",
+              "dest": "R017_loop2",
+              "amount": 6439.99,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "017",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.8399
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.5123
+                },
+                {
+                  "feature": "amount",
+                  "shap_value": 3.3193
+                },
+                {
+                  "feature": "orig_tx_count_prior",
+                  "shap_value": 1.6501
+                }
+              ]
+            },
+            {
+              "tx_id": "T0015685",
+              "orig": "R013_hop2",
+              "dest": "R013_hop3",
+              "amount": 31026.82,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "013",
+              "typology": "layering",
+              "top_factors": [
+                {
+                  "feature": "amount",
+                  "shap_value": 5.7491
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.8191
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 1.4043
+                },
+                {
+                  "feature": "orig_tx_count_prior",
+                  "shap_value": 1.2591
                 }
               ]
             },
@@ -28935,172 +29191,56 @@
               "top_factors": [
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 3.8207
+                  "shap_value": 3.6656
                 },
                 {
                   "feature": "amount",
-                  "shap_value": 3.6336
+                  "shap_value": 3.4358
                 },
                 {
                   "feature": "dest_tx_count_prior",
-                  "shap_value": 3.5567
+                  "shap_value": 3.0802
                 },
                 {
                   "feature": "orig_tx_count_prior",
-                  "shap_value": 1.4118
+                  "shap_value": 1.3314
                 }
               ]
             },
             {
-              "tx_id": "T0017069",
-              "orig": "R002_loop0",
-              "dest": "R002_loop1",
-              "amount": 7137.04,
+              "tx_id": "T0014390",
+              "orig": "R011_loop2",
+              "dest": "R011_loop0",
+              "amount": 6231.03,
               "tx_type": "TRANSFER",
               "risk_score": 1,
               "is_fraud_ground_truth": 1,
-              "ring_id": "002",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 4.1713
-                },
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.9263
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.4057
-                },
-                {
-                  "feature": "orig_tx_count_prior",
-                  "shap_value": 1.0936
-                }
-              ]
-            },
-            {
-              "tx_id": "T0016822",
-              "orig": "R002_loop0",
-              "dest": "R002_loop1",
-              "amount": 5164.34,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "002",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.9971
-                },
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.6965
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.5955
-                },
-                {
-                  "feature": "orig_tx_count_prior",
-                  "shap_value": 1.3101
-                }
-              ]
-            },
-            {
-              "tx_id": "T0015895",
-              "orig": "R005_loop1",
-              "dest": "R005_loop2",
-              "amount": 5202.1,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "005",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.96
-                },
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.7601
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.6812
-                },
-                {
-                  "feature": "orig_tx_count_prior",
-                  "shap_value": 1.061
-                }
-              ]
-            },
-            {
-              "tx_id": "T0016252",
-              "orig": "R004_hop2",
-              "dest": "R004_hop3",
-              "amount": 35985.14,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "004",
-              "typology": "layering",
-              "top_factors": [
-                {
-                  "feature": "amount",
-                  "shap_value": 5.6848
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.2959
-                },
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 2.5014
-                },
-                {
-                  "feature": "near_threshold",
-                  "shap_value": 0.8997
-                }
-              ]
-            },
-            {
-              "tx_id": "T0016870",
-              "orig": "R017_loop0",
-              "dest": "R017_loop1",
-              "amount": 5385.48,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "017",
+              "ring_id": "011",
               "typology": "round_trip",
               "top_factors": [
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 3.7928
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.7418
+                  "shap_value": 4.0164
                 },
                 {
                   "feature": "amount",
-                  "shap_value": 3.541
+                  "shap_value": 3.4646
                 },
                 {
-                  "feature": "near_threshold",
-                  "shap_value": 0.8275
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.2652
+                },
+                {
+                  "feature": "orig_tx_count_prior",
+                  "shap_value": 1.8058
                 }
               ]
             },
             {
-              "tx_id": "T0016446",
-              "orig": "R002_loop0",
-              "dest": "R002_loop1",
-              "amount": 3380.04,
+              "tx_id": "T0016627",
+              "orig": "R002_loop2",
+              "dest": "R002_loop0",
+              "amount": 5344.8,
               "tx_type": "TRANSFER",
               "risk_score": 1,
               "is_fraud_ground_truth": 1,
@@ -29109,135 +29249,19 @@
               "top_factors": [
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 3.8229
+                  "shap_value": 3.8907
                 },
                 {
                   "feature": "dest_tx_count_prior",
-                  "shap_value": 3.2664
+                  "shap_value": 3.5932
                 },
                 {
                   "feature": "amount",
-                  "shap_value": 2.8619
+                  "shap_value": 3.3192
                 },
                 {
                   "feature": "orig_tx_count_prior",
-                  "shap_value": 1.6096
-                }
-              ]
-            },
-            {
-              "tx_id": "T0017233",
-              "orig": "R017_loop0",
-              "dest": "R017_loop1",
-              "amount": 6289.91,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "017",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.7241
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.6485
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.4459
-                },
-                {
-                  "feature": "orig_tx_count_prior",
-                  "shap_value": 1.2117
-                }
-              ]
-            },
-            {
-              "tx_id": "T0016382",
-              "orig": "R002_loop0",
-              "dest": "R002_loop1",
-              "amount": 4458.85,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "002",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.7987
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.6149
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 2.8195
-                },
-                {
-                  "feature": "orig_tx_count_prior",
-                  "shap_value": 1.1615
-                }
-              ]
-            },
-            {
-              "tx_id": "T0015756",
-              "orig": "R005_loop0",
-              "dest": "R005_loop1",
-              "amount": 5184.55,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "005",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 4.3628
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.896
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 1.6413
-                },
-                {
-                  "feature": "orig_tx_count_prior",
-                  "shap_value": 1.4087
-                }
-              ]
-            },
-            {
-              "tx_id": "T0017306",
-              "orig": "R005_loop1",
-              "dest": "R005_loop2",
-              "amount": 7156.25,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "005",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 4.1471
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.9236
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.0968
-                },
-                {
-                  "feature": "near_threshold",
-                  "shap_value": 0.8261
+                  "shap_value": 1.6685
                 }
               ]
             }
@@ -29247,10 +29271,13 @@
               "ring_id": "010",
               "typology": "layering",
               "recall": 1,
-              "precision": 0.714,
+              "precision": 0.5,
               "nodes": [
                 {
-                  "id": "R010_hop3"
+                  "id": "R010_hop1"
+                },
+                {
+                  "id": "R010_hop2"
                 },
                 {
                   "id": "R010_hop4"
@@ -29259,32 +29286,29 @@
                   "id": "R010_hop0"
                 },
                 {
-                  "id": "R010_hop1"
-                },
-                {
-                  "id": "R010_hop2"
+                  "id": "R010_hop3"
                 }
               ],
               "edges": [
                 {
-                  "source": "R010_hop3",
-                  "target": "R010_hop2",
-                  "weight": 5
-                },
-                {
-                  "source": "R010_hop3",
-                  "target": "R010_hop4",
-                  "weight": 4
-                },
-                {
-                  "source": "R010_hop0",
-                  "target": "R010_hop1",
+                  "source": "R010_hop1",
+                  "target": "R010_hop0",
                   "weight": 5
                 },
                 {
                   "source": "R010_hop1",
                   "target": "R010_hop2",
                   "weight": 5
+                },
+                {
+                  "source": "R010_hop2",
+                  "target": "R010_hop3",
+                  "weight": 5
+                },
+                {
+                  "source": "R010_hop4",
+                  "target": "R010_hop3",
+                  "weight": 4
                 }
               ]
             },
@@ -29292,22 +29316,16 @@
               "ring_id": "015",
               "typology": "smurfing",
               "recall": 0.545,
-              "precision": 0.667,
+              "precision": 0.4,
               "nodes": [
                 {
-                  "id": "R015_smurf0"
+                  "id": "A00116"
                 },
                 {
-                  "id": "A01881"
+                  "id": "A01703"
                 },
                 {
-                  "id": "A01101"
-                },
-                {
-                  "id": "R015_smurf1"
-                },
-                {
-                  "id": "R015_smurf4"
+                  "id": "A00886"
                 },
                 {
                   "id": "R015_smurf3"
@@ -29316,43 +29334,39 @@
                   "id": "R015_smurf2"
                 },
                 {
-                  "id": "A00116"
+                  "id": "A01101"
                 },
                 {
                   "id": "R015_collector"
                 },
                 {
-                  "id": "A01703"
+                  "id": "A01881"
                 },
                 {
-                  "id": "A00886"
+                  "id": "R015_smurf1"
+                },
+                {
+                  "id": "R015_smurf0"
+                },
+                {
+                  "id": "R015_smurf4"
                 }
               ],
               "edges": [
                 {
-                  "source": "R015_smurf0",
-                  "target": "R015_collector",
-                  "weight": 5
-                },
-                {
-                  "source": "A01881",
+                  "source": "A00116",
                   "target": "R015_collector",
                   "weight": 1
                 },
                 {
-                  "source": "A01101",
+                  "source": "A01703",
                   "target": "R015_collector",
                   "weight": 1
                 },
                 {
-                  "source": "R015_smurf1",
+                  "source": "A00886",
                   "target": "R015_collector",
-                  "weight": 5
-                },
-                {
-                  "source": "R015_smurf4",
-                  "target": "R015_collector",
-                  "weight": 3
+                  "weight": 1
                 },
                 {
                   "source": "R015_smurf3",
@@ -29365,18 +29379,28 @@
                   "weight": 5
                 },
                 {
-                  "source": "A00116",
+                  "source": "A01101",
                   "target": "R015_collector",
                   "weight": 1
                 },
                 {
                   "source": "R015_collector",
-                  "target": "A00886",
-                  "weight": 1
+                  "target": "R015_smurf4",
+                  "weight": 3
                 },
                 {
                   "source": "R015_collector",
-                  "target": "A01703",
+                  "target": "R015_smurf1",
+                  "weight": 5
+                },
+                {
+                  "source": "R015_collector",
+                  "target": "R015_smurf0",
+                  "weight": 5
+                },
+                {
+                  "source": "R015_collector",
+                  "target": "A01881",
                   "weight": 1
                 }
               ]
@@ -29384,9 +29408,12 @@
             {
               "ring_id": "007",
               "typology": "layering",
-              "recall": 0.667,
-              "precision": 0.333,
+              "recall": 1,
+              "precision": 0.857,
               "nodes": [
+                {
+                  "id": "R007_hop2"
+                },
                 {
                   "id": "R007_hop3"
                 },
@@ -29394,22 +29421,24 @@
                   "id": "R007_hop5"
                 },
                 {
+                  "id": "R007_hop4"
+                },
+                {
                   "id": "R007_hop0"
                 },
                 {
                   "id": "R007_hop1"
-                },
-                {
-                  "id": "R007_hop2"
-                },
-                {
-                  "id": "R007_hop4"
                 }
               ],
               "edges": [
                 {
-                  "source": "R007_hop3",
-                  "target": "R007_hop2",
+                  "source": "R007_hop2",
+                  "target": "R007_hop1",
+                  "weight": 3
+                },
+                {
+                  "source": "R007_hop2",
+                  "target": "R007_hop3",
                   "weight": 3
                 },
                 {
@@ -29426,11 +29455,6 @@
                   "source": "R007_hop0",
                   "target": "R007_hop1",
                   "weight": 3
-                },
-                {
-                  "source": "R007_hop1",
-                  "target": "R007_hop2",
-                  "weight": 3
                 }
               ]
             },
@@ -29438,52 +29462,52 @@
               "ring_id": "013",
               "typology": "layering",
               "recall": 0.833,
-              "precision": 0.714,
+              "precision": 0.833,
               "nodes": [
                 {
-                  "id": "R013_hop1"
-                },
-                {
-                  "id": "R013_hop0"
-                },
-                {
-                  "id": "R013_hop2"
-                },
-                {
-                  "id": "R013_hop5"
+                  "id": "R013_hop3"
                 },
                 {
                   "id": "R013_hop4"
                 },
                 {
-                  "id": "R013_hop3"
+                  "id": "R013_hop0"
+                },
+                {
+                  "id": "R013_hop5"
+                },
+                {
+                  "id": "R013_hop2"
+                },
+                {
+                  "id": "R013_hop1"
                 }
               ],
               "edges": [
                 {
-                  "source": "R013_hop1",
-                  "target": "R013_hop0",
-                  "weight": 6
-                },
-                {
-                  "source": "R013_hop1",
+                  "source": "R013_hop3",
                   "target": "R013_hop2",
                   "weight": 6
                 },
                 {
-                  "source": "R013_hop2",
-                  "target": "R013_hop3",
-                  "weight": 6
-                },
-                {
-                  "source": "R013_hop5",
+                  "source": "R013_hop3",
                   "target": "R013_hop4",
-                  "weight": 1
+                  "weight": 4
                 },
                 {
                   "source": "R013_hop4",
-                  "target": "R013_hop3",
-                  "weight": 4
+                  "target": "R013_hop5",
+                  "weight": 1
+                },
+                {
+                  "source": "R013_hop0",
+                  "target": "R013_hop1",
+                  "weight": 6
+                },
+                {
+                  "source": "R013_hop2",
+                  "target": "R013_hop1",
+                  "weight": 6
                 }
               ]
             },
@@ -29491,61 +29515,66 @@
               "ring_id": "000",
               "typology": "smurfing",
               "recall": 0.429,
-              "precision": 0.6,
+              "precision": 0.75,
               "nodes": [
                 {
-                  "id": "A01913"
-                },
-                {
-                  "id": "A01525"
-                },
-                {
-                  "id": "R000_smurf2"
-                },
-                {
-                  "id": "A00764"
-                },
-                {
-                  "id": "A01293"
-                },
-                {
-                  "id": "R000_collector"
-                },
-                {
-                  "id": "A01693"
-                },
-                {
-                  "id": "R000_smurf0"
-                },
-                {
-                  "id": "A01559"
-                },
-                {
-                  "id": "R000_smurf4"
+                  "id": "R000_smurf3"
                 },
                 {
                   "id": "R000_smurf1"
                 },
                 {
+                  "id": "R000_smurf4"
+                },
+                {
+                  "id": "R000_smurf2"
+                },
+                {
+                  "id": "A01293"
+                },
+                {
+                  "id": "R000_smurf0"
+                },
+                {
+                  "id": "A01525"
+                },
+                {
                   "id": "R000_smurf5"
                 },
                 {
-                  "id": "A01046"
+                  "id": "R000_collector"
                 },
                 {
-                  "id": "R000_smurf3"
+                  "id": "A00764"
+                },
+                {
+                  "id": "A01693"
+                },
+                {
+                  "id": "A01913"
+                },
+                {
+                  "id": "A01559"
+                },
+                {
+                  "id": "A01046"
                 }
               ],
               "edges": [
                 {
-                  "source": "A01913",
+                  "source": "R000_smurf3",
                   "target": "R000_collector",
-                  "weight": 1
+                  "weight": 5
                 },
                 {
-                  "source": "A01525",
+                  "source": "R000_smurf1",
                   "target": "R000_collector",
-                  "weight": 1
+                  "weight": 7
+                },
+                {
+                  "source": "R000_smurf4",
+                  "target": "R000_collector",
+                  "weight": 4
                 },
                 {
                   "source": "R000_smurf2",
@@ -29553,39 +29582,34 @@
                   "weight": 7
                 },
                 {
-                  "source": "A00764",
-                  "target": "R000_collector",
-                  "weight": 1
-                },
-                {
                   "source": "A01293",
                   "target": "R000_collector",
                   "weight": 1
                 },
                 {
-                  "source": "R000_collector",
-                  "target": "R000_smurf0",
+                  "source": "R000_smurf0",
+                  "target": "R000_collector",
                   "weight": 7
                 },
                 {
-                  "source": "R000_collector",
-                  "target": "R000_smurf1",
-                  "weight": 7
+                  "source": "A01525",
+                  "target": "R000_collector",
+                  "weight": 1
                 },
                 {
-                  "source": "R000_collector",
-                  "target": "R000_smurf3",
-                  "weight": 5
-                },
-                {
-                  "source": "R000_collector",
-                  "target": "R000_smurf4",
-                  "weight": 4
-                },
-                {
-                  "source": "R000_collector",
-                  "target": "R000_smurf5",
+                  "source": "R000_smurf5",
+                  "target": "R000_collector",
                   "weight": 2
+                },
+                {
+                  "source": "R000_collector",
+                  "target": "A01913",
+                  "weight": 1
+                },
+                {
+                  "source": "R000_collector",
+                  "target": "A00764",
+                  "weight": 1
                 },
                 {
                   "source": "R000_collector",
@@ -29607,11 +29631,14 @@
             {
               "ring_id": "004",
               "typology": "layering",
-              "recall": 1,
+              "recall": 0.833,
               "precision": 1,
               "nodes": [
                 {
-                  "id": "R004_hop5"
+                  "id": "R004_hop3"
+                },
+                {
+                  "id": "R004_hop2"
                 },
                 {
                   "id": "R004_hop0"
@@ -29620,29 +29647,21 @@
                   "id": "R004_hop4"
                 },
                 {
-                  "id": "R004_hop2"
-                },
-                {
-                  "id": "R004_hop3"
-                },
-                {
                   "id": "R004_hop1"
+                },
+                {
+                  "id": "R004_hop5"
                 }
               ],
               "edges": [
                 {
-                  "source": "R004_hop5",
-                  "target": "R004_hop4",
-                  "weight": 2
-                },
-                {
-                  "source": "R004_hop0",
-                  "target": "R004_hop1",
+                  "source": "R004_hop3",
+                  "target": "R004_hop2",
                   "weight": 7
                 },
                 {
-                  "source": "R004_hop4",
-                  "target": "R004_hop3",
+                  "source": "R004_hop3",
+                  "target": "R004_hop4",
                   "weight": 5
                 },
                 {
@@ -29651,9 +29670,14 @@
                   "weight": 7
                 },
                 {
-                  "source": "R004_hop2",
-                  "target": "R004_hop3",
+                  "source": "R004_hop0",
+                  "target": "R004_hop1",
                   "weight": 7
+                },
+                {
+                  "source": "R004_hop4",
+                  "target": "R004_hop5",
+                  "weight": 2
                 }
               ]
             },
@@ -29664,29 +29688,29 @@
               "precision": 1,
               "nodes": [
                 {
+                  "id": "R008_loop0"
+                },
+                {
                   "id": "R008_loop1"
                 },
                 {
                   "id": "R008_loop2"
-                },
-                {
-                  "id": "R008_loop0"
                 }
               ],
               "edges": [
                 {
-                  "source": "R008_loop1",
-                  "target": "R008_loop0",
+                  "source": "R008_loop0",
+                  "target": "R008_loop1",
+                  "weight": 9
+                },
+                {
+                  "source": "R008_loop0",
+                  "target": "R008_loop2",
                   "weight": 9
                 },
                 {
                   "source": "R008_loop1",
                   "target": "R008_loop2",
-                  "weight": 9
-                },
-                {
-                  "source": "R008_loop2",
-                  "target": "R008_loop0",
                   "weight": 9
                 }
               ]
@@ -29694,9 +29718,12 @@
             {
               "ring_id": "001",
               "typology": "layering",
-              "recall": 0.833,
-              "precision": 0.625,
+              "recall": 0.5,
+              "precision": 0.3,
               "nodes": [
+                {
+                  "id": "R001_hop4"
+                },
                 {
                   "id": "R001_hop2"
                 },
@@ -29704,19 +29731,26 @@
                   "id": "R001_hop3"
                 },
                 {
-                  "id": "R001_hop4"
-                },
-                {
                   "id": "R001_hop1"
                 },
                 {
-                  "id": "R001_hop5"
+                  "id": "R001_hop0"
                 },
                 {
-                  "id": "R001_hop0"
+                  "id": "R001_hop5"
                 }
               ],
               "edges": [
+                {
+                  "source": "R001_hop4",
+                  "target": "R001_hop3",
+                  "weight": 3
+                },
+                {
+                  "source": "R001_hop4",
+                  "target": "R001_hop5",
+                  "weight": 1
+                },
                 {
                   "source": "R001_hop2",
                   "target": "R001_hop1",
@@ -29726,16 +29760,6 @@
                   "source": "R001_hop2",
                   "target": "R001_hop3",
                   "weight": 4
-                },
-                {
-                  "source": "R001_hop3",
-                  "target": "R001_hop4",
-                  "weight": 3
-                },
-                {
-                  "source": "R001_hop4",
-                  "target": "R001_hop5",
-                  "weight": 1
                 },
                 {
                   "source": "R001_hop1",
@@ -29752,7 +29776,7 @@
       {
         "id": "forecast-ledger:briefing",
         "sourceProject": "Forecast Ledger",
-        "timestamp": "2026-11-23T21:49:55.136Z",
+        "timestamp": "2026-11-30T22:59:54.695Z",
         "title": "Forecast Ledger refresh completed",
         "summary": "2 forecasts sealed, 1 graded, and 1 explicitly refused by the eligibility rules.",
         "category": "risk-intelligence",
@@ -29781,10 +29805,10 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/Forecast-Ledger/main/site/data.json"
           ],
-          "retrievedAt": "2026-11-23T21:49:55.136Z",
+          "retrievedAt": "2026-11-30T22:59:54.695Z",
           "status": "OFFICIAL",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-11-21T11:00:00+0100",
+          "freshness": "source timestamp 2026-11-28T11:00:00+0100",
           "changedRecords": [
             "ledger"
           ]
@@ -29829,7 +29853,7 @@
               "dataset": "sts_trtu_q",
               "seriesId": "sts_trtu_q.EU27_2020.G47.VOL_SLS.I21.SCA",
               "role": "forecastable",
-              "fetchedAt": "2026-11-23T16:34:29.672273+00:00"
+              "fetchedAt": "2026-11-30T17:29:57.172349+00:00"
             },
             {
               "dataset": "road_go_ta_tott",

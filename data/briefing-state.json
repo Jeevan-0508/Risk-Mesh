@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-12-08T21:38:35.408Z",
+  "generated_at": "2026-12-10T00:27:31.444Z",
   "sourceStates": {
     "fomo": {
       "id": "fomo",
@@ -1491,17 +1491,17 @@
         "synthetic MO and candidate counts",
         "simulation freshness and state"
       ],
-      "retrievedAt": "2026-12-08T21:38:35.408Z",
-      "sourceTimestamp": "simulation day 78, 12:00:00",
-      "freshness": "source timestamp simulation day 78, 12:00:00; checked 2026-12-08T21:38:35.408Z",
+      "retrievedAt": "2026-12-10T00:27:31.444Z",
+      "sourceTimestamp": "simulation day 79, 06:00:00",
+      "freshness": "source timestamp simulation day 79, 06:00:00; checked 2026-12-10T00:27:31.444Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
       ],
       "origin": "GitHub raw snapshot",
-      "recordCount": 162,
-      "simulationDay": 78,
-      "fingerprint": "1b03d4b8fc005c67fcf45bb7bb643fad96f3a6f44d4575bc47c5e689348b6f81",
+      "recordCount": 164,
+      "simulationDay": 79,
+      "fingerprint": "c02e5b43fedb6d5d8b5c5c0141dc268701c8e0ffafc2fa25b9b2861a0553d6fe",
       "records": {
         "MO-0001": "0feb7d5b5575064bfb3b54504f56dbe31c377f593a989fab72e8962e0bf7f548",
         "MO-0002": "1c57dce81bfef1cfc493e2e6a7b537a4a1c12ef1d29e196d24f1a4bb1a89a4c0",
@@ -1642,6 +1642,8 @@
         "MO-0137": "6d2bf9db188a324d823733c921e0f9dbc591a0b4394307519a402cd310ba0e58",
         "MO-0138": "49fc3196b2ce8b56d5a5c610b7c32c3b0237a51f62f855f57424dcea212c9a06",
         "MO-0139": "acd554b081835797ec69777a7b70ba59da7783cfb34d27daaafc7ba2df2a2a80",
+        "MO-0140": "d557c8774da1ec9e6604025ef33c578b362db316b5faa49a4fb8d9bb426b54b3",
+        "MO-0141": "08d906573f77396544ddebceead617870da511f30967969b41749a891a6960d6",
         "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED": "315d0ddbe5e150bbabdd5c50a243af93934c253224131d9ff656f01939007e5e",
         "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN+UNEXPECTED_STOP": "d07e41fe4ea1b0fd276782c28adcb60cb1e86d488adf55f69a065087d8023cb4",
         "fraud-watch:CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP": "2f7060f90d7f25327b5711aabe7d9336c4f6e97a3cc82bf08e7bd31bd865e62a",
@@ -1680,18 +1682,18 @@
         "synthetic day, incidents and verdicts",
         "carrier-network snapshot"
       ],
-      "retrievedAt": "2026-12-08T21:38:35.408Z",
-      "sourceTimestamp": "2026-12-08T14:38:58.556Z",
-      "freshness": "source timestamp 2026-12-08T14:38:58.556Z; checked 2026-12-08T21:38:35.408Z",
+      "retrievedAt": "2026-12-10T00:27:31.444Z",
+      "sourceTimestamp": "2026-12-09T16:58:48.735Z",
+      "freshness": "source timestamp 2026-12-09T16:58:48.735Z; checked 2026-12-10T00:27:31.444Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 1,
-      "simulationDay": 78,
-      "fingerprint": "c4bd821822d19765be19f16779a37336599d25555f71724d11399b705fea2ea3",
+      "simulationDay": 79,
+      "fingerprint": "19abe75fcc4745835cd2122d4d057510a1f7fe7e2cde611e047deee3fb784911",
       "records": {
-        "snapshot": "811153cc08506c940d0bdc54c564f1d04c34390f4c3912dbb54cb0a780f41c84"
+        "snapshot": "ae6225c54261e89d79c7e02d709df9dc8427523827b96ed16cede91982afbbbe"
       },
       "error": null
     },
@@ -1839,7 +1841,7 @@
   },
   "payload": {
     "schema_version": "1.2",
-    "generatedAt": "2026-12-08T21:38:35.408Z",
+    "generatedAt": "2026-12-10T00:27:31.444Z",
     "headline": "Good morning, Jeevan. 7 source updates are ready.",
     "sources": [
       {
@@ -1876,16 +1878,16 @@
           "synthetic MO and candidate counts",
           "simulation freshness and state"
         ],
-        "retrievedAt": "2026-12-08T21:38:35.408Z",
-        "sourceTimestamp": "simulation day 78, 12:00:00",
-        "freshness": "source timestamp simulation day 78, 12:00:00; checked 2026-12-08T21:38:35.408Z",
+        "retrievedAt": "2026-12-10T00:27:31.444Z",
+        "sourceTimestamp": "simulation day 79, 06:00:00",
+        "freshness": "source timestamp simulation day 79, 06:00:00; checked 2026-12-10T00:27:31.444Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
         ],
         "origin": "GitHub raw snapshot",
-        "recordCount": 162,
-        "simulationDay": 78,
+        "recordCount": 164,
+        "simulationDay": 79,
         "error": null
       },
       {
@@ -1900,15 +1902,15 @@
           "synthetic day, incidents and verdicts",
           "carrier-network snapshot"
         ],
-        "retrievedAt": "2026-12-08T21:38:35.408Z",
-        "sourceTimestamp": "2026-12-08T14:38:58.556Z",
-        "freshness": "source timestamp 2026-12-08T14:38:58.556Z; checked 2026-12-08T21:38:35.408Z",
+        "retrievedAt": "2026-12-10T00:27:31.444Z",
+        "sourceTimestamp": "2026-12-09T16:58:48.735Z",
+        "freshness": "source timestamp 2026-12-09T16:58:48.735Z; checked 2026-12-10T00:27:31.444Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
         ],
         "origin": "GitHub raw snapshot",
         "recordCount": 1,
-        "simulationDay": 78,
+        "simulationDay": 79,
         "error": null
       },
       {
@@ -28227,9 +28229,9 @@
       {
         "id": "fraud-watch:briefing",
         "sourceProject": "Fraud Watch",
-        "timestamp": "2026-12-08T21:38:35.408Z",
+        "timestamp": "2026-12-10T00:27:31.444Z",
         "title": "Fraud Watch simulation state changed",
-        "summary": "Synthetic simulation day 78 contains 23 candidate methods of operation and 0 open investigations.",
+        "summary": "Synthetic simulation day 79 contains 23 candidate methods of operation and 0 open investigations.",
         "category": "risk-intelligence",
         "importance": "medium",
         "evidenceType": "SIMULATION",
@@ -28258,23 +28260,22 @@
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
           ],
-          "retrievedAt": "2026-12-08T21:38:35.408Z",
+          "retrievedAt": "2026-12-10T00:27:31.444Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp simulation day 78, 12:00:00",
+          "freshness": "source timestamp simulation day 79, 06:00:00",
           "changedRecords": [
-            "MO-0137",
-            "MO-0138",
-            "MO-0139"
+            "MO-0140",
+            "MO-0141"
           ]
         },
         "details": {
           "simulation": {
-            "day": 78,
-            "timeOfDay": "12:00:00",
+            "day": 79,
+            "timeOfDay": "06:00:00",
             "activeSignals": 5,
             "openInvestigations": 0,
-            "totalCases": 139
+            "totalCases": 141
           },
           "candidates": [
             {
@@ -28394,174 +28395,6 @@
             }
           ],
           "methods": [
-            {
-              "id": "MO-0128",
-              "status": "DISMISSED",
-              "classification": "KNOWN_MO",
-              "confidenceBand": "MINIMAL",
-              "noveltyScore": 5,
-              "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-              "entities": {
-                "truckId": "TRU-017",
-                "driverId": "DRI-006",
-                "trailerId": "TRA-008",
-                "carrierId": "CAR-005",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 6200182,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 6200400,
-                  "type": "FALSE_MILESTONE_STAMP"
-                },
-                {
-                  "t": 6200458,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 6200700,
-                  "type": "FALSE_MILESTONE_STAMP"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-004141",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 6200182,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004140",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 6200400,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004143",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 6200458,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004142",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 6200700,
-                  "facilityId": null,
-                  "facilityName": null
-                }
-              ]
-            },
-            {
-              "id": "MO-0129",
-              "status": "DISMISSED",
-              "classification": "KNOWN_MO",
-              "confidenceBand": "MINIMAL",
-              "noveltyScore": 28,
-              "signature": "ACCOUNT_TAKEOVER+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-              "entities": {
-                "truckId": "TRU-014",
-                "driverId": "DRI-013",
-                "trailerId": "TRA-029",
-                "carrierId": "CAR-008",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 6273000,
-                  "type": "ACCOUNT_TAKEOVER"
-                },
-                {
-                  "t": 6274029,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 6274200,
-                  "type": "FALSE_MILESTONE_STAMP"
-                },
-                {
-                  "t": 6294900,
-                  "type": "SEAL_MISMATCH"
-                },
-                {
-                  "t": 6310913,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 6311100,
-                  "type": "FALSE_MILESTONE_STAMP"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-004192",
-                  "signalType": "ACCOUNT_TAKEOVER",
-                  "contribution": 1.8,
-                  "reliability": 0.6,
-                  "at": 6273000,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004194",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 6274029,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004193",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 6274200,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004204",
-                  "signalType": "SEAL_MISMATCH",
-                  "contribution": 2.3,
-                  "reliability": 0.75,
-                  "at": 6294900,
-                  "facilityId": "FAC-009",
-                  "facilityName": "Inland Depot Sud"
-                },
-                {
-                  "signalId": "SIG-004222",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 6310913,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004221",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 6311100,
-                  "facilityId": null,
-                  "facilityName": null
-                }
-              ]
-            },
             {
               "id": "MO-0130",
               "status": "DISMISSED",
@@ -29362,6 +29195,148 @@
                   "facilityName": null
                 }
               ]
+            },
+            {
+              "id": "MO-0140",
+              "status": "DISMISSED",
+              "classification": "KNOWN_MO",
+              "confidenceBand": "WATCH",
+              "noveltyScore": 28,
+              "signature": "CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
+              "entities": {
+                "truckId": "TRU-008",
+                "driverId": "DRI-031",
+                "trailerId": "TRA-009",
+                "carrierId": "CAR-005",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 6700200,
+                  "type": "CARRIER_UNRESPONSIVE"
+                },
+                {
+                  "t": 6701100,
+                  "type": "HANDOVER_GAP"
+                },
+                {
+                  "t": 6701601,
+                  "type": "HANDOVER_GAP"
+                },
+                {
+                  "t": 6701700,
+                  "type": "FALSE_MILESTONE_STAMP"
+                },
+                {
+                  "t": 6710400,
+                  "type": "DUPLICATE_ASSET_ID"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-004498",
+                  "signalType": "CARRIER_UNRESPONSIVE",
+                  "contribution": 1,
+                  "reliability": 0.5,
+                  "at": 6700200,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-004500",
+                  "signalType": "HANDOVER_GAP",
+                  "contribution": 1.1,
+                  "reliability": 0.55,
+                  "at": 6701100,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-004502",
+                  "signalType": "HANDOVER_GAP",
+                  "contribution": 1.1,
+                  "reliability": 0.55,
+                  "at": 6701601,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-004501",
+                  "signalType": "FALSE_MILESTONE_STAMP",
+                  "contribution": 1.7,
+                  "reliability": 0.55,
+                  "at": 6701700,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-004509",
+                  "signalType": "DUPLICATE_ASSET_ID",
+                  "contribution": 2,
+                  "reliability": 0.65,
+                  "at": 6710400,
+                  "facilityId": "FAC-002",
+                  "facilityName": "South Gate"
+                }
+              ]
+            },
+            {
+              "id": "MO-0141",
+              "status": "DISMISSED",
+              "classification": "KNOWN_MO",
+              "confidenceBand": "MINIMAL",
+              "noveltyScore": 46,
+              "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN",
+              "entities": {
+                "truckId": "TRU-013",
+                "driverId": "DRI-021",
+                "trailerId": "TRA-018",
+                "carrierId": "CAR-008",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 6711300,
+                  "type": "STAGED_BREAKDOWN"
+                },
+                {
+                  "t": 6713076,
+                  "type": "HANDOVER_GAP"
+                },
+                {
+                  "t": 6713100,
+                  "type": "FALSE_MILESTONE_STAMP"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-004510",
+                  "signalType": "STAGED_BREAKDOWN",
+                  "contribution": 1,
+                  "reliability": 0.5,
+                  "at": 6711300,
+                  "facilityId": "FAC-002",
+                  "facilityName": "South Gate"
+                },
+                {
+                  "signalId": "SIG-004513",
+                  "signalType": "HANDOVER_GAP",
+                  "contribution": 1.1,
+                  "reliability": 0.55,
+                  "at": 6713076,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-004512",
+                  "signalType": "FALSE_MILESTONE_STAMP",
+                  "contribution": 1.7,
+                  "reliability": 0.55,
+                  "at": 6713100,
+                  "facilityId": null,
+                  "facilityName": null
+                }
+              ]
             }
           ],
           "label": "SYNTHETIC SIMULATION — not real-world fraud cases"
@@ -29371,11 +29346,11 @@
       {
         "id": "shadow-network:briefing",
         "sourceProject": "Shadow Network",
-        "timestamp": "2026-12-08T21:38:35.408Z",
+        "timestamp": "2026-12-10T00:27:31.444Z",
         "title": "Shadow Network synthetic snapshot changed",
-        "summary": "Synthetic network day 78 was refreshed: 0 incidents and 0 verdicts are recorded in the latest state.",
+        "summary": "Synthetic network day 79 was refreshed: 1 incident and 1 verdict are recorded in the latest state.",
         "category": "risk-intelligence",
-        "importance": "low",
+        "importance": "medium",
         "evidenceType": "SIMULATION",
         "sourceType": "SYNTHETIC",
         "links": [
@@ -29396,19 +29371,59 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
           ],
-          "retrievedAt": "2026-12-08T21:38:35.408Z",
+          "retrievedAt": "2026-12-10T00:27:31.444Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-08T14:38:58.556Z",
+          "freshness": "source timestamp 2026-12-09T16:58:48.735Z",
           "changedRecords": [
             "snapshot"
           ]
         },
         "details": {
-          "day": 78,
-          "generatedAt": "2026-12-08T14:38:58.556Z",
-          "incidents": [],
-          "verdicts": [],
+          "day": 79,
+          "generatedAt": "2026-12-09T16:58:48.735Z",
+          "incidents": [
+            {
+              "id": "INC-79-1",
+              "day": 79,
+              "kind": "anomaly",
+              "severity": "low",
+              "carrierIds": [
+                "CAR-0051"
+              ],
+              "laneId": "LN-008",
+              "groundTruthFraud": false,
+              "causalTrace": [
+                "Carrier CAR-0051 legitimacy 95.0 is well above the corruption threshold.",
+                "A one-off operational anomaly on lane LN-008 tripped a detection rule with no corroborating signal."
+              ]
+            }
+          ],
+          "verdicts": [
+            {
+              "event": {
+                "id": "INC-79-1",
+                "day": 79,
+                "kind": "anomaly",
+                "severity": "low",
+                "carrierIds": [
+                  "CAR-0051"
+                ],
+                "laneId": "LN-008",
+                "groundTruthFraud": false,
+                "causalTrace": [
+                  "Carrier CAR-0051 legitimacy 95.0 is well above the corruption threshold.",
+                  "A one-off operational anomaly on lane LN-008 tripped a detection rule with no corroborating signal."
+                ]
+              },
+              "verdict": {
+                "eventId": "INC-79-1",
+                "decision": "clear",
+                "confidence": 0.93,
+                "reasoning": "CAR-0051 shows an average legitimacy signal of 95.0 on a low severity flag. Recommending clear."
+              }
+            }
+          ],
           "carrierCount": 120,
           "relationshipCount": 0,
           "label": "SYNTHETIC SIMULATION — not real carrier-network intelligence"

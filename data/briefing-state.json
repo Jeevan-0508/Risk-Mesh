@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-12-18T15:59:31.167Z",
+  "generated_at": "2026-12-19T15:15:38.627Z",
   "sourceStates": {
     "fomo": {
       "id": "fomo",
@@ -14,15 +14,15 @@
         "new external freight-risk signals",
         "source titles and links"
       ],
-      "retrievedAt": "2026-12-18T15:59:31.167Z",
+      "retrievedAt": "2026-12-19T15:15:38.627Z",
       "sourceTimestamp": "2026-12-17T19:01:17.000Z",
-      "freshness": "source timestamp 2026-12-17T19:01:17.000Z; checked 2026-12-18T15:59:31.167Z",
+      "freshness": "source timestamp 2026-12-17T19:01:17.000Z; checked 2026-12-19T15:15:38.627Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
       ],
       "origin": "GitHub raw snapshot",
-      "recordCount": 1504,
-      "fingerprint": "cab8c3a56c770ab32ac2999aed22ef28f0f8cf0932e68fe43047c2848a8fa4fb",
+      "recordCount": 1527,
+      "fingerprint": "c11243ed498ad81275f0f775c693fc1a1112931dc3d530f3148f0a47d09de80a",
       "records": {
         "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGQTJVX2Uxajk1OU95QjlCanZtR01rZ0k4T0k1SDdNTDBlM3B6d3RLMVpXc056eTlkOFJOYWtkMktmdzFTbnJ6X1RtYi04Ymo3SVZTZFRmcw?oc=5": "6d0448978fb26ed82decc3444796019c52412248179b5157ba609a0101b0cf0c",
         "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMWd5SUtZcC1BUmVvdkxPU1BPdWJDWUpNMGpua3pKMDl5ZFhJZkJSaVNacWhIUktHVjhVajdNQ3RWTGFJSFZ1Y0lfM0Z6RmxoYW9yOTBfSmZ4OV8xbVZaZ21yZ25jN1A5UUN5djBTV3d3aTJpdUVVTHRSNEJvVzBRcg?oc=5": "64eb9fbfbd598648f99d5c973780aab2529733f101fb5135c16d681da833bb5b",
@@ -1527,7 +1527,30 @@
         "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenlFWE9oZDROX3k2MU9MenRQREJldGJSQzExVnI2RUZGWDdtMWhtbFhHcklWYWxsd3ZnNW9aZUhIbEpuY0FaVGVsMW95ZnZTenZ5bjJDaHRuc1ZZbTRYamZCVmpma2pnWUZlNDVKUWc4aUlMUjJOeVZubk91ay10cGN4aWNZZ3ZLYzBreFpLMGFMUEhScW1uMDUyMGxBUGZyQXB4M29R?oc=5": "12eec1f7030a7f8c7825e4645ef49a4e230189e79dec6fe334d7556210bf8f93",
         "https://news.google.com/rss/articles/CBMivAFBVV95cUxONmtNaHpzY0dEa0JfSDlCZElUbUtQQ3U0alpwemRZVDRkUTVaSm9rOVgxcklHRXp6ZEhBQWtNZTJkMVNwdElqWWNnUS1PTF81VUhtWENGWjFibl9jTk5wSUR6QzBORUloV0lydEZDakF6N3BwZlFHVE9YR1VHRHNiR3F1YVVEME5SRC1tQjdDdmI3cDd1eXFIcl9UNm50U3psLUR6VTd6SG13Tk5HN1NjbzhzdG8yV3JXTk1Bdg?oc=5": "f34f373df369b350bb25f16a7beaa3f791a5ba9f940b5ae8ff773eb078cd55c5",
         "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjNaZHpEVDdjRDVRSmtoV2hGRWN6V0NOa1BuZXV4T3d3SUV1OEVoenhZYUotTE04NUZHRGJmUjk4SHh2THdLeVplUm80YTA5QWQ0dDRMc2doNkxiSWlOQUNMM2RqMDhMTlBwdS1XNE5ISktFQkZJd2VoNGU5QmtNR1pGUGYxMWlMUjRRd09WNG1fcFV6Yi1BT28xRlg4dUo3UFdXODJOcWlXRy1ZU1NvUTdlT3hSWm9rbkJ3MDZlWGwtdDhnVnYwOWNwUWRNTjZQVFE?oc=5": "aeb3984cce1b47db6845800fbd911238f5e49c899045aae53924e5352fc378da",
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlc1SlZXazBRenB4U0JGU1pCcXNCTGRYT1hxSW9oWEQtb01IQ3JOc0pURi0xeHFIcUc2TjlVTXdoTlFrU1ZQQ1hTN19KcnF3NThoQV9zQ1l5T3c3RVlSOHRmSEVqcEQ5NkRRZUpEcGstMExsdlMtR1EybTUwRndQV2tYd3hBQWtTbmc?oc=5": "e61e0c7b61383f8d49ae91213e4ce708be2d50d44fff06b74ff1e1c441e0c9dc"
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlc1SlZXazBRenB4U0JGU1pCcXNCTGRYT1hxSW9oWEQtb01IQ3JOc0pURi0xeHFIcUc2TjlVTXdoTlFrU1ZQQ1hTN19KcnF3NThoQV9zQ1l5T3c3RVlSOHRmSEVqcEQ5NkRRZUpEcGstMExsdlMtR1EybTUwRndQV2tYd3hBQWtTbmc?oc=5": "e61e0c7b61383f8d49ae91213e4ce708be2d50d44fff06b74ff1e1c441e0c9dc",
+        "https://news.google.com/rss/articles/CBMikgJBVV95cUxOb3JtSTJOSnFzRjNPcWpRaDZaNG14Uk9aSTZxR3BjYmxOdDNzTDZPTE9yUkQyZWh5b0d6Q0xRbUEtS3YyYUZmcmRZRmNhS0U1RVhXXzAtWFVqVXhBR2QyYU1zNWdaNDBibHRGVUcyY3FkMXJrMzFhYXdmcHBicm1mVGpCbGYxNTVHS3ZDdmRubXdNSF8waUxLeWtPS0lTbUhWR1k4TG8zQXhOTXl4S3E5dmZJYWVsU0Zhek5Ld01UT1Q1NDRicmRDOEFWOG1WMDNQVHBzWlJ3aFZ5WjFjMENCV0FvQ3JYVmRiSS1Cc0RJT0VyZVBYYWg2WXRERkhSRTV6WWx1WkU2WV9HSGFPbHdjNHJB?oc=5": "466f35547b01e22564f7314693da0c2158c8de0697b4c858f265f9eb42685724",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdWhIaVlScVdRLVJXbVMwLWFSX1VxUG1oU08xV3hZdEs0b0tTUUZRODF4aHIxWWktb25NQ1pxOFZ5VmFNTFVJejB6bzkxY0RhdWJ5SFZFSW1EaFhhd3YtdmJYU19RXzJDNGpDbkVrVGk4dw?oc=5": "031e0fadd45a88a2972780b36045804c5ff20dcc343c0ea3713383d9b548ae21",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0VqTHRoV182YlFVS1Znak1KQzlFazE2eGpXY2U5a012a1Z3aF83azRWcjJtY2FPWWdMNWV2VTREcm5faHY5NVo0YXJYM0gtVU4zT0g3d2l4cXZpWnBhYS1EMTBLUmp4UjZ5a0tSSmhMX3BFVWdMZkJTRHpvY041bmlsamJRNUFYVDRRYzNKTzNyS0JT?oc=5": "aa4c87a5d6ba83ea9e7fb597fe15b45421857dfb5cea2a997845b8b2b887c18a",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNfY0NpYW1zUE5DOEM4eHp4ZGRUQkNTV2V4M0xLa2VpOUFESjZLMjRVVGFobXlZTUZiR0NjTEhyVzRqcG5QblVhTzBlelN1Vk90bEFQeDBtLV9zdHlUQnc4UlBwUzNacGh6WHdUQWEyYlhzYVhZYlduclZBNTVFXzJPRkdwZ3dPalhKTWo2WXdyUDlXRTNFV1BweF9EMExraG14RkctckNMUUxMYjNobzFnNnlXMTVvelE?oc=5": "9d869305176cb7b62825477c13207530400e278815c53e1f1ccc784952d6d294",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOFV4Um1jbmFxd3ZSUDh2VWRheFN6VlJEMXZrdkR5YnZndlk4ZDNkWUxwRmIxWFJxbWxyMzc3RFVqWXpRczFMSWJIcGV5NFBxa3AwVm5Pc25FeDNPLUcxczF0OFFzMW83TENxdG5Idk9tN21RZjdEMHMtbGhQcW9pVHVQd3lXTUtuR2FfbnFTTGs0ZHF0dW91X2o1WE14RFBBa3kxMFlHQUpVRWpwTEg5NGhUeEFGVUJPNmkta24zX1FyczhhMmg4Yk1RcGItaFU0Vmc?oc=5": "e367b2dd16d4b4c000b3cdd4b176408c000b2af01bf839df937e2814fda60061",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlAwSndZREEyVTN6SjNTSkJtTm9NVXJuN3kxaXZsc1lfSEhGUHBacEowdEF6aTFQUVpKZC11Q0RWTkR3MDZnZ3ZQanBGSFJHWkhRTDZxa08tTVZHV2tNVVQ2eWYyWDg1VmVwOUdmVlZtS0JydGM4emZWbUhQYnp1d1pTT25xaGxoMEM0clQyVVJDQjdDRkpuQUZ5OXBxNkZycFdMY2xRbUtaYzRsNV8wNWFTTFNMUlE1cnFkTm5OZFZZUUVvNG95VQ?oc=5": "2b792713a9e8b47b4f1b3902620e70e22c58dc74b08a30209eba497be009082b",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE02ZnVhRVdwUUNFdElJdUR6Y09zOFZOWW5IeHlDbmhTU0JwQXFKWXFydEh2dmotM3diS21TdnQyVnMxVDBSeW9sTmkzVmp1Y2tGaXlILVdLVlgyOG52a19Yb2tPWGNZWlItcW5JcW1ZUlBjQUU?oc=5": "65aab19d0a4fc0fe42c0cdb58820110aea35864499d93eae7f35a675a36468e2",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxObi1ocVdBb0haVFZ1WDhiZ0VDakFVa0xJbFVRNzNWQkg1SjVPUjlDUVV4bHRna3BsbWtkZFhMd29tOGR3Z1BiTl9KMmhBZEZqaG9Nbko1SHRLN3BUclJrQ25IeFFVWnVWbk1jTlFWdW96a0V5ejE1V0dWazAzRTdDZWRVa2hfRDh2Q0xtSTdDMkxpWHlRUERVek5HWUExTXRqcHUwc2J4R1p4djNCaGFGZdIBtgFBVV95cUxNWjlrR1lFX3RSQ1Rhbzd3YjhUS0YxbnZrZ21vdjlQZHhZMGZ3WVp2Q2hlM2xuY0pyQk1yVV9uQTQwVGEydEFHRXZWQ3NrZTB5eGVpMlR3eWpiei0yNXhJdlNmNXdJU3ZmVG0tVk1WM1huSUtWMFNWZC05Z2FsSzBtckR3RUxxa2twM0pCam0xSmY0Y05tSHNPRXFKMGJ5Q250U2czQkwtY1BiN09KanlsRmNIUURMdw?oc=5": "3fa8e44dceff5798e2ce65106146c0149d0e95fad598b5c94905a29212ca6004",
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vV3hGems4a1puZUtLWkpvQUNmRkpZd1VDc1lkRkRjbDM4eVg0aTl3MzFtc1JmOTFxT05tNE5IR2l4SHNYOWpMSm8tWDdwOHN0d3l0SQ?oc=5": "26588693d303115e841f9140d72acf097f21564df6530c3913b5bc1cf667406d",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdi1hcFp3WmRCTVZXaVB2QldpRk9yVzZIRnkyYXVmZmI2SHRiWEJVYzlKemhYQ0dwaU90dHJVbXZ6TnFMYTZWMHUwZkJ0dUpVMWdlelFWMC1ORzROaXUwYkg5ZmdUWGg0bWxtdnFWVmZvd0dZQ0pFRzNWeG55d0xzd2hkNDlXbVp6UExOelFyODg2TWtlSjF4b0ZvNlNpSUVicXBtbUgxdzVFSmREZjhQaEk4dlIwQWJrSklPR21nbllKbkxyZDhuSDBGVGdzc1BoSEE?oc=5": "7933bfd7b554cdd3d1ccf670bb8358886bdac2168c2415d4337b8431221eb6f7",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yV3l3dFk4dDVENXJjSnU5OXpFOTk0cVg0VV9tREJtU2dqWGRLZmU0OHlMMHdYQ1ZqeUc5dktGbVZidFFDR0VzLWQzMzNiOWpyQmlpbFBEZ0VvVEZGTjI0clBGUHNCcEU?oc=5": "0062d779cbda6b62f4bc641ac7439f8f185b98f761c4a8673f57efd6eea8c8d8",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTF9ROElpbWc5YmFXbGlmbFZhNENDU3RUX1Bvb0JGSkFRbDFmYTBrbExOczloanNLcFRyOHkxaUp0NkdsUDU2MEFJMTBLS0diUmRGUTBvN3NYS0pyckpaVmpGajdLdFE3SWlKcVZ2eE9xWU9nNC1sN0g2OV9BSmd5a05TMTNabDA?oc=5": "ff828f6c4ca01a5eaa15a36819c433beba60c6d1339c39092bca2b24375f041a",
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmMzVzhXZGpvTTAxbEJjUUU5STFpUmF6eS1za3dzcjJfcWFLRkhxNWMzUWEzV3hZdXl3cmd0dGltZzk1Vi0waDZ0aS1ZLXRna0dKb1NpSmNOTDhuRmtzc2kzZk1DeU5JVHhOTVBXTDZZT1VPQUN0RWllOHZtdUdKVWhrV2JDSmd6Tm82VUxScFpZQkNKN3oySmpoWWw4NHhnV0RKUGZnRWZaU2dHWEE4WmN2bzF4a0Q3ZUhQYkUzYzIzMk1DZElXRXRQejV5aFZtRk5SeVgzR2pyRDNpOXV4NFc4QkJacnF6UWdN?oc=5": "fd3a57fd083f9e5fb3d8e1ed56f2c18df31f60d376631beee2302ed646b96467",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0FFTTRzQUxsRDB1Ujh4NGVWeXAwaE9Dblk1UTlHTWZHdk1nREI0Z2NkeEJNMktBUzRKY0JaV0tHdnVMaVBacWM0cndqY1BVNjBLN2lySFc0MVZuNjlEUkxmMFRzaUpNYzNBLWhmNk41ZnozZlhmeVQ0YzFJWHFVSHdCLTl4eDV5MEo1T3R3TGJOcUl1SlNLTWNrUFdTenpzYkJHTQ?oc=5": "0e2700298b32495b66373b8c3b5b825af586798f8949ee7f3c38cc10f0cdcc9f",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMU9lUDgyWmNkcGNHeWNvbDBUMzQ3bzJrM09tcGNWOTdYcnVOWTRlYjBENVFYZm1CUnZtZURtOU02TU9iSE1nck9nRDlteFZ2Y2RfQzA3bUk4Z3hnUzBFaU9aOWM1QUVnWHoxRk9RRVJ2dnBTcjFvZGMxaVJmb1JCcW4tQ0dMQXMxWHVPOXQ3aGxvMmoyWjlIcXpYa2stQjVVTS1F?oc=5": "4a79542c4fe8d04b4413e9aee2f81e305172345576da8b904cc08693755cb3ee",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVhTTDJ5ay1HRFVHaHFScHJhTEw4aVo0alpnY1hTWHloN09KbjFFZzJOLVhybmZXNHRXbjV6ajFXZWtYN05yVl9QdVBtNjNMQ1FqbWRHTHg3RzhfX0NJSWNqaEVmRWtVTFlra1Z4WTZVOEswTHh1eGtzWHVLX0FJSm8wVGdwMnVKaE9IaDZnNWg2anM1cnpqQ241dTJWcXVQU1p5cHdWdnpkWU5xRloxQlBEcjloZ0FYWFN0NEhoMkpqUTZWeHc?oc=5": "2b2cc43ae5421f922640a8b5d1af651a3bcd4c335598ea01e8f26a72133428cf",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWEJXUUJ3NDN5RE5rOElKVjNpYXltVWhUZ0xMazR5dzdtMWJKTnV5UWFhOFRIcl9kLTZaRjdDQVhEeWRsSGNvTkZ0QXdYYjh3Z2hYcl9wMG1ZenR5R2dUck9halJXVXFTeTlWZUlSVndDaFF3MTRMOXNiSmVPekVJaUZIclo0RUpTYnNzWG1R?oc=5": "04d1c0043e0e513049b2455c0dc2c9ad67915aedec07f6d73db819f425fe2a2b",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXhNb0tRRDRFa2tZV0ZzdWxucm5RX0ZBUnJSOFBGWTlKVzhEQ2JnRjZPdFpDc2t3c1EtZXV3b0Z5X1BIVFIyZ0dwSjVrZ0M3TktQVUxmQTVYTUhXdUtEa1BKR0duNDU3WDFOOTFBVmUyQ0tmWXlMdFRIbG1WbGdQcG5MQ0xEVUh1TEthcXlSZE00ZXEtbzloaTZ2aTh4a2JxLUNjVUxlTm85NS1wLXJNdFhDVXJLQQ?oc=5": "2cb1dfab709ba8599d72c841a8ce77007825bcd6db5300117d6552ec5ce60142",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1pVM3huQjF5c1F3V3BTcDA0MEhtNXJjdlgxSUlJXzRWeGg5M1V2b2hJRlk5UEJMRUZUaEgtU2RNZTZOMHNRZnJmTUNoTzVmQUQ0clA5TFMwRWtlaHh1THQ1OTJjZFg4cW9SS252dzNXYkVDODg5SmhFTDJnME9jN1RHa21ZMlVlZ3U4U2pTZDhOb1hmbG1rZlJ3dHJ6bkZ5blRkY3dUSlBzRkE?oc=5": "c6464e9e996e6a2e6a1e37b43962219657a771ccd4c47dda574495f69411c81b",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zdFFfMWVoUFM1T0N5SHZCcy1FN1NlMTk4U2ZsREJOOVluX0RLeU80cTRITk9CUVZGTm5WOUhKWUtYUXlVMVo2NkVpVTFlbDB6S2o0T0pER3hzbDZtbGZyVThIVmxOT0XSAW9BVV95cUxOQ0pmeGt6ZGptSUVnUHVVSlU3VmRzU2lyRTcydXZKUDNwQmVJWVpnejREOF9vaFRGejFGWTEtd29PSmhBaVJNbnJsaEEzM2stQXEyS0dYUjdFRGkwR1c5aFRGQS1yNGladldIdF9VNGs?oc=5": "40ab67a86892f37f79ba98eab7861939ffe400b295c1681a6fc98ba3f87a273e",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE00X2gwV29QRF9YT1pEVjlobS13dGNkSk85MlptQzM1Y0hzN3pfb21QUGFrRXN4eEU2X3BoMEpWOFM4TWgzM3RxNHN4cjdqNHhtai1hTXBBQl84RC1VRm1FdjdQMzA3R0YyVTF3ZzhvZW9IaXFlYThWT09YaE1GQVd2ejl2ZEN4dEFVNQ?oc=5": "51e185a94f2db792ee124db16d1222559661d0184e42b230a54d78c5c56e8be3",
+        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNVBzQml6YnZKRi1rUHhmV1JDWkRJcVViOEpVS0pFUExlT2ZuMzd4NWZGZ0VWeVMzVnk4eHMtd01aRy16MThiVWFDeVFWWU0tekFsNkdGQjRaZ2QzaUM1ekM0azRkSDdLYUZ5VTFCVzZBZ2xVUmw1Nzl0WGQwWlp4SUFJOXlBUzJkdXV4MjFhT01haTJEYWRLQ3hzOTU1a2U4NjlvZWFjaEk5YzFKeHgtNC1QOXA2YkgzUmdvYU0yMEZ5d29maDFwdWg1ZXg3eE9YOS0yajc3VXJ5aUJ2b2lJX240OEpmcVV5cEZwUlAwQzVKWTlSbnB1M3RB?oc=5": "844fde3af074267b8f336df6b752469993f93567dda5b8a017adaaabf0ecb7db",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3pRRzdiMHZsaU5WRWREdzFQLUd1SmNtS2dmWW5NdGNPYUhKcjZoTGRuSlhkWWZ4LWJBbUdWYzNTZ3JTSEFSeUZCdHpVZzJVVHJfWHhfNTB5QlE0U3VDbmwzM1VybWc0M2RvcTIzcVFNVzFOUzM2bzJ5enI5UmpxMUdvZDQ4QVg0b1VxelVxWWY0Y3AwRzloYXQ5QmtibVNPcTdRcVhVSFRmS0Y5SjlSQ1RDWVpKZmJHdFc1SHg0eFFMVDA?oc=5": "30bee9f0ccbd9ba75f9959a99a54403ffea1ce7c46e9a2d01eab1690dccb400d"
       },
       "error": null
     },
@@ -1543,17 +1566,17 @@
         "synthetic MO and candidate counts",
         "simulation freshness and state"
       ],
-      "retrievedAt": "2026-12-18T15:59:31.167Z",
-      "sourceTimestamp": "simulation day 88, 00:00:00",
-      "freshness": "source timestamp simulation day 88, 00:00:00; checked 2026-12-18T15:59:31.167Z",
+      "retrievedAt": "2026-12-19T15:15:38.627Z",
+      "sourceTimestamp": "simulation day 89, 00:00:00",
+      "freshness": "source timestamp simulation day 89, 00:00:00; checked 2026-12-19T15:15:38.627Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
       ],
       "origin": "GitHub raw snapshot",
-      "recordCount": 178,
-      "simulationDay": 88,
-      "fingerprint": "0c5fc9b97cd03a6c2f0ab24253b8e26957274b14fb360eade527f14b24b4b81f",
+      "recordCount": 180,
+      "simulationDay": 89,
+      "fingerprint": "95ff7105c8bcee1a5b968e41b634a245ae3cdd24afcab8298e38194aefb33346",
       "records": {
         "MO-0001": "0feb7d5b5575064bfb3b54504f56dbe31c377f593a989fab72e8962e0bf7f548",
         "MO-0002": "1c57dce81bfef1cfc493e2e6a7b537a4a1c12ef1d29e196d24f1a4bb1a89a4c0",
@@ -1709,7 +1732,9 @@
         "MO-0152": "df3563d5c1b66a368ed0be6a8fe3bf9a4ced185e8953fb84b9f0ee7a256c7e60",
         "MO-0153": "86c938a6efbb76d68a62821380ba4bcadf5b5e23ac8ea0d5f99c3b43fc3da504",
         "MO-0154": "cdd0097f683dbbe7177aa9a5df982b41c41c388ae7644dd10065c6f4e85b343b",
-        "MO-0155": "a49cfe70cbf227ba7196a67862b2cb96cfa76c38d545302221ab970af884a41a",
+        "MO-0155": "9664d8a9622b3e06c6c386533e89851137874229a5bd49958de48eb2b4bc0463",
+        "MO-0156": "4c045f6c8bb0ea73bc84a965ee7243106b9d5461a31cecbbd5b9285a19e5c319",
+        "MO-0157": "70d432294014e9b03bd7ed24db743ea380adb920bf5647bd923836a1454fa458",
         "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED": "315d0ddbe5e150bbabdd5c50a243af93934c253224131d9ff656f01939007e5e",
         "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN+UNEXPECTED_STOP": "d07e41fe4ea1b0fd276782c28adcb60cb1e86d488adf55f69a065087d8023cb4",
         "fraud-watch:CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP": "2f7060f90d7f25327b5711aabe7d9336c4f6e97a3cc82bf08e7bd31bd865e62a",
@@ -1748,18 +1773,18 @@
         "synthetic day, incidents and verdicts",
         "carrier-network snapshot"
       ],
-      "retrievedAt": "2026-12-18T15:59:31.167Z",
-      "sourceTimestamp": "2026-12-18T09:49:41.715Z",
-      "freshness": "source timestamp 2026-12-18T09:49:41.715Z; checked 2026-12-18T15:59:31.167Z",
+      "retrievedAt": "2026-12-19T15:15:38.627Z",
+      "sourceTimestamp": "2026-12-19T09:24:36.029Z",
+      "freshness": "source timestamp 2026-12-19T09:24:36.029Z; checked 2026-12-19T15:15:38.627Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 1,
-      "simulationDay": 88,
-      "fingerprint": "0282e309c99e99fd6c9def31885b9227872aa54b45a003d993ae432caf8772d6",
+      "simulationDay": 89,
+      "fingerprint": "b430e7ad21abf05d9c7c88439f8f80d267e3c44327fdcf54955fdaf35b2b35e1",
       "records": {
-        "snapshot": "fa2fd392138777856d331484eabd99ea7f48d59e3de80e76269419ec0c70c74d"
+        "snapshot": "ef927ec0bdf3ac825fc9fe0af59bfb8c2b565e3ccbd1d4019fe00a24bc5672c2"
       },
       "error": null
     },
@@ -1907,7 +1932,7 @@
   },
   "payload": {
     "schema_version": "1.2",
-    "generatedAt": "2026-12-18T15:59:31.167Z",
+    "generatedAt": "2026-12-19T15:15:38.627Z",
     "headline": "Good morning, Jeevan. 7 source updates are ready.",
     "sources": [
       {
@@ -1922,14 +1947,14 @@
           "new external freight-risk signals",
           "source titles and links"
         ],
-        "retrievedAt": "2026-12-18T15:59:31.167Z",
+        "retrievedAt": "2026-12-19T15:15:38.627Z",
         "sourceTimestamp": "2026-12-17T19:01:17.000Z",
-        "freshness": "source timestamp 2026-12-17T19:01:17.000Z; checked 2026-12-18T15:59:31.167Z",
+        "freshness": "source timestamp 2026-12-17T19:01:17.000Z; checked 2026-12-19T15:15:38.627Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
         ],
         "origin": "GitHub raw snapshot",
-        "recordCount": 1504,
+        "recordCount": 1527,
         "error": null
       },
       {
@@ -1944,16 +1969,16 @@
           "synthetic MO and candidate counts",
           "simulation freshness and state"
         ],
-        "retrievedAt": "2026-12-18T15:59:31.167Z",
-        "sourceTimestamp": "simulation day 88, 00:00:00",
-        "freshness": "source timestamp simulation day 88, 00:00:00; checked 2026-12-18T15:59:31.167Z",
+        "retrievedAt": "2026-12-19T15:15:38.627Z",
+        "sourceTimestamp": "simulation day 89, 00:00:00",
+        "freshness": "source timestamp simulation day 89, 00:00:00; checked 2026-12-19T15:15:38.627Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
         ],
         "origin": "GitHub raw snapshot",
-        "recordCount": 178,
-        "simulationDay": 88,
+        "recordCount": 180,
+        "simulationDay": 89,
         "error": null
       },
       {
@@ -1968,15 +1993,15 @@
           "synthetic day, incidents and verdicts",
           "carrier-network snapshot"
         ],
-        "retrievedAt": "2026-12-18T15:59:31.167Z",
-        "sourceTimestamp": "2026-12-18T09:49:41.715Z",
-        "freshness": "source timestamp 2026-12-18T09:49:41.715Z; checked 2026-12-18T15:59:31.167Z",
+        "retrievedAt": "2026-12-19T15:15:38.627Z",
+        "sourceTimestamp": "2026-12-19T09:24:36.029Z",
+        "freshness": "source timestamp 2026-12-19T09:24:36.029Z; checked 2026-12-19T15:15:38.627Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
         ],
         "origin": "GitHub raw snapshot",
         "recordCount": 1,
-        "simulationDay": 88,
+        "simulationDay": 89,
         "error": null
       },
       {
@@ -2108,9 +2133,9 @@
       {
         "id": "fomo:briefing",
         "sourceProject": "FOMO",
-        "timestamp": "2026-12-18T15:59:31.167Z",
+        "timestamp": "2026-12-19T15:15:38.627Z",
         "title": "New external freight-risk signals",
-        "summary": "13 new and 0 updated external freight-risk reports detected.",
+        "summary": "23 new and 0 updated external freight-risk reports detected.",
         "category": "risk-intelligence",
         "importance": "high",
         "evidenceType": "EXTERNAL_SOURCE",
@@ -2133,31 +2158,455 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
           ],
-          "retrievedAt": "2026-12-18T15:59:31.167Z",
+          "retrievedAt": "2026-12-19T15:15:38.627Z",
           "status": "SNAPSHOT",
           "origin": "GitHub raw snapshot",
           "freshness": "source timestamp 2026-12-17T19:01:17.000Z",
           "changedRecords": [
-            "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUF5Yk5ZOVZEaWszbVd6cDE0NnNBMno0ek9wT3R0LUdscDN6clBNTEdlRTZBVHZGMVVneW9ZN01xQVgwRDd0X1Q2UlJ5cm1BREF6MG53Qmw1b2ZaQ1pab044Q0pibGhkMVBWVjNENzhKZ0JrNHdDRGxXOVBacXZoZG5QUDRnMExlYkNLM2dKYWE2bjR3TWFrelpUYThpVEVYZWJVcGhJS0dfZC0zZ1hEVXl0cmVCdURYREpQRTVpSUw1NVZLRE5TU2dob0VHUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTUNFWmVYNmRyczJ6aHJVNU0yNGxNVVRXb3d4MV9JWWdrb0RNRnZwVEFmTERKUndGeDEtZHRCblQ0dkxFZW43UndHdWFuYWhOSFctZkxtN010RUNpcWpKYkRkVkRURjhVMGxsUUVuVjBxbkhYbFpkVEJ3S0c4VGRab0JzLTFiMTdQSzlrNWh5TURuQjZBd0J3U2FCUm5KbklFY0tXZUc3Uy12YWNOSWZSS1lzeW56VWswN3c?oc=5",
-            "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdVJzdU14M1FMT3M5QThSWjRGVmkyVURvc09LX0dULXFqVUhtcGVheHZBaW1qN2N5VHBfeFFIdFlIMW9aenEtbjdFTG5HdXhHVzZJREhNQTJFRkM4VEZVX3dyRkVQM0h1VGZXOHlxM2lEQjFqVHJGSTRZeThYRGUxR3dVRXFtaUdYZTVYTHNkQ0MxRkxrM3k5ekg2ZUw2QjU5N05WN0JEQ0NBQm1veDkxSW1MenJjQW9UTDRWRW9xSU9fUmxaTmtWX1ZwNER4WXNweUdKQWJaOUlFUGlPR2JkbmFsN0FMNjZOdkg4QmYtVE1YRUlhSGVv?oc=5",
-            "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSkxZMjExRTZ6UGQ2NkNCTkMzT21lbzl1emh0UnRqcGRodWZ5UnhWRDJLQm9NNFJRRnpPenJQNjZtdUt3ZHFnSlNPRmcxWEpDeXpYSnhZclFBRTVaTzNycjVmWE9PcWpIM3ZBXzZLN0M5aUtWemFtSXZndGZFemZiTHp3ei1QR0FDOXV0dkxWakp0Njc3Z21Z?oc=5",
-            "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmxGc1I3S0ljNjVLTzg2UDhuOVVHYUY5WUJ1MDE4U0h0Qlk1ZzZkbDdPbjN6TXZScDM1TWxSTWY3aExiTmk3VUNYTlBZN0FHNmlTd0pzdXFORWdUOTIxSW5wbDl0eXhwRmZUZ05uaVJMWC1QN3RKTzdONTRkakZSN3NiS0F6UnhwdDNUR2tLQzRpYW1RQl8ydTZ4bkMwUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNndvSlRkaEktbGM4M2dYR05GNVdpQW4wY2paVDh4cVcxREdFajZRREkySFBRbDY4ekdlTW5oeUt1NmVPTmRsQ2I4bURETUtlZW1tVU1IRUJMcVhLZ1lHem9qYVJYdEpYdU1BZXQzMTZkbDZaN0RzTUVNTEhOM3RlMGpCZXVIZEozVHR2djFnM3JCUHNzX3RadmFKcjNUa3djOU5B?oc=5",
-            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjZiVENlbGg1QmNlQk9nX1NmU3ZNLXZ5b2ZWWEFULUZ5azJfc00zZjUwZXlGbHl6dzlHQ1oxd2RHbzNlREZKR3RfS1MtR1IyeXBPcUU1NGJaRC1zVGkzLWpXVC1RZHdBb2lVLXJYTnZza3ZZenlyNDgwTU83YTFSNlhEMEVoRGtfZm5MOURRLUticGNTSzJJQ052X3liN0MwdWo0c0VJREU?oc=5",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX3N6RmlZUU1iTThpTkp3b0FWamlCYWUyZW1RT282N2Z6czdTcThUOUlVS1lMYVl5Qy1CMDVMZHhQNzFSYlE2czJlSnNFWXQ5S0JSMzlNOE5Pc21IdGE3T1VrVG5icU9RY0F3U1lIZFZWcDdHa2NPa196VTUxdTVna3loaWVabHlxaHhBNXZ0YlJBb1dZT281V0VMbDI5d3ZLQVNYTy1RSzhEZk0?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHNWQUJNeDhiME5OWGVmZUE5aS1rWDlXMVhIalNQYTl4N0ZiV1NzNE85MWVEMkp4THlCbXN4el9YRXFtLUcxc3ZsLXpBQkF2S2tnQjVSV2lCYWlQM0dwVWJtSmhSTUFFanBtNm9pYjRLRTFKNHAtcTdyNWg3cXJjRGhlQ3VqeU9uNVkwWDkxN1YtTkNXTU5jVVZYWF9CcUlxVnR2Zg?oc=5",
-            "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenlFWE9oZDROX3k2MU9MenRQREJldGJSQzExVnI2RUZGWDdtMWhtbFhHcklWYWxsd3ZnNW9aZUhIbEpuY0FaVGVsMW95ZnZTenZ5bjJDaHRuc1ZZbTRYamZCVmpma2pnWUZlNDVKUWc4aUlMUjJOeVZubk91ay10cGN4aWNZZ3ZLYzBreFpLMGFMUEhScW1uMDUyMGxBUGZyQXB4M29R?oc=5",
-            "https://news.google.com/rss/articles/CBMivAFBVV95cUxONmtNaHpzY0dEa0JfSDlCZElUbUtQQ3U0alpwemRZVDRkUTVaSm9rOVgxcklHRXp6ZEhBQWtNZTJkMVNwdElqWWNnUS1PTF81VUhtWENGWjFibl9jTk5wSUR6QzBORUloV0lydEZDakF6N3BwZlFHVE9YR1VHRHNiR3F1YVVEME5SRC1tQjdDdmI3cDd1eXFIcl9UNm50U3psLUR6VTd6SG13Tk5HN1NjbzhzdG8yV3JXTk1Bdg?oc=5",
-            "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjNaZHpEVDdjRDVRSmtoV2hGRWN6V0NOa1BuZXV4T3d3SUV1OEVoenhZYUotTE04NUZHRGJmUjk4SHh2THdLeVplUm80YTA5QWQ0dDRMc2doNkxiSWlOQUNMM2RqMDhMTlBwdS1XNE5ISktFQkZJd2VoNGU5QmtNR1pGUGYxMWlMUjRRd09WNG1fcFV6Yi1BT28xRlg4dUo3UFdXODJOcWlXRy1ZU1NvUTdlT3hSWm9rbkJ3MDZlWGwtdDhnVnYwOWNwUWRNTjZQVFE?oc=5",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlc1SlZXazBRenB4U0JGU1pCcXNCTGRYT1hxSW9oWEQtb01IQ3JOc0pURi0xeHFIcUc2TjlVTXdoTlFrU1ZQQ1hTN19KcnF3NThoQV9zQ1l5T3c3RVlSOHRmSEVqcEQ5NkRRZUpEcGstMExsdlMtR1EybTUwRndQV2tYd3hBQWtTbmc?oc=5"
+            "https://news.google.com/rss/articles/CBMikgJBVV95cUxOb3JtSTJOSnFzRjNPcWpRaDZaNG14Uk9aSTZxR3BjYmxOdDNzTDZPTE9yUkQyZWh5b0d6Q0xRbUEtS3YyYUZmcmRZRmNhS0U1RVhXXzAtWFVqVXhBR2QyYU1zNWdaNDBibHRGVUcyY3FkMXJrMzFhYXdmcHBicm1mVGpCbGYxNTVHS3ZDdmRubXdNSF8waUxLeWtPS0lTbUhWR1k4TG8zQXhOTXl4S3E5dmZJYWVsU0Zhek5Ld01UT1Q1NDRicmRDOEFWOG1WMDNQVHBzWlJ3aFZ5WjFjMENCV0FvQ3JYVmRiSS1Cc0RJT0VyZVBYYWg2WXRERkhSRTV6WWx1WkU2WV9HSGFPbHdjNHJB?oc=5",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdWhIaVlScVdRLVJXbVMwLWFSX1VxUG1oU08xV3hZdEs0b0tTUUZRODF4aHIxWWktb25NQ1pxOFZ5VmFNTFVJejB6bzkxY0RhdWJ5SFZFSW1EaFhhd3YtdmJYU19RXzJDNGpDbkVrVGk4dw?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0VqTHRoV182YlFVS1Znak1KQzlFazE2eGpXY2U5a012a1Z3aF83azRWcjJtY2FPWWdMNWV2VTREcm5faHY5NVo0YXJYM0gtVU4zT0g3d2l4cXZpWnBhYS1EMTBLUmp4UjZ5a0tSSmhMX3BFVWdMZkJTRHpvY041bmlsamJRNUFYVDRRYzNKTzNyS0JT?oc=5",
+            "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNfY0NpYW1zUE5DOEM4eHp4ZGRUQkNTV2V4M0xLa2VpOUFESjZLMjRVVGFobXlZTUZiR0NjTEhyVzRqcG5QblVhTzBlelN1Vk90bEFQeDBtLV9zdHlUQnc4UlBwUzNacGh6WHdUQWEyYlhzYVhZYlduclZBNTVFXzJPRkdwZ3dPalhKTWo2WXdyUDlXRTNFV1BweF9EMExraG14RkctckNMUUxMYjNobzFnNnlXMTVvelE?oc=5",
+            "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOFV4Um1jbmFxd3ZSUDh2VWRheFN6VlJEMXZrdkR5YnZndlk4ZDNkWUxwRmIxWFJxbWxyMzc3RFVqWXpRczFMSWJIcGV5NFBxa3AwVm5Pc25FeDNPLUcxczF0OFFzMW83TENxdG5Idk9tN21RZjdEMHMtbGhQcW9pVHVQd3lXTUtuR2FfbnFTTGs0ZHF0dW91X2o1WE14RFBBa3kxMFlHQUpVRWpwTEg5NGhUeEFGVUJPNmkta24zX1FyczhhMmg4Yk1RcGItaFU0Vmc?oc=5",
+            "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlAwSndZREEyVTN6SjNTSkJtTm9NVXJuN3kxaXZsc1lfSEhGUHBacEowdEF6aTFQUVpKZC11Q0RWTkR3MDZnZ3ZQanBGSFJHWkhRTDZxa08tTVZHV2tNVVQ2eWYyWDg1VmVwOUdmVlZtS0JydGM4emZWbUhQYnp1d1pTT25xaGxoMEM0clQyVVJDQjdDRkpuQUZ5OXBxNkZycFdMY2xRbUtaYzRsNV8wNWFTTFNMUlE1cnFkTm5OZFZZUUVvNG95VQ?oc=5",
+            "https://news.google.com/rss/articles/CBMic0FVX3lxTE02ZnVhRVdwUUNFdElJdUR6Y09zOFZOWW5IeHlDbmhTU0JwQXFKWXFydEh2dmotM3diS21TdnQyVnMxVDBSeW9sTmkzVmp1Y2tGaXlILVdLVlgyOG52a19Yb2tPWGNZWlItcW5JcW1ZUlBjQUU?oc=5",
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxObi1ocVdBb0haVFZ1WDhiZ0VDakFVa0xJbFVRNzNWQkg1SjVPUjlDUVV4bHRna3BsbWtkZFhMd29tOGR3Z1BiTl9KMmhBZEZqaG9Nbko1SHRLN3BUclJrQ25IeFFVWnVWbk1jTlFWdW96a0V5ejE1V0dWazAzRTdDZWRVa2hfRDh2Q0xtSTdDMkxpWHlRUERVek5HWUExTXRqcHUwc2J4R1p4djNCaGFGZdIBtgFBVV95cUxNWjlrR1lFX3RSQ1Rhbzd3YjhUS0YxbnZrZ21vdjlQZHhZMGZ3WVp2Q2hlM2xuY0pyQk1yVV9uQTQwVGEydEFHRXZWQ3NrZTB5eGVpMlR3eWpiei0yNXhJdlNmNXdJU3ZmVG0tVk1WM1huSUtWMFNWZC05Z2FsSzBtckR3RUxxa2twM0pCam0xSmY0Y05tSHNPRXFKMGJ5Q250U2czQkwtY1BiN09KanlsRmNIUURMdw?oc=5",
+            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vV3hGems4a1puZUtLWkpvQUNmRkpZd1VDc1lkRkRjbDM4eVg0aTl3MzFtc1JmOTFxT05tNE5IR2l4SHNYOWpMSm8tWDdwOHN0d3l0SQ?oc=5",
+            "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdi1hcFp3WmRCTVZXaVB2QldpRk9yVzZIRnkyYXVmZmI2SHRiWEJVYzlKemhYQ0dwaU90dHJVbXZ6TnFMYTZWMHUwZkJ0dUpVMWdlelFWMC1ORzROaXUwYkg5ZmdUWGg0bWxtdnFWVmZvd0dZQ0pFRzNWeG55d0xzd2hkNDlXbVp6UExOelFyODg2TWtlSjF4b0ZvNlNpSUVicXBtbUgxdzVFSmREZjhQaEk4dlIwQWJrSklPR21nbllKbkxyZDhuSDBGVGdzc1BoSEE?oc=5",
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yV3l3dFk4dDVENXJjSnU5OXpFOTk0cVg0VV9tREJtU2dqWGRLZmU0OHlMMHdYQ1ZqeUc5dktGbVZidFFDR0VzLWQzMzNiOWpyQmlpbFBEZ0VvVEZGTjI0clBGUHNCcEU?oc=5",
+            "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTF9ROElpbWc5YmFXbGlmbFZhNENDU3RUX1Bvb0JGSkFRbDFmYTBrbExOczloanNLcFRyOHkxaUp0NkdsUDU2MEFJMTBLS0diUmRGUTBvN3NYS0pyckpaVmpGajdLdFE3SWlKcVZ2eE9xWU9nNC1sN0g2OV9BSmd5a05TMTNabDA?oc=5",
+            "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmMzVzhXZGpvTTAxbEJjUUU5STFpUmF6eS1za3dzcjJfcWFLRkhxNWMzUWEzV3hZdXl3cmd0dGltZzk1Vi0waDZ0aS1ZLXRna0dKb1NpSmNOTDhuRmtzc2kzZk1DeU5JVHhOTVBXTDZZT1VPQUN0RWllOHZtdUdKVWhrV2JDSmd6Tm82VUxScFpZQkNKN3oySmpoWWw4NHhnV0RKUGZnRWZaU2dHWEE4WmN2bzF4a0Q3ZUhQYkUzYzIzMk1DZElXRXRQejV5aFZtRk5SeVgzR2pyRDNpOXV4NFc4QkJacnF6UWdN?oc=5",
+            "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0FFTTRzQUxsRDB1Ujh4NGVWeXAwaE9Dblk1UTlHTWZHdk1nREI0Z2NkeEJNMktBUzRKY0JaV0tHdnVMaVBacWM0cndqY1BVNjBLN2lySFc0MVZuNjlEUkxmMFRzaUpNYzNBLWhmNk41ZnozZlhmeVQ0YzFJWHFVSHdCLTl4eDV5MEo1T3R3TGJOcUl1SlNLTWNrUFdTenpzYkJHTQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMU9lUDgyWmNkcGNHeWNvbDBUMzQ3bzJrM09tcGNWOTdYcnVOWTRlYjBENVFYZm1CUnZtZURtOU02TU9iSE1nck9nRDlteFZ2Y2RfQzA3bUk4Z3hnUzBFaU9aOWM1QUVnWHoxRk9RRVJ2dnBTcjFvZGMxaVJmb1JCcW4tQ0dMQXMxWHVPOXQ3aGxvMmoyWjlIcXpYa2stQjVVTS1F?oc=5",
+            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVhTTDJ5ay1HRFVHaHFScHJhTEw4aVo0alpnY1hTWHloN09KbjFFZzJOLVhybmZXNHRXbjV6ajFXZWtYN05yVl9QdVBtNjNMQ1FqbWRHTHg3RzhfX0NJSWNqaEVmRWtVTFlra1Z4WTZVOEswTHh1eGtzWHVLX0FJSm8wVGdwMnVKaE9IaDZnNWg2anM1cnpqQ241dTJWcXVQU1p5cHdWdnpkWU5xRloxQlBEcjloZ0FYWFN0NEhoMkpqUTZWeHc?oc=5",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWEJXUUJ3NDN5RE5rOElKVjNpYXltVWhUZ0xMazR5dzdtMWJKTnV5UWFhOFRIcl9kLTZaRjdDQVhEeWRsSGNvTkZ0QXdYYjh3Z2hYcl9wMG1ZenR5R2dUck9halJXVXFTeTlWZUlSVndDaFF3MTRMOXNiSmVPekVJaUZIclo0RUpTYnNzWG1R?oc=5",
+            "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXhNb0tRRDRFa2tZV0ZzdWxucm5RX0ZBUnJSOFBGWTlKVzhEQ2JnRjZPdFpDc2t3c1EtZXV3b0Z5X1BIVFIyZ0dwSjVrZ0M3TktQVUxmQTVYTUhXdUtEa1BKR0duNDU3WDFOOTFBVmUyQ0tmWXlMdFRIbG1WbGdQcG5MQ0xEVUh1TEthcXlSZE00ZXEtbzloaTZ2aTh4a2JxLUNjVUxlTm85NS1wLXJNdFhDVXJLQQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1pVM3huQjF5c1F3V3BTcDA0MEhtNXJjdlgxSUlJXzRWeGg5M1V2b2hJRlk5UEJMRUZUaEgtU2RNZTZOMHNRZnJmTUNoTzVmQUQ0clA5TFMwRWtlaHh1THQ1OTJjZFg4cW9SS252dzNXYkVDODg5SmhFTDJnME9jN1RHa21ZMlVlZ3U4U2pTZDhOb1hmbG1rZlJ3dHJ6bkZ5blRkY3dUSlBzRkE?oc=5",
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zdFFfMWVoUFM1T0N5SHZCcy1FN1NlMTk4U2ZsREJOOVluX0RLeU80cTRITk9CUVZGTm5WOUhKWUtYUXlVMVo2NkVpVTFlbDB6S2o0T0pER3hzbDZtbGZyVThIVmxOT0XSAW9BVV95cUxOQ0pmeGt6ZGptSUVnUHVVSlU3VmRzU2lyRTcydXZKUDNwQmVJWVpnejREOF9vaFRGejFGWTEtd29PSmhBaVJNbnJsaEEzM2stQXEyS0dYUjdFRGkwR1c5aFRGQS1yNGladldIdF9VNGs?oc=5",
+            "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE00X2gwV29QRF9YT1pEVjlobS13dGNkSk85MlptQzM1Y0hzN3pfb21QUGFrRXN4eEU2X3BoMEpWOFM4TWgzM3RxNHN4cjdqNHhtai1hTXBBQl84RC1VRm1FdjdQMzA3R0YyVTF3ZzhvZW9IaXFlYThWT09YaE1GQVd2ejl2ZEN4dEFVNQ?oc=5",
+            "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNVBzQml6YnZKRi1rUHhmV1JDWkRJcVViOEpVS0pFUExlT2ZuMzd4NWZGZ0VWeVMzVnk4eHMtd01aRy16MThiVWFDeVFWWU0tekFsNkdGQjRaZ2QzaUM1ekM0azRkSDdLYUZ5VTFCVzZBZ2xVUmw1Nzl0WGQwWlp4SUFJOXlBUzJkdXV4MjFhT01haTJEYWRLQ3hzOTU1a2U4NjlvZWFjaEk5YzFKeHgtNC1QOXA2YkgzUmdvYU0yMEZ5d29maDFwdWg1ZXg3eE9YOS0yajc3VXJ5aUJ2b2lJX240OEpmcVV5cEZwUlAwQzVKWTlSbnB1M3RB?oc=5",
+            "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3pRRzdiMHZsaU5WRWREdzFQLUd1SmNtS2dmWW5NdGNPYUhKcjZoTGRuSlhkWWZ4LWJBbUdWYzNTZ3JTSEFSeUZCdHpVZzJVVHJfWHhfNTB5QlE0U3VDbmwzM1VybWc0M2RvcTIzcVFNVzFOUzM2bzJ5enI5UmpxMUdvZDQ4QVg0b1VxelVxWWY0Y3AwRzloYXQ5QmtibVNPcTdRcVhVSFRmS0Y5SjlSQ1RDWVpKZmJHdFc1SHg0eFFMVDA?oc=5"
           ]
         },
         "details": {
-          "recordCount": 1504,
-          "newCount": 13,
+          "recordCount": 1527,
+          "newCount": 23,
           "updatedCount": 0,
           "records": [
+            {
+              "id": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNVBzQml6YnZKRi1rUHhmV1JDWkRJcVViOEpVS0pFUExlT2ZuMzd4NWZGZ0VWeVMzVnk4eHMtd01aRy16MThiVWFDeVFWWU0tekFsNkdGQjRaZ2QzaUM1ekM0azRkSDdLYUZ5VTFCVzZBZ2xVUmw1Nzl0WGQwWlp4SUFJOXlBUzJkdXV4MjFhT01haTJEYWRLQ3hzOTU1a2U4NjlvZWFjaEk5YzFKeHgtNC1QOXA2YkgzUmdvYU0yMEZ5d29maDFwdWg1ZXg3eE9YOS0yajc3VXJ5aUJ2b2lJX240OEpmcVV5cEZwUlAwQzVKWTlSbnB1M3RB?oc=5",
+              "title": "DB Cargo cuts 6200 jobs: What does the job cuts at Germany's largest rail carrier mean for European logistics? - Eurodebt.eu",
+              "summary": null,
+              "timestamp": "2026-06-23T07:00:00.000Z",
+              "foundAt": "2026-12-19T11:45:09.170Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "Eurodebt.eu",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNVBzQml6YnZKRi1rUHhmV1JDWkRJcVViOEpVS0pFUExlT2ZuMzd4NWZGZ0VWeVMzVnk4eHMtd01aRy16MThiVWFDeVFWWU0tekFsNkdGQjRaZ2QzaUM1ekM0azRkSDdLYUZ5VTFCVzZBZ2xVUmw1Nzl0WGQwWlp4SUFJOXlBUzJkdXV4MjFhT01haTJEYWRLQ3hzOTU1a2U4NjlvZWFjaEk5YzFKeHgtNC1QOXA2YkgzUmdvYU0yMEZ5d29maDFwdWg1ZXg3eE9YOS0yajc3VXJ5aUJ2b2lJX240OEpmcVV5cEZwUlAwQzVKWTlSbnB1M3RB?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3pRRzdiMHZsaU5WRWREdzFQLUd1SmNtS2dmWW5NdGNPYUhKcjZoTGRuSlhkWWZ4LWJBbUdWYzNTZ3JTSEFSeUZCdHpVZzJVVHJfWHhfNTB5QlE0U3VDbmwzM1VybWc0M2RvcTIzcVFNVzFOUzM2bzJ5enI5UmpxMUdvZDQ4QVg0b1VxelVxWWY0Y3AwRzloYXQ5QmtibVNPcTdRcVhVSFRmS0Y5SjlSQ1RDWVpKZmJHdFc1SHg0eFFMVDA?oc=5",
+              "title": "Crisis as a Catalyst for Change: How automotive companies are thinking about and building a resilient supply chain capable of powering a future of electric vehicles - Automotive News",
+              "summary": null,
+              "timestamp": "2021-08-09T07:00:00.000Z",
+              "foundAt": "2026-12-19T11:45:09.170Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "Automotive News",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3pRRzdiMHZsaU5WRWREdzFQLUd1SmNtS2dmWW5NdGNPYUhKcjZoTGRuSlhkWWZ4LWJBbUdWYzNTZ3JTSEFSeUZCdHpVZzJVVHJfWHhfNTB5QlE0U3VDbmwzM1VybWc0M2RvcTIzcVFNVzFOUzM2bzJ5enI5UmpxMUdvZDQ4QVg0b1VxelVxWWY0Y3AwRzloYXQ5QmtibVNPcTdRcVhVSFRmS0Y5SjlSQ1RDWVpKZmJHdFc1SHg0eFFMVDA?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOFV4Um1jbmFxd3ZSUDh2VWRheFN6VlJEMXZrdkR5YnZndlk4ZDNkWUxwRmIxWFJxbWxyMzc3RFVqWXpRczFMSWJIcGV5NFBxa3AwVm5Pc25FeDNPLUcxczF0OFFzMW83TENxdG5Idk9tN21RZjdEMHMtbGhQcW9pVHVQd3lXTUtuR2FfbnFTTGs0ZHF0dW91X2o1WE14RFBBa3kxMFlHQUpVRWpwTEg5NGhUeEFGVUJPNmkta24zX1FyczhhMmg4Yk1RcGItaFU0Vmc?oc=5",
+              "title": "Geotab urges freight carriers to stay alert to cargo theft during holiday period - PR Newswire",
+              "summary": null,
+              "timestamp": "2026-12-14T14:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Cargo Theft",
+              "severity": "high",
+              "source": "PR Newswire",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOFV4Um1jbmFxd3ZSUDh2VWRheFN6VlJEMXZrdkR5YnZndlk4ZDNkWUxwRmIxWFJxbWxyMzc3RFVqWXpRczFMSWJIcGV5NFBxa3AwVm5Pc25FeDNPLUcxczF0OFFzMW83TENxdG5Idk9tN21RZjdEMHMtbGhQcW9pVHVQd3lXTUtuR2FfbnFTTGs0ZHF0dW91X2o1WE14RFBBa3kxMFlHQUpVRWpwTEg5NGhUeEFGVUJPNmkta24zX1FyczhhMmg4Yk1RcGItaFU0Vmc?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlAwSndZREEyVTN6SjNTSkJtTm9NVXJuN3kxaXZsc1lfSEhGUHBacEowdEF6aTFQUVpKZC11Q0RWTkR3MDZnZ3ZQanBGSFJHWkhRTDZxa08tTVZHV2tNVVQ2eWYyWDg1VmVwOUdmVlZtS0JydGM4emZWbUhQYnp1d1pTT25xaGxoMEM0clQyVVJDQjdDRkpuQUZ5OXBxNkZycFdMY2xRbUtaYzRsNV8wNWFTTFNMUlE1cnFkTm5OZFZZUUVvNG95VQ?oc=5",
+              "title": "Transport and logistics on the radar of German customs officers. Compliance with MiLoG under scrutiny - Trans.INFO",
+              "summary": null,
+              "timestamp": "2018-09-12T07:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Trans.INFO",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlAwSndZREEyVTN6SjNTSkJtTm9NVXJuN3kxaXZsc1lfSEhGUHBacEowdEF6aTFQUVpKZC11Q0RWTkR3MDZnZ3ZQanBGSFJHWkhRTDZxa08tTVZHV2tNVVQ2eWYyWDg1VmVwOUdmVlZtS0JydGM4emZWbUhQYnp1d1pTT25xaGxoMEM0clQyVVJDQjdDRkpuQUZ5OXBxNkZycFdMY2xRbUtaYzRsNV8wNWFTTFNMUlE1cnFkTm5OZFZZUUVvNG95VQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02ZnVhRVdwUUNFdElJdUR6Y09zOFZOWW5IeHlDbmhTU0JwQXFKWXFydEh2dmotM3diS21TdnQyVnMxVDBSeW9sTmkzVmp1Y2tGaXlILVdLVlgyOG52a19Yb2tPWGNZWlItcW5JcW1ZUlBjQUU?oc=5",
+              "title": "Once Worth $2.1 Billion, Berlin Logistics Unicorn Forto Files for Insolvency - www.trendingtopics.eu",
+              "summary": null,
+              "timestamp": "2026-12-16T17:21:03.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "www.trendingtopics.eu",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02ZnVhRVdwUUNFdElJdUR6Y09zOFZOWW5IeHlDbmhTU0JwQXFKWXFydEh2dmotM3diS21TdnQyVnMxVDBSeW9sTmkzVmp1Y2tGaXlILVdLVlgyOG52a19Yb2tPWGNZWlItcW5JcW1ZUlBjQUU?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObi1ocVdBb0haVFZ1WDhiZ0VDakFVa0xJbFVRNzNWQkg1SjVPUjlDUVV4bHRna3BsbWtkZFhMd29tOGR3Z1BiTl9KMmhBZEZqaG9Nbko1SHRLN3BUclJrQ25IeFFVWnVWbk1jTlFWdW96a0V5ejE1V0dWazAzRTdDZWRVa2hfRDh2Q0xtSTdDMkxpWHlRUERVek5HWUExTXRqcHUwc2J4R1p4djNCaGFGZdIBtgFBVV95cUxNWjlrR1lFX3RSQ1Rhbzd3YjhUS0YxbnZrZ21vdjlQZHhZMGZ3WVp2Q2hlM2xuY0pyQk1yVV9uQTQwVGEydEFHRXZWQ3NrZTB5eGVpMlR3eWpiei0yNXhJdlNmNXdJU3ZmVG0tVk1WM1huSUtWMFNWZC05Z2FsSzBtckR3RUxxa2twM0pCam0xSmY0Y05tSHNPRXFKMGJ5Q250U2czQkwtY1BiN09KanlsRmNIUURMdw?oc=5",
+              "title": "Germany has recorded its highest number of bankruptcies since 2013 - LIGA.net",
+              "summary": null,
+              "timestamp": "2026-09-11T07:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "LIGA.net",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObi1ocVdBb0haVFZ1WDhiZ0VDakFVa0xJbFVRNzNWQkg1SjVPUjlDUVV4bHRna3BsbWtkZFhMd29tOGR3Z1BiTl9KMmhBZEZqaG9Nbko1SHRLN3BUclJrQ25IeFFVWnVWbk1jTlFWdW96a0V5ejE1V0dWazAzRTdDZWRVa2hfRDh2Q0xtSTdDMkxpWHlRUERVek5HWUExTXRqcHUwc2J4R1p4djNCaGFGZdIBtgFBVV95cUxNWjlrR1lFX3RSQ1Rhbzd3YjhUS0YxbnZrZ21vdjlQZHhZMGZ3WVp2Q2hlM2xuY0pyQk1yVV9uQTQwVGEydEFHRXZWQ3NrZTB5eGVpMlR3eWpiei0yNXhJdlNmNXdJU3ZmVG0tVk1WM1huSUtWMFNWZC05Z2FsSzBtckR3RUxxa2twM0pCam0xSmY0Y05tSHNPRXFKMGJ5Q250U2czQkwtY1BiN09KanlsRmNIUURMdw?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vV3hGems4a1puZUtLWkpvQUNmRkpZd1VDc1lkRkRjbDM4eVg0aTl3MzFtc1JmOTFxT05tNE5IR2l4SHNYOWpMSm8tWDdwOHN0d3l0SQ?oc=5",
+              "title": "German corporate bankruptcies hit 12-Year High in First Nine Months of 2026 - AzerNews",
+              "summary": null,
+              "timestamp": "2026-12-11T18:38:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "AzerNews",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vV3hGems4a1puZUtLWkpvQUNmRkpZd1VDc1lkRkRjbDM4eVg0aTl3MzFtc1JmOTFxT05tNE5IR2l4SHNYOWpMSm8tWDdwOHN0d3l0SQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdi1hcFp3WmRCTVZXaVB2QldpRk9yVzZIRnkyYXVmZmI2SHRiWEJVYzlKemhYQ0dwaU90dHJVbXZ6TnFMYTZWMHUwZkJ0dUpVMWdlelFWMC1ORzROaXUwYkg5ZmdUWGg0bWxtdnFWVmZvd0dZQ0pFRzNWeG55d0xzd2hkNDlXbVp6UExOelFyODg2TWtlSjF4b0ZvNlNpSUVicXBtbUgxdzVFSmREZjhQaEk4dlIwQWJrSklPR21nbllKbkxyZDhuSDBGVGdzc1BoSEE?oc=5",
+              "title": "Nikola goes bankrupt, to sell assets in latest EV market turmoil - Reuters",
+              "summary": null,
+              "timestamp": "2025-02-19T08:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "Reuters",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdi1hcFp3WmRCTVZXaVB2QldpRk9yVzZIRnkyYXVmZmI2SHRiWEJVYzlKemhYQ0dwaU90dHJVbXZ6TnFMYTZWMHUwZkJ0dUpVMWdlelFWMC1ORzROaXUwYkg5ZmdUWGg0bWxtdnFWVmZvd0dZQ0pFRzNWeG55d0xzd2hkNDlXbVp6UExOelFyODg2TWtlSjF4b0ZvNlNpSUVicXBtbUgxdzVFSmREZjhQaEk4dlIwQWJrSklPR21nbllKbkxyZDhuSDBGVGdzc1BoSEE?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yV3l3dFk4dDVENXJjSnU5OXpFOTk0cVg0VV9tREJtU2dqWGRLZmU0OHlMMHdYQ1ZqeUc5dktGbVZidFFDR0VzLWQzMzNiOWpyQmlpbFBEZ0VvVEZGTjI0clBGUHNCcEU?oc=5",
+              "title": "Wheel OEM Accuride’s US Operations Emerging From Bankruptcy - Transport Topics",
+              "summary": null,
+              "timestamp": "2025-02-10T08:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "Transport Topics",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yV3l3dFk4dDVENXJjSnU5OXpFOTk0cVg0VV9tREJtU2dqWGRLZmU0OHlMMHdYQ1ZqeUc5dktGbVZidFFDR0VzLWQzMzNiOWpyQmlpbFBEZ0VvVEZGTjI0clBGUHNCcEU?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTF9ROElpbWc5YmFXbGlmbFZhNENDU3RUX1Bvb0JGSkFRbDFmYTBrbExOczloanNLcFRyOHkxaUp0NkdsUDU2MEFJMTBLS0diUmRGUTBvN3NYS0pyckpaVmpGajdLdFE3SWlKcVZ2eE9xWU9nNC1sN0g2OV9BSmd5a05TMTNabDA?oc=5",
+              "title": "Troubled electric vehicle maker Nikola files for bankruptcy protection - The Guardian",
+              "summary": null,
+              "timestamp": "2025-02-19T08:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "The Guardian",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTF9ROElpbWc5YmFXbGlmbFZhNENDU3RUX1Bvb0JGSkFRbDFmYTBrbExOczloanNLcFRyOHkxaUp0NkdsUDU2MEFJMTBLS0diUmRGUTBvN3NYS0pyckpaVmpGajdLdFE3SWlKcVZ2eE9xWU9nNC1sN0g2OV9BSmd5a05TMTNabDA?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmMzVzhXZGpvTTAxbEJjUUU5STFpUmF6eS1za3dzcjJfcWFLRkhxNWMzUWEzV3hZdXl3cmd0dGltZzk1Vi0waDZ0aS1ZLXRna0dKb1NpSmNOTDhuRmtzc2kzZk1DeU5JVHhOTVBXTDZZT1VPQUN0RWllOHZtdUdKVWhrV2JDSmd6Tm82VUxScFpZQkNKN3oySmpoWWw4NHhnV0RKUGZnRWZaU2dHWEE4WmN2bzF4a0Q3ZUhQYkUzYzIzMk1DZElXRXRQejV5aFZtRk5SeVgzR2pyRDNpOXV4NFc4QkJacnF6UWdN?oc=5",
+              "title": "Struggling Dutch hydrogen company at risk of bankruptcy as it secures court protection from creditors - Hydrogen Insight",
+              "summary": null,
+              "timestamp": "2026-07-24T07:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "Hydrogen Insight",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmMzVzhXZGpvTTAxbEJjUUU5STFpUmF6eS1za3dzcjJfcWFLRkhxNWMzUWEzV3hZdXl3cmd0dGltZzk1Vi0waDZ0aS1ZLXRna0dKb1NpSmNOTDhuRmtzc2kzZk1DeU5JVHhOTVBXTDZZT1VPQUN0RWllOHZtdUdKVWhrV2JDSmd6Tm82VUxScFpZQkNKN3oySmpoWWw4NHhnV0RKUGZnRWZaU2dHWEE4WmN2bzF4a0Q3ZUhQYkUzYzIzMk1DZElXRXRQejV5aFZtRk5SeVgzR2pyRDNpOXV4NFc4QkJacnF6UWdN?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0FFTTRzQUxsRDB1Ujh4NGVWeXAwaE9Dblk1UTlHTWZHdk1nREI0Z2NkeEJNMktBUzRKY0JaV0tHdnVMaVBacWM0cndqY1BVNjBLN2lySFc0MVZuNjlEUkxmMFRzaUpNYzNBLWhmNk41ZnozZlhmeVQ0YzFJWHFVSHdCLTl4eDV5MEo1T3R3TGJOcUl1SlNLTWNrUFdTenpzYkJHTQ?oc=5",
+              "title": "Scottish road freight company ‘expected to enter liquidation’ after 71 years - The Herald",
+              "summary": null,
+              "timestamp": "2026-08-26T07:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "The Herald",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0FFTTRzQUxsRDB1Ujh4NGVWeXAwaE9Dblk1UTlHTWZHdk1nREI0Z2NkeEJNMktBUzRKY0JaV0tHdnVMaVBacWM0cndqY1BVNjBLN2lySFc0MVZuNjlEUkxmMFRzaUpNYzNBLWhmNk41ZnozZlhmeVQ0YzFJWHFVSHdCLTl4eDV5MEo1T3R3TGJOcUl1SlNLTWNrUFdTenpzYkJHTQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMU9lUDgyWmNkcGNHeWNvbDBUMzQ3bzJrM09tcGNWOTdYcnVOWTRlYjBENVFYZm1CUnZtZURtOU02TU9iSE1nck9nRDlteFZ2Y2RfQzA3bUk4Z3hnUzBFaU9aOWM1QUVnWHoxRk9RRVJ2dnBTcjFvZGMxaVJmb1JCcW4tQ0dMQXMxWHVPOXQ3aGxvMmoyWjlIcXpYa2stQjVVTS1F?oc=5",
+              "title": "Borgward, famed German brand revived by BAIC truck unit, declared bankrupt - Automotive News",
+              "summary": null,
+              "timestamp": "2022-12-01T08:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "Automotive News",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMU9lUDgyWmNkcGNHeWNvbDBUMzQ3bzJrM09tcGNWOTdYcnVOWTRlYjBENVFYZm1CUnZtZURtOU02TU9iSE1nck9nRDlteFZ2Y2RfQzA3bUk4Z3hnUzBFaU9aOWM1QUVnWHoxRk9RRVJ2dnBTcjFvZGMxaVJmb1JCcW4tQ0dMQXMxWHVPOXQ3aGxvMmoyWjlIcXpYa2stQjVVTS1F?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVhTTDJ5ay1HRFVHaHFScHJhTEw4aVo0alpnY1hTWHloN09KbjFFZzJOLVhybmZXNHRXbjV6ajFXZWtYN05yVl9QdVBtNjNMQ1FqbWRHTHg3RzhfX0NJSWNqaEVmRWtVTFlra1Z4WTZVOEswTHh1eGtzWHVLX0FJSm8wVGdwMnVKaE9IaDZnNWg2anM1cnpqQ241dTJWcXVQU1p5cHdWdnpkWU5xRloxQlBEcjloZ0FYWFN0NEhoMkpqUTZWeHc?oc=5",
+              "title": "Germany Faces Rising Corporate Insolvencies Despite Economic Recovery as Fuel Price Cap Gains Approval - Tekedia",
+              "summary": null,
+              "timestamp": "2026-12-13T09:32:02.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "Tekedia",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVhTTDJ5ay1HRFVHaHFScHJhTEw4aVo0alpnY1hTWHloN09KbjFFZzJOLVhybmZXNHRXbjV6ajFXZWtYN05yVl9QdVBtNjNMQ1FqbWRHTHg3RzhfX0NJSWNqaEVmRWtVTFlra1Z4WTZVOEswTHh1eGtzWHVLX0FJSm8wVGdwMnVKaE9IaDZnNWg2anM1cnpqQ241dTJWcXVQU1p5cHdWdnpkWU5xRloxQlBEcjloZ0FYWFN0NEhoMkpqUTZWeHc?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWEJXUUJ3NDN5RE5rOElKVjNpYXltVWhUZ0xMazR5dzdtMWJKTnV5UWFhOFRIcl9kLTZaRjdDQVhEeWRsSGNvTkZ0QXdYYjh3Z2hYcl9wMG1ZenR5R2dUck9halJXVXFTeTlWZUlSVndDaFF3MTRMOXNiSmVPekVJaUZIclo0RUpTYnNzWG1R?oc=5",
+              "title": "German developer Interboden files for insolvency - Green Street News",
+              "summary": null,
+              "timestamp": "2024-02-08T08:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "Green Street News",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWEJXUUJ3NDN5RE5rOElKVjNpYXltVWhUZ0xMazR5dzdtMWJKTnV5UWFhOFRIcl9kLTZaRjdDQVhEeWRsSGNvTkZ0QXdYYjh3Z2hYcl9wMG1ZenR5R2dUck9halJXVXFTeTlWZUlSVndDaFF3MTRMOXNiSmVPekVJaUZIclo0RUpTYnNzWG1R?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXhNb0tRRDRFa2tZV0ZzdWxucm5RX0ZBUnJSOFBGWTlKVzhEQ2JnRjZPdFpDc2t3c1EtZXV3b0Z5X1BIVFIyZ0dwSjVrZ0M3TktQVUxmQTVYTUhXdUtEa1BKR0duNDU3WDFOOTFBVmUyQ0tmWXlMdFRIbG1WbGdQcG5MQ0xEVUh1TEthcXlSZE00ZXEtbzloaTZ2aTh4a2JxLUNjVUxlTm85NS1wLXJNdFhDVXJLQQ?oc=5",
+              "title": "The Truck Hub Group, formerly MWheels, in liquidation, German subsidiary ‘unaffected’ - Tyrepress",
+              "summary": null,
+              "timestamp": "2023-02-24T08:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "Tyrepress",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXhNb0tRRDRFa2tZV0ZzdWxucm5RX0ZBUnJSOFBGWTlKVzhEQ2JnRjZPdFpDc2t3c1EtZXV3b0Z5X1BIVFIyZ0dwSjVrZ0M3TktQVUxmQTVYTUhXdUtEa1BKR0duNDU3WDFOOTFBVmUyQ0tmWXlMdFRIbG1WbGdQcG5MQ0xEVUh1TEthcXlSZE00ZXEtbzloaTZ2aTh4a2JxLUNjVUxlTm85NS1wLXJNdFhDVXJLQQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1pVM3huQjF5c1F3V3BTcDA0MEhtNXJjdlgxSUlJXzRWeGg5M1V2b2hJRlk5UEJMRUZUaEgtU2RNZTZOMHNRZnJmTUNoTzVmQUQ0clA5TFMwRWtlaHh1THQ1OTJjZFg4cW9SS252dzNXYkVDODg5SmhFTDJnME9jN1RHa21ZMlVlZ3U4U2pTZDhOb1hmbG1rZlJ3dHJ6bkZ5blRkY3dUSlBzRkE?oc=5",
+              "title": "Bankruptcy of FTI Touristik: crisis for Europe's third largest tour operator - Il Sole 24 ORE",
+              "summary": null,
+              "timestamp": "2024-06-03T07:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "Il Sole 24 ORE",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1pVM3huQjF5c1F3V3BTcDA0MEhtNXJjdlgxSUlJXzRWeGg5M1V2b2hJRlk5UEJMRUZUaEgtU2RNZTZOMHNRZnJmTUNoTzVmQUQ0clA5TFMwRWtlaHh1THQ1OTJjZFg4cW9SS252dzNXYkVDODg5SmhFTDJnME9jN1RHa21ZMlVlZ3U4U2pTZDhOb1hmbG1rZlJ3dHJ6bkZ5blRkY3dUSlBzRkE?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zdFFfMWVoUFM1T0N5SHZCcy1FN1NlMTk4U2ZsREJOOVluX0RLeU80cTRITk9CUVZGTm5WOUhKWUtYUXlVMVo2NkVpVTFlbDB6S2o0T0pER3hzbDZtbGZyVThIVmxOT0XSAW9BVV95cUxOQ0pmeGt6ZGptSUVnUHVVSlU3VmRzU2lyRTcydXZKUDNwQmVJWVpnejREOF9vaFRGejFGWTEtd29PSmhBaVJNbnJsaEEzM2stQXEyS0dYUjdFRGkwR1c5aFRGQS1yNGladldIdF9VNGs?oc=5",
+              "title": "Trotz voller Auftragsbücher: Warum der Exoskelett-Star German Bionic plötzlich Insolvenz anmelden muss - Xpert.Digital - Konrad Wolfenstein",
+              "summary": null,
+              "timestamp": "2025-11-20T08:00:00.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "Xpert.Digital - Konrad Wolfenstein",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zdFFfMWVoUFM1T0N5SHZCcy1FN1NlMTk4U2ZsREJOOVluX0RLeU80cTRITk9CUVZGTm5WOUhKWUtYUXlVMVo2NkVpVTFlbDB6S2o0T0pER3hzbDZtbGZyVThIVmxOT0XSAW9BVV95cUxOQ0pmeGt6ZGptSUVnUHVVSlU3VmRzU2lyRTcydXZKUDNwQmVJWVpnejREOF9vaFRGejFGWTEtd29PSmhBaVJNbnJsaEEzM2stQXEyS0dYUjdFRGkwR1c5aFRGQS1yNGladldIdF9VNGs?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE00X2gwV29QRF9YT1pEVjlobS13dGNkSk85MlptQzM1Y0hzN3pfb21QUGFrRXN4eEU2X3BoMEpWOFM4TWgzM3RxNHN4cjdqNHhtai1hTXBBQl84RC1VRm1FdjdQMzA3R0YyVTF3ZzhvZW9IaXFlYThWT09YaE1GQVd2ejl2ZEN4dEFVNQ?oc=5",
+              "title": "Disaster scenario in Germany: how far will the geography of bankruptcies spread? - GlobalInfo.az",
+              "summary": null,
+              "timestamp": "2026-12-16T05:40:57.000Z",
+              "foundAt": "2026-12-19T04:40:50.269Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "GlobalInfo.az",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE00X2gwV29QRF9YT1pEVjlobS13dGNkSk85MlptQzM1Y0hzN3pfb21QUGFrRXN4eEU2X3BoMEpWOFM4TWgzM3RxNHN4cjdqNHhtai1hTXBBQl84RC1VRm1FdjdQMzA3R0YyVTF3ZzhvZW9IaXFlYThWT09YaE1GQVd2ejl2ZEN4dEFVNQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOb3JtSTJOSnFzRjNPcWpRaDZaNG14Uk9aSTZxR3BjYmxOdDNzTDZPTE9yUkQyZWh5b0d6Q0xRbUEtS3YyYUZmcmRZRmNhS0U1RVhXXzAtWFVqVXhBR2QyYU1zNWdaNDBibHRGVUcyY3FkMXJrMzFhYXdmcHBicm1mVGpCbGYxNTVHS3ZDdmRubXdNSF8waUxLeWtPS0lTbUhWR1k4TG8zQXhOTXl4S3E5dmZJYWVsU0Zhek5Ld01UT1Q1NDRicmRDOEFWOG1WMDNQVHBzWlJ3aFZ5WjFjMENCV0FvQ3JYVmRiSS1Cc0RJT0VyZVBYYWg2WXRERkhSRTV6WWx1WkU2WV9HSGFPbHdjNHJB?oc=5",
+              "title": "Trustd bringt Know Your Carrier auf den Markt, nachdem Kosten für Frachtbetrug sich in Europa auf mehr als € 1 Mrd. belaufen: Pressemeldung - News.de",
+              "summary": null,
+              "timestamp": "2026-06-11T07:00:00.000Z",
+              "foundAt": "2026-12-18T21:46:08.853Z",
+              "location": null,
+              "category": "Carrier / Freight Fraud",
+              "severity": "critical",
+              "source": "News.de",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOb3JtSTJOSnFzRjNPcWpRaDZaNG14Uk9aSTZxR3BjYmxOdDNzTDZPTE9yUkQyZWh5b0d6Q0xRbUEtS3YyYUZmcmRZRmNhS0U1RVhXXzAtWFVqVXhBR2QyYU1zNWdaNDBibHRGVUcyY3FkMXJrMzFhYXdmcHBicm1mVGpCbGYxNTVHS3ZDdmRubXdNSF8waUxLeWtPS0lTbUhWR1k4TG8zQXhOTXl4S3E5dmZJYWVsU0Zhek5Ld01UT1Q1NDRicmRDOEFWOG1WMDNQVHBzWlJ3aFZ5WjFjMENCV0FvQ3JYVmRiSS1Cc0RJT0VyZVBYYWg2WXRERkhSRTV6WWx1WkU2WV9HSGFPbHdjNHJB?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdWhIaVlScVdRLVJXbVMwLWFSX1VxUG1oU08xV3hZdEs0b0tTUUZRODF4aHIxWWktb25NQ1pxOFZ5VmFNTFVJejB6bzkxY0RhdWJ5SFZFSW1EaFhhd3YtdmJYU19RXzJDNGpDbkVrVGk4dw?oc=5",
+              "title": "100+ jobs saved: Aventra completes takeover of insolvent Betz International - Trans.INFO",
+              "summary": null,
+              "timestamp": "2026-12-15T10:30:08.000Z",
+              "foundAt": "2026-12-18T21:46:08.853Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "Trans.INFO",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdWhIaVlScVdRLVJXbVMwLWFSX1VxUG1oU08xV3hZdEs0b0tTUUZRODF4aHIxWWktb25NQ1pxOFZ5VmFNTFVJejB6bzkxY0RhdWJ5SFZFSW1EaFhhd3YtdmJYU19RXzJDNGpDbkVrVGk4dw?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0VqTHRoV182YlFVS1Znak1KQzlFazE2eGpXY2U5a012a1Z3aF83azRWcjJtY2FPWWdMNWV2VTREcm5faHY5NVo0YXJYM0gtVU4zT0g3d2l4cXZpWnBhYS1EMTBLUmp4UjZ5a0tSSmhMX3BFVWdMZkJTRHpvY041bmlsamJRNUFYVDRRYzNKTzNyS0JT?oc=5",
+              "title": "Niederlande: 44 Prozent mehr Insolvenzen bei Frachtunternehmen - Trans.INFO",
+              "summary": null,
+              "timestamp": "2026-11-23T08:00:00.000Z",
+              "foundAt": "2026-12-18T21:46:08.853Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "Trans.INFO",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0VqTHRoV182YlFVS1Znak1KQzlFazE2eGpXY2U5a012a1Z3aF83azRWcjJtY2FPWWdMNWV2VTREcm5faHY5NVo0YXJYM0gtVU4zT0g3d2l4cXZpWnBhYS1EMTBLUmp4UjZ5a0tSSmhMX3BFVWdMZkJTRHpvY041bmlsamJRNUFYVDRRYzNKTzNyS0JT?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNfY0NpYW1zUE5DOEM4eHp4ZGRUQkNTV2V4M0xLa2VpOUFESjZLMjRVVGFobXlZTUZiR0NjTEhyVzRqcG5QblVhTzBlelN1Vk90bEFQeDBtLV9zdHlUQnc4UlBwUzNacGh6WHdUQWEyYlhzYVhZYlduclZBNTVFXzJPRkdwZ3dPalhKTWo2WXdyUDlXRTNFV1BweF9EMExraG14RkctckNMUUxMYjNobzFnNnlXMTVvelE?oc=5",
+              "title": "From Disruption to Advantage: Supply Chain Resilience and Decarbonisation in Europe - Euromonitor",
+              "summary": null,
+              "timestamp": "2022-08-11T07:00:00.000Z",
+              "foundAt": "2026-12-18T21:46:08.853Z",
+              "location": null,
+              "category": "Operational Disruption",
+              "severity": "medium",
+              "source": "Euromonitor",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNfY0NpYW1zUE5DOEM4eHp4ZGRUQkNTV2V4M0xLa2VpOUFESjZLMjRVVGFobXlZTUZiR0NjTEhyVzRqcG5QblVhTzBlelN1Vk90bEFQeDBtLV9zdHlUQnc4UlBwUzNacGh6WHdUQWEyYlhzYVhZYlduclZBNTVFXzJPRkdwZ3dPalhKTWo2WXdyUDlXRTNFV1BweF9EMExraG14RkctckNMUUxMYjNobzFnNnlXMTVvelE?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
             {
               "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHNWQUJNeDhiME5OWGVmZUE5aS1rWDlXMVhIalNQYTl4N0ZiV1NzNE85MWVEMkp4THlCbXN4el9YRXFtLUcxc3ZsLXpBQkF2S2tnQjVSV2lCYWlQM0dwVWJtSmhSTUFFanBtNm9pYjRLRTFKNHAtcTdyNWg3cXJjRGhlQ3VqeU9uNVkwWDkxN1YtTkNXTU5jVVZYWF9CcUlxVnR2Zg?oc=5",
               "title": "Cargo theft across Europe region can cost almost €2.0 million every 24 hours - Air Cargo Week",
@@ -29237,9 +29686,9 @@
       {
         "id": "fraud-watch:briefing",
         "sourceProject": "Fraud Watch",
-        "timestamp": "2026-12-18T15:59:31.167Z",
+        "timestamp": "2026-12-19T15:15:38.627Z",
         "title": "Fraud Watch simulation state changed",
-        "summary": "Synthetic simulation day 88 contains 23 candidate methods of operation and 1 open investigation.",
+        "summary": "Synthetic simulation day 89 contains 23 candidate methods of operation and 2 open investigations.",
         "category": "risk-intelligence",
         "importance": "medium",
         "evidenceType": "SIMULATION",
@@ -29268,22 +29717,23 @@
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
           ],
-          "retrievedAt": "2026-12-18T15:59:31.167Z",
+          "retrievedAt": "2026-12-19T15:15:38.627Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp simulation day 88, 00:00:00",
+          "freshness": "source timestamp simulation day 89, 00:00:00",
           "changedRecords": [
-            "MO-0154",
+            "MO-0156",
+            "MO-0157",
             "MO-0155"
           ]
         },
         "details": {
           "simulation": {
-            "day": 88,
+            "day": 89,
             "timeOfDay": "00:00:00",
-            "activeSignals": 6,
-            "openInvestigations": 1,
-            "totalCases": 155
+            "activeSignals": 4,
+            "openInvestigations": 2,
+            "totalCases": 157
           },
           "candidates": [
             {
@@ -29403,148 +29853,6 @@
             }
           ],
           "methods": [
-            {
-              "id": "MO-0144",
-              "status": "DISMISSED",
-              "classification": "KNOWN_MO",
-              "confidenceBand": "MINIMAL",
-              "noveltyScore": 10,
-              "signature": "CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-              "entities": {
-                "truckId": "TRU-007",
-                "driverId": "DRI-019",
-                "trailerId": "TRA-007",
-                "carrierId": "CAR-007",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 6806079,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 6806100,
-                  "type": "FALSE_MILESTONE_STAMP"
-                },
-                {
-                  "t": 6808500,
-                  "type": "CARRIER_UNRESPONSIVE"
-                },
-                {
-                  "t": 6810300,
-                  "type": "UNEXPECTED_STOP"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-004577",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 6806079,
-                  "facilityId": "FAC-001",
-                  "facilityName": "North Gate"
-                },
-                {
-                  "signalId": "SIG-004576",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 6806100,
-                  "facilityId": "FAC-001",
-                  "facilityName": "North Gate"
-                },
-                {
-                  "signalId": "SIG-004578",
-                  "signalType": "CARRIER_UNRESPONSIVE",
-                  "contribution": 1,
-                  "reliability": 0.5,
-                  "at": 6808500,
-                  "facilityId": "FAC-001",
-                  "facilityName": "North Gate"
-                },
-                {
-                  "signalId": "SIG-004581",
-                  "signalType": "UNEXPECTED_STOP",
-                  "contribution": 0.6,
-                  "reliability": 0.6,
-                  "at": 6810300,
-                  "facilityId": null,
-                  "facilityName": null
-                }
-              ]
-            },
-            {
-              "id": "MO-0145",
-              "status": "DISMISSED",
-              "classification": "KNOWN_MO",
-              "confidenceBand": "WATCH",
-              "noveltyScore": 28,
-              "signature": "CARRIER_UNRESPONSIVE+EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
-              "entities": {
-                "truckId": "TRU-011",
-                "driverId": "DRI-003",
-                "trailerId": "TRA-019",
-                "carrierId": "CAR-003",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 6813900,
-                  "type": "CARRIER_UNRESPONSIVE"
-                },
-                {
-                  "t": 6816687,
-                  "type": "MANIFEST_CHANGED"
-                },
-                {
-                  "t": 6816900,
-                  "type": "EQUIPMENT_CARRIER_MISMATCH"
-                },
-                {
-                  "t": 6831000,
-                  "type": "SEAL_MISMATCH"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-004588",
-                  "signalType": "CARRIER_UNRESPONSIVE",
-                  "contribution": 1,
-                  "reliability": 0.5,
-                  "at": 6813900,
-                  "facilityId": "FAC-001",
-                  "facilityName": "North Gate"
-                },
-                {
-                  "signalId": "SIG-004595",
-                  "signalType": "MANIFEST_CHANGED",
-                  "contribution": 1.3,
-                  "reliability": 0.65,
-                  "at": 6816687,
-                  "facilityId": "FAC-002",
-                  "facilityName": "South Gate"
-                },
-                {
-                  "signalId": "SIG-004594",
-                  "signalType": "EQUIPMENT_CARRIER_MISMATCH",
-                  "contribution": 2.1,
-                  "reliability": 0.7,
-                  "at": 6816900,
-                  "facilityId": "FAC-002",
-                  "facilityName": "South Gate"
-                },
-                {
-                  "signalId": "SIG-004615",
-                  "signalType": "SEAL_MISMATCH",
-                  "contribution": 2.3,
-                  "reliability": 0.75,
-                  "at": 6831000,
-                  "facilityId": null,
-                  "facilityName": null
-                }
-              ]
-            },
             {
               "id": "MO-0146",
               "status": "DISMISSED",
@@ -30316,7 +30624,7 @@
             },
             {
               "id": "MO-0155",
-              "status": "NEW",
+              "status": "DISMISSED",
               "classification": "KNOWN_MO",
               "confidenceBand": "ELEVATED",
               "noveltyScore": 5,
@@ -30384,6 +30692,161 @@
                   "facilityName": "Inland Depot Nord"
                 }
               ]
+            },
+            {
+              "id": "MO-0156",
+              "status": "NEW",
+              "classification": "KNOWN_MO",
+              "confidenceBand": "WATCH",
+              "noveltyScore": 5,
+              "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
+              "entities": {
+                "truckId": "TRU-011",
+                "driverId": "DRI-003",
+                "trailerId": "TRA-002",
+                "carrierId": "CAR-003",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 7557660,
+                  "type": "MANIFEST_CHANGED"
+                },
+                {
+                  "t": 7557900,
+                  "type": "EQUIPMENT_CARRIER_MISMATCH"
+                },
+                {
+                  "t": 7559100,
+                  "type": "MANIFEST_CHANGED"
+                },
+                {
+                  "t": 7579396,
+                  "type": "HANDOVER_GAP"
+                },
+                {
+                  "t": 7579500,
+                  "type": "FALSE_MILESTONE_STAMP"
+                },
+                {
+                  "t": 7591200,
+                  "type": "ACCOUNT_TAKEOVER"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-005121",
+                  "signalType": "MANIFEST_CHANGED",
+                  "contribution": 1.3,
+                  "reliability": 0.65,
+                  "at": 7557660,
+                  "facilityId": "FAC-018",
+                  "facilityName": "Central Gate"
+                },
+                {
+                  "signalId": "SIG-005120",
+                  "signalType": "EQUIPMENT_CARRIER_MISMATCH",
+                  "contribution": 2.1,
+                  "reliability": 0.7,
+                  "at": 7557900,
+                  "facilityId": "FAC-018",
+                  "facilityName": "Central Gate"
+                },
+                {
+                  "signalId": "SIG-005123",
+                  "signalType": "MANIFEST_CHANGED",
+                  "contribution": 1.3,
+                  "reliability": 0.65,
+                  "at": 7559100,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-005131",
+                  "signalType": "HANDOVER_GAP",
+                  "contribution": 1.1,
+                  "reliability": 0.55,
+                  "at": 7579396,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-005130",
+                  "signalType": "FALSE_MILESTONE_STAMP",
+                  "contribution": 1.7,
+                  "reliability": 0.55,
+                  "at": 7579500,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-005145",
+                  "signalType": "ACCOUNT_TAKEOVER",
+                  "contribution": 1.8,
+                  "reliability": 0.6,
+                  "at": 7591200,
+                  "facilityId": "FAC-019",
+                  "facilityName": "East Border Gate"
+                }
+              ]
+            },
+            {
+              "id": "MO-0157",
+              "status": "NEW",
+              "classification": "MO_VARIANT",
+              "confidenceBand": "MINIMAL",
+              "noveltyScore": 100,
+              "signature": "DUPLICATE_ASSET_ID+GPS_SIGNAL_LOST+ROUTE_DEVIATION",
+              "entities": {
+                "truckId": "TRU-013",
+                "driverId": "DRI-005",
+                "trailerId": "TRA-018",
+                "carrierId": "CAR-008",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 7588200,
+                  "type": "DUPLICATE_ASSET_ID"
+                },
+                {
+                  "t": 7588800,
+                  "type": "GPS_SIGNAL_LOST"
+                },
+                {
+                  "t": 7590000,
+                  "type": "ROUTE_DEVIATION"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-005139",
+                  "signalType": "DUPLICATE_ASSET_ID",
+                  "contribution": 2,
+                  "reliability": 0.65,
+                  "at": 7588200,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-005141",
+                  "signalType": "GPS_SIGNAL_LOST",
+                  "contribution": 1.2,
+                  "reliability": 0.6,
+                  "at": 7588800,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-005142",
+                  "signalType": "ROUTE_DEVIATION",
+                  "contribution": 1.4,
+                  "reliability": 0.7,
+                  "at": 7590000,
+                  "facilityId": null,
+                  "facilityName": null
+                }
+              ]
             }
           ],
           "label": "SYNTHETIC SIMULATION — not real-world fraud cases"
@@ -30393,9 +30856,9 @@
       {
         "id": "shadow-network:briefing",
         "sourceProject": "Shadow Network",
-        "timestamp": "2026-12-18T15:59:31.167Z",
+        "timestamp": "2026-12-19T15:15:38.627Z",
         "title": "Shadow Network synthetic snapshot changed",
-        "summary": "Synthetic network day 88 was refreshed: 0 incidents and 0 verdicts are recorded in the latest state.",
+        "summary": "Synthetic network day 89 was refreshed: 0 incidents and 0 verdicts are recorded in the latest state.",
         "category": "risk-intelligence",
         "importance": "low",
         "evidenceType": "SIMULATION",
@@ -30418,17 +30881,17 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
           ],
-          "retrievedAt": "2026-12-18T15:59:31.167Z",
+          "retrievedAt": "2026-12-19T15:15:38.627Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-18T09:49:41.715Z",
+          "freshness": "source timestamp 2026-12-19T09:24:36.029Z",
           "changedRecords": [
             "snapshot"
           ]
         },
         "details": {
-          "day": 88,
-          "generatedAt": "2026-12-18T09:49:41.715Z",
+          "day": 89,
+          "generatedAt": "2026-12-19T09:24:36.029Z",
           "incidents": [],
           "verdicts": [],
           "carrierCount": 120,

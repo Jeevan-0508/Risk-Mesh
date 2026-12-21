@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-12-20T15:28:47.780Z",
+  "generated_at": "2026-12-21T19:37:06.144Z",
   "sourceStates": {
     "fomo": {
       "id": "fomo",
@@ -14,15 +14,15 @@
         "new external freight-risk signals",
         "source titles and links"
       ],
-      "retrievedAt": "2026-12-20T15:28:47.780Z",
-      "sourceTimestamp": "2026-12-17T19:01:17.000Z",
-      "freshness": "source timestamp 2026-12-17T19:01:17.000Z; checked 2026-12-20T15:28:47.780Z",
+      "retrievedAt": "2026-12-21T19:37:06.144Z",
+      "sourceTimestamp": "2026-12-21T10:15:50.000Z",
+      "freshness": "source timestamp 2026-12-21T10:15:50.000Z; checked 2026-12-21T19:37:06.144Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
       ],
       "origin": "GitHub raw snapshot",
-      "recordCount": 1536,
-      "fingerprint": "d60a04c60c42062177b6a4e45c03114afc298e50e563c5d67d3b9b762080d694",
+      "recordCount": 1542,
+      "fingerprint": "173e37d660833e104d82f96e280eddfa2072dfcd0aeced7de76d2725fe9c3954",
       "records": {
         "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGQTJVX2Uxajk1OU95QjlCanZtR01rZ0k4T0k1SDdNTDBlM3B6d3RLMVpXc056eTlkOFJOYWtkMktmdzFTbnJ6X1RtYi04Ymo3SVZTZFRmcw?oc=5": "6d0448978fb26ed82decc3444796019c52412248179b5157ba609a0101b0cf0c",
         "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMWd5SUtZcC1BUmVvdkxPU1BPdWJDWUpNMGpua3pKMDl5ZFhJZkJSaVNacWhIUktHVjhVajdNQ3RWTGFJSFZ1Y0lfM0Z6RmxoYW9yOTBfSmZ4OV8xbVZaZ21yZ25jN1A5UUN5djBTV3d3aTJpdUVVTHRSNEJvVzBRcg?oc=5": "64eb9fbfbd598648f99d5c973780aab2529733f101fb5135c16d681da833bb5b",
@@ -1559,7 +1559,13 @@
         "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTBFaGMycGNqWS1zcUozNGROU01tWmg5T3c0M2E5aTFSRUtGV19IU2prZ1N1UjlfcVE3cFh6SnBjZEZuZml1czZFQ1FXR3JrOUJIVzNOM2RCTlVfQmEyU084MUlucDNwWDV1SEFXQ2QxM1phcXJtT245VlFseTkxcmtyNlptYlo2T250ZXd5d3BZdV8zcXVmR0NZNHlzUQ?oc=5": "8f68a8718d4bff29b90ebdf69c8acf8c22347451bbf98e142e884836d70b6b58",
         "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb3h4QmQyNnBmai1IUklVUGtMLVh5Y3RUTDl2WEhnYTBFUUN0MHRURmNubFVjbFRJNUpIVmtDWXEwSFluSHYyQXBHdGhlMy1XUEw3Z1VGNURJMDk2VVplY21aRnkyeUdOMlFCRjJSOEhJdjNuNzZSM0VWZGpUTy1qN0dybXVyV2hYYWFKNzhkQUlOenlmcWdNX1pjOElPSWJVdk01N3NMUkRQREh1eEV6NVBfcWNWNWJ4dVppV1EwdGd3RTU0RmJzMEU3WDZkdk96REN5U3Fn?oc=5": "7f103e213d924d00845b6ffbf7d616c5b60c20986168d5e3b672222a74e6c82b",
         "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZFA3Zmo5MFhZWV95YTJBa3J1SmRYNVhENHJ4MDUyci1jQ0txSkJnMlZLQldJbHFQS2JJZXEzU2xVTDNVb0xCMWRtSnhiQW1jN19PYWJoeG1UTFhGNExXMUNIUUxJM1NtOWpPdDVJSWx3OXNUS0tJYm04WTFYUTNZWXp3MzVNT2FqYkFrQXE1NUhqdE5wano4RE1QNkZBRl8tS21fdjEzVGZ5U2xncWVNU1lud1cxUy16cVN4ZkZTTG1pN0dmbFFwVWFKZzRGZUM2cDRFelZwMGM5R3dNSUtIQ1hmQi03QQ?oc=5": "908f16ba58b65f8addc0123acf71fd8038835295568ec0a1c3ce63015fce520f",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHBxZTVnSjMyLVJKNWlmbUdzcExicVYyT3BJQ3JGSEhJMm5za2dTQ1lGMWpYdWRfNElTVkpyY2JUWlpyc3h6SmFnbndMY3lVUlpYcUFvM19Eay1fdmVwUTZyV01RX3Zvb3hSUmxpaTNrWEJhaWdjVDRGeE5RQ19qT3B0REl1TXZJUlZjcU5Qb1k0WmFibGtvTXl4dUt5d2xOcHNuUUI2ZHdSZTBsZE9IRk96dw?oc=5": "49806afbcef16d3ff15cbf95c597d2904b80372d67280a824ac87ccddc315aa2"
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHBxZTVnSjMyLVJKNWlmbUdzcExicVYyT3BJQ3JGSEhJMm5za2dTQ1lGMWpYdWRfNElTVkpyY2JUWlpyc3h6SmFnbndMY3lVUlpYcUFvM19Eay1fdmVwUTZyV01RX3Zvb3hSUmxpaTNrWEJhaWdjVDRGeE5RQ19qT3B0REl1TXZJUlZjcU5Qb1k0WmFibGtvTXl4dUt5d2xOcHNuUUI2ZHdSZTBsZE9IRk96dw?oc=5": "49806afbcef16d3ff15cbf95c597d2904b80372d67280a824ac87ccddc315aa2",
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkZ1RUZUZEhkLTZlcXdtenVvWDdERF9BN3R4bXk2SEhQRHVxT05KMmVtZGJSYnQxX2ZkUkNoUEtZUThCejdoS1RZblRENE1oTjZfTUoxN3RiNlE3MG10MzV6N0hIMGlZQnM2Y1ZiSFY5d19BWHJNam1Xdm9kRUczVnE0MnliRVB1YUFLaG1HUEVST3ZxX01ncGY5TGNPWmVqRFVZMmwya1VJRmQyaVJPSEM5ZVR4WEIzcUVwbk9jRkQ0VHlxRmVtemdWOXZ3MWpFZEFGMWZ5SzU?oc=5": "aef7ec57db11f0db0c40e40f0abe21c9bc7004addd9280a4872693d01d22dbd5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRVVhVnUzSHVYWkljWlJqVHFyWnBoVmtJRWRIQ2xtdWZwdUhDOTU3OEpkaDdhM1paV3pNckdLYndXQ2VhRkplQzJ3WU9DOG9CZ2xxYVFMbjRpRUR0b1hmM0VPTWE0U2xhc2tZYXRScThELXV6c1VjXzhldk02aTNTNjJaaVRiU3ZrTDhXYXByNk45M1lJR0hEU0ZNS1dwVTIwU0xtb0tDWElHMEZTbmlhdTdnSHVFNEdSc21BVXd5MXBab3duck54U2lyRQ?oc=5": "7d3423dd61a08af2c0dbb9fa7dcfe39ecdd8d604b55bba7f8aca0b39403c40ca",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmtUQ2tEVmF4amJzMkdxQXlDaVgyWWVQZzZSdWktbnp1cjZfVUhRVW9nX1BEejBJRWktTXFYMi1sVGR3MDh6eVNacl8wNlFQTHlMa0RCTm8zMzFSWmVGc0FGSXctRnNTdTJEY0tCQmsxMUJoZEZUOFJyeG5yZEs5cm15QWlTdkw1ZmZVRW9ycFNsTFZLQnRvNHF0TkNOX0E3aktRdmtQYlBKclotX2ZKUXAtdFI0QkpoZHRxQg?oc=5": "70d1495d98759ad8443c7a8818b64f04194a4bcd90211e321a528309c42f9878",
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTHIwcENJaWwyeFd6N0hXQUxyUGszRXZMLTcyY0l5RkU1ZzhjNi1vNjZCbjVTbXpwLXJOSzgzOGR5eHlkakptczViUGFfeXQybWpSSEk3dEtOR0ViM2ZRLXFQemN3WDc1ZWZKZkFDa25vYTNTYXJ1TXJkX1U0c1pFNy0xTTN0Sk51TWYzVERBWlNOWmdIYWoydC1vZGZremo0QzZUbHBGSlhqRnNyRURVYTJGbTNUVnRFQ28yZlZOdWNqZUFjSXRtZjl0X3NINnlaS2VqdTJ0ZWFXelM5Q0p3QUxtdzFmaVFyUUE?oc=5": "d60d8afa7526fde7066298d00ee67196cb3cf72ab91f6aa832b607a8d27c15e5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkRaZ2FoZlhCZ1dsT3QyTTVDZ0JFVWVMT0NkNGRqeHRVdjRscFlRVGZxay05T1JVQU85THZ5ejlFNUlzai1DYzBPZUZTMjdtS1lnNzBNNXlVU1VpMGJKTzJkQTlQQmtRODBCdmdvZDlPeEhlcUkzWG5pZTdIQ3dxakZGZVMzUHpsN0N3?oc=5": "0cbd4469c3dd2a3243a8fde8808ab3b2b488d082e0755d3a4c9b4f0c89b5e20d",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGU1cHRuZmdKdENFeHRaQ1B4TXdNZEVRekpKekg3TF9fa1F4SHRueUoxd2hhellDUmd2Y1pMenRhbmc2dGNmeE1QQkg0bWF3SUZLaElPbDNuRUY0MTlxc2pKQldqVEpHdXNwVnk2Rm1RajdaLU5XNS1NV21vQWZha1NlVVQ5TnE0VWtpYldsSF9ZZGc0MWpQOS1EVlhNS3hqZ3ZkWXVSVWtVYzROaVppMmk2WkppWnl6djFIWF9R?oc=5": "bbf6a5e5a2b42ecdccde46ad97dcf82dd721e31d72324346826b329b7eeb95b8"
       },
       "error": null
     },
@@ -1575,17 +1581,17 @@
         "synthetic MO and candidate counts",
         "simulation freshness and state"
       ],
-      "retrievedAt": "2026-12-20T15:28:47.780Z",
-      "sourceTimestamp": "simulation day 90, 00:00:00",
-      "freshness": "source timestamp simulation day 90, 00:00:00; checked 2026-12-20T15:28:47.780Z",
+      "retrievedAt": "2026-12-21T19:37:06.144Z",
+      "sourceTimestamp": "simulation day 91, 06:00:00",
+      "freshness": "source timestamp simulation day 91, 06:00:00; checked 2026-12-21T19:37:06.144Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
       ],
       "origin": "GitHub raw snapshot",
-      "recordCount": 182,
-      "simulationDay": 90,
-      "fingerprint": "f8c187e0e7562c38d54d9170b8d2f503cfdc186f686f24b09e7bec7b92331d2a",
+      "recordCount": 184,
+      "simulationDay": 91,
+      "fingerprint": "5cfd1a0c95ec0be900017ef739a961dce91c3a218b89fa9c17ea7a218df14e0f",
       "records": {
         "MO-0001": "0feb7d5b5575064bfb3b54504f56dbe31c377f593a989fab72e8962e0bf7f548",
         "MO-0002": "1c57dce81bfef1cfc493e2e6a7b537a4a1c12ef1d29e196d24f1a4bb1a89a4c0",
@@ -1744,8 +1750,10 @@
         "MO-0155": "9664d8a9622b3e06c6c386533e89851137874229a5bd49958de48eb2b4bc0463",
         "MO-0156": "8ff617b2e89ee76420c9db1dec2a85531b7c5249cc5a9991f0a6c3ea55a72b49",
         "MO-0157": "c4da4049511768c63c8fcba5972c48b8f1570fd9f981a89a809f8233d8f898bc",
-        "MO-0158": "d65206ddff3b689b626100b6467f258f38517ba25c3067f56d6a5b0813f9e982",
-        "MO-0159": "ed31847076dfb44bbf11b2e23709d34394f84e41aa766b958f49c853ed22b307",
+        "MO-0158": "e64c95757680f361ace610a2659b58650992293d48ef5594e58c253f1a75f854",
+        "MO-0159": "cf5919ff903c984e6e10131002c24205da9880ec1340c91a9a658f4fff00eea5",
+        "MO-0160": "0469da60abefe516c484c4b70b78aebc252b28f254a0724440885e40660f387e",
+        "MO-0161": "80bf4f236e5309202907aac1ff3d20f4e5749c2017ae8a3e93fbca7360c01f29",
         "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED": "315d0ddbe5e150bbabdd5c50a243af93934c253224131d9ff656f01939007e5e",
         "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN+UNEXPECTED_STOP": "d07e41fe4ea1b0fd276782c28adcb60cb1e86d488adf55f69a065087d8023cb4",
         "fraud-watch:CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP": "2f7060f90d7f25327b5711aabe7d9336c4f6e97a3cc82bf08e7bd31bd865e62a",
@@ -1784,18 +1792,18 @@
         "synthetic day, incidents and verdicts",
         "carrier-network snapshot"
       ],
-      "retrievedAt": "2026-12-20T15:28:47.780Z",
-      "sourceTimestamp": "2026-12-20T09:32:25.413Z",
-      "freshness": "source timestamp 2026-12-20T09:32:25.413Z; checked 2026-12-20T15:28:47.780Z",
+      "retrievedAt": "2026-12-21T19:37:06.144Z",
+      "sourceTimestamp": "2026-12-21T10:51:47.902Z",
+      "freshness": "source timestamp 2026-12-21T10:51:47.902Z; checked 2026-12-21T19:37:06.144Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 1,
-      "simulationDay": 90,
-      "fingerprint": "8168c4734d6bf4cb8c3bbaeac47a63fcc3050818c461138b35164f1633a6573b",
+      "simulationDay": 91,
+      "fingerprint": "4bcfd44904a04c57d3e6b66325dc286b59df85da4235e308af11b15f62767e3b",
       "records": {
-        "snapshot": "daa8f31a30b3131ae0a3203c528b98d114dd1f671e4e7dc09ba9119595994f61"
+        "snapshot": "32e10ab2c84d9071be92d9f5c24fdfc943df5f2d8ff8a28c362419fe6ed6fc3a"
       },
       "error": null
     },
@@ -1811,20 +1819,20 @@
         "official source check status",
         "review-required regulatory hashes"
       ],
-      "retrievedAt": "2026-12-15T07:12:08.922Z",
-      "sourceTimestamp": "2026-12-15T03:12:46.552Z",
-      "freshness": "source timestamp 2026-12-15T03:12:46.552Z; checked 2026-12-15T07:12:08.922Z",
+      "retrievedAt": "2026-12-21T19:37:06.144Z",
+      "sourceTimestamp": "2026-12-21T16:38:59.152Z",
+      "freshness": "source timestamp 2026-12-21T16:38:59.152Z; checked 2026-12-21T19:37:06.144Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-monitor.json",
         "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-changes.jsonl"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 2,
-      "reviewRequired": 11,
-      "fingerprint": "8119946362f9536c6f1b8e2c325213a90afeb0bd8b89f1319f46a0e512569798",
+      "reviewRequired": 12,
+      "fingerprint": "1fdfea227a2d6525df3b3d549365dce3d3a21192ae100abde637546aab7c649d",
       "records": {
         "eu-ai-act-consolidated": "07cd5dc335c8d63672a15ba810e5b3e4fd831f3dc40a555119df9724e6d63696",
-        "eu-ai-act-commission-framework": "edd5ad7bf30e5e4f8bc7945fdca6dea605ee633bd7b22ae0361a997917c9780f"
+        "eu-ai-act-commission-framework": "0554f6e5e678951f5c3f1ba0ebfca19f7794ad5b91d0ea68aa70c038f2573441"
       },
       "error": null
     },
@@ -1840,9 +1848,9 @@
         "synthetic alerts and rings",
         "model and graph metrics"
       ],
-      "retrievedAt": "2026-12-15T07:12:08.922Z",
+      "retrievedAt": "2026-12-21T19:37:06.144Z",
       "sourceTimestamp": null,
-      "freshness": "checked 2026-12-15T07:12:08.922Z",
+      "freshness": "checked 2026-12-21T19:37:06.144Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/alerts.json",
         "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/rings.json",
@@ -1851,9 +1859,9 @@
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 50,
-      "fingerprint": "901ddf03ce34c75f77b1ae53cd6b9c6fb948f1ec0a343f8b1beffe2d4ec120dd",
+      "fingerprint": "b2453116a95baec3e2153b00bedbadcd5120313b01b357d67a514b8f5b5e2e3d",
       "records": {
-        "analysis": "3eb6741fe839e66e0b774806694cfeea536c197f2306f21bb127355e22729552"
+        "analysis": "64b541a34a930eed0cf384c00ed7dfd69ade572d74514274fca9e6003335be32"
       },
       "error": null
     },
@@ -1869,17 +1877,17 @@
         "sealed and graded forecast counts",
         "explicit eligibility refusals"
       ],
-      "retrievedAt": "2026-12-14T01:28:35.093Z",
-      "sourceTimestamp": "2026-12-12T11:00:00+0100",
-      "freshness": "source timestamp 2026-12-12T11:00:00+0100; checked 2026-12-14T01:28:35.093Z",
+      "retrievedAt": "2026-12-21T19:37:06.144Z",
+      "sourceTimestamp": "2026-12-18T11:00:00+0100",
+      "freshness": "source timestamp 2026-12-18T11:00:00+0100; checked 2026-12-21T19:37:06.144Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/Forecast-Ledger/main/site/data.json"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 2,
-      "fingerprint": "fa49ba4dea8957985f56d0f5beff074cf580ead24d4427380cad25b4b6ce65ce",
+      "fingerprint": "5f39e41d1c662a580d592ae06ac444767b8a9588299a1dc00da81ec304cba1b6",
       "records": {
-        "ledger": "a8d531e4e12351d2ef4f7bfab4acb9de25c0d1b8af30264f4d86337bed898e63"
+        "ledger": "4b5ad581d9994e315dd6f20bbd10c4e39f24d242b85629c8d02a0d7b8d3ee805"
       },
       "error": null
     },
@@ -1943,7 +1951,7 @@
   },
   "payload": {
     "schema_version": "1.2",
-    "generatedAt": "2026-12-20T15:28:47.780Z",
+    "generatedAt": "2026-12-21T19:37:06.144Z",
     "headline": "Good morning, Jeevan. 7 source updates are ready.",
     "sources": [
       {
@@ -1958,14 +1966,14 @@
           "new external freight-risk signals",
           "source titles and links"
         ],
-        "retrievedAt": "2026-12-20T15:28:47.780Z",
-        "sourceTimestamp": "2026-12-17T19:01:17.000Z",
-        "freshness": "source timestamp 2026-12-17T19:01:17.000Z; checked 2026-12-20T15:28:47.780Z",
+        "retrievedAt": "2026-12-21T19:37:06.144Z",
+        "sourceTimestamp": "2026-12-21T10:15:50.000Z",
+        "freshness": "source timestamp 2026-12-21T10:15:50.000Z; checked 2026-12-21T19:37:06.144Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
         ],
         "origin": "GitHub raw snapshot",
-        "recordCount": 1536,
+        "recordCount": 1542,
         "error": null
       },
       {
@@ -1980,16 +1988,16 @@
           "synthetic MO and candidate counts",
           "simulation freshness and state"
         ],
-        "retrievedAt": "2026-12-20T15:28:47.780Z",
-        "sourceTimestamp": "simulation day 90, 00:00:00",
-        "freshness": "source timestamp simulation day 90, 00:00:00; checked 2026-12-20T15:28:47.780Z",
+        "retrievedAt": "2026-12-21T19:37:06.144Z",
+        "sourceTimestamp": "simulation day 91, 06:00:00",
+        "freshness": "source timestamp simulation day 91, 06:00:00; checked 2026-12-21T19:37:06.144Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
         ],
         "origin": "GitHub raw snapshot",
-        "recordCount": 182,
-        "simulationDay": 90,
+        "recordCount": 184,
+        "simulationDay": 91,
         "error": null
       },
       {
@@ -2004,15 +2012,15 @@
           "synthetic day, incidents and verdicts",
           "carrier-network snapshot"
         ],
-        "retrievedAt": "2026-12-20T15:28:47.780Z",
-        "sourceTimestamp": "2026-12-20T09:32:25.413Z",
-        "freshness": "source timestamp 2026-12-20T09:32:25.413Z; checked 2026-12-20T15:28:47.780Z",
+        "retrievedAt": "2026-12-21T19:37:06.144Z",
+        "sourceTimestamp": "2026-12-21T10:51:47.902Z",
+        "freshness": "source timestamp 2026-12-21T10:51:47.902Z; checked 2026-12-21T19:37:06.144Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
         ],
         "origin": "GitHub raw snapshot",
         "recordCount": 1,
-        "simulationDay": 90,
+        "simulationDay": 91,
         "error": null
       },
       {
@@ -2027,16 +2035,16 @@
           "official source check status",
           "review-required regulatory hashes"
         ],
-        "retrievedAt": "2026-12-15T07:12:08.922Z",
-        "sourceTimestamp": "2026-12-15T03:12:46.552Z",
-        "freshness": "source timestamp 2026-12-15T03:12:46.552Z; checked 2026-12-15T07:12:08.922Z",
+        "retrievedAt": "2026-12-21T19:37:06.144Z",
+        "sourceTimestamp": "2026-12-21T16:38:59.152Z",
+        "freshness": "source timestamp 2026-12-21T16:38:59.152Z; checked 2026-12-21T19:37:06.144Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-monitor.json",
           "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-changes.jsonl"
         ],
         "origin": "GitHub raw snapshot",
         "recordCount": 2,
-        "reviewRequired": 11,
+        "reviewRequired": 12,
         "error": null
       },
       {
@@ -2051,9 +2059,9 @@
           "synthetic alerts and rings",
           "model and graph metrics"
         ],
-        "retrievedAt": "2026-12-15T07:12:08.922Z",
+        "retrievedAt": "2026-12-21T19:37:06.144Z",
         "sourceTimestamp": null,
-        "freshness": "checked 2026-12-15T07:12:08.922Z",
+        "freshness": "checked 2026-12-21T19:37:06.144Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/alerts.json",
           "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/rings.json",
@@ -2076,9 +2084,9 @@
           "sealed and graded forecast counts",
           "explicit eligibility refusals"
         ],
-        "retrievedAt": "2026-12-14T01:28:35.093Z",
-        "sourceTimestamp": "2026-12-12T11:00:00+0100",
-        "freshness": "source timestamp 2026-12-12T11:00:00+0100; checked 2026-12-14T01:28:35.093Z",
+        "retrievedAt": "2026-12-21T19:37:06.144Z",
+        "sourceTimestamp": "2026-12-18T11:00:00+0100",
+        "freshness": "source timestamp 2026-12-18T11:00:00+0100; checked 2026-12-21T19:37:06.144Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/Forecast-Ledger/main/site/data.json"
         ],
@@ -2144,9 +2152,9 @@
       {
         "id": "fomo:briefing",
         "sourceProject": "FOMO",
-        "timestamp": "2026-12-20T15:28:47.780Z",
+        "timestamp": "2026-12-21T19:37:06.144Z",
         "title": "New external freight-risk signals",
-        "summary": "9 new and 0 updated external freight-risk reports detected.",
+        "summary": "6 new and 0 updated external freight-risk reports detected.",
         "category": "risk-intelligence",
         "importance": "high",
         "evidenceType": "EXTERNAL_SOURCE",
@@ -2169,27 +2177,132 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
           ],
-          "retrievedAt": "2026-12-20T15:28:47.780Z",
+          "retrievedAt": "2026-12-21T19:37:06.144Z",
           "status": "SNAPSHOT",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-17T19:01:17.000Z",
+          "freshness": "source timestamp 2026-12-21T10:15:50.000Z",
           "changedRecords": [
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSGNPdXJIaDdIaEFjOWFIOEFWaG1YLUpzbW5OTGd3dWtYQ1JwQlNsdThRX0ZUMnlzZGRVMFcwY3V1a19GY1V6YzNRZUYwOHVVdHpMcnZHRklfYzI4UmU1SzVtSXZLOTZWMzl2cFZsYXVXUnJYeVczcU9laHBKVGluOHBodlRCVTVEVHJ4RGNhV1Z6UGlKd3U3aHA2bzZGd09oUXhDb09FM2FiR0RWZ0p0VzJMbDBldG5JQTlXZTd3?oc=5",
-            "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeTNKbThEd1YzZ0Z0ZUNDaHFUZUVIYTRUaWZvdUhmODJEZ0xwR1BFQjJwVmE1VjVVOUcxNHJMeFY2VVozVmRBQmxEVkxlRGtrbUxkVEVJRFJxbzJuYXlKWnExMVotSlZFNWZyN1ByQzdQeVZhXy01ZDNmd0NGMWVaU2xldFRTX205Z1B0V1h3ZjFNQk5DUUNkb0FCZ3lYQ1RsXzQwWnRrZHN4Mk1IN2RIelRQdHJNYU1jRnN1MnM1V2IzTmFGc0N0ZFlBVG0?oc=5",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjNhRlAyTnBVVG1tRC1KSmtiSDJlUE5GaV84cXZ4Y2FKVHZOeUloTVkwbndPZDJvME9tSzZnLTdBd0w4X2Q2OEoyb0dSV0ZqMTlkcnJGNmFIRjlsNGtqaXNwN1JsVkw5cERoVGZlUzhTRTFWMTMzbEpWT0hDRG8wSHJKcF9tSVdOTllaN0p2WGxTS1R0UmVOcm1KSk4xX0tQQVlhaWxMQQ?oc=5",
-            "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSE40bHNla0p2MTA2bXNYVXQ2Y080UnJLam91ZDRLaUhGeExGR0pqVmsyMEIxTkNCRlFwaGdNcmJYSWhWY29pV3VkRHpheDJVRWRLRng0ZS1UNTVtR0RQMVgyWWFOMk5DWmhoWlJIaTNLQ256RkhBMmFOOVV6aWR2Rk9Jc05HSkRHOVgtTGNpUTM4TkFFaEZLMGhEZkJhMmNNaURndE9paDBaSFdveHdnTWthak9kajUzYUI3VXFZRQ?oc=5",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0RCeFpEOUJSWTRzYnhmX3I4Z3F6XzFDMThZdnlIM2toSlR0X2lPQkZTUGVENTRfTXFVQWFxdHRaQ29LcnBSdS1CUlVtdUlXaU9lVDlJbDdFdzZhYkJMYkdSaUtRQVJiaFlXZHhFWmVsNWVvZDdHVkZXY3Zuc0hnNV9DZ0xJTnBTUEpVZ3hsejdXWjBCc1BRYm5pTnROWUhpRTE1dXQ4dHN3RlZsOEEw?oc=5",
-            "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTBFaGMycGNqWS1zcUozNGROU01tWmg5T3c0M2E5aTFSRUtGV19IU2prZ1N1UjlfcVE3cFh6SnBjZEZuZml1czZFQ1FXR3JrOUJIVzNOM2RCTlVfQmEyU084MUlucDNwWDV1SEFXQ2QxM1phcXJtT245VlFseTkxcmtyNlptYlo2T250ZXd5d3BZdV8zcXVmR0NZNHlzUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb3h4QmQyNnBmai1IUklVUGtMLVh5Y3RUTDl2WEhnYTBFUUN0MHRURmNubFVjbFRJNUpIVmtDWXEwSFluSHYyQXBHdGhlMy1XUEw3Z1VGNURJMDk2VVplY21aRnkyeUdOMlFCRjJSOEhJdjNuNzZSM0VWZGpUTy1qN0dybXVyV2hYYWFKNzhkQUlOenlmcWdNX1pjOElPSWJVdk01N3NMUkRQREh1eEV6NVBfcWNWNWJ4dVppV1EwdGd3RTU0RmJzMEU3WDZkdk96REN5U3Fn?oc=5",
-            "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZFA3Zmo5MFhZWV95YTJBa3J1SmRYNVhENHJ4MDUyci1jQ0txSkJnMlZLQldJbHFQS2JJZXEzU2xVTDNVb0xCMWRtSnhiQW1jN19PYWJoeG1UTFhGNExXMUNIUUxJM1NtOWpPdDVJSWx3OXNUS0tJYm04WTFYUTNZWXp3MzVNT2FqYkFrQXE1NUhqdE5wano4RE1QNkZBRl8tS21fdjEzVGZ5U2xncWVNU1lud1cxUy16cVN4ZkZTTG1pN0dmbFFwVWFKZzRGZUM2cDRFelZwMGM5R3dNSUtIQ1hmQi03QQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHBxZTVnSjMyLVJKNWlmbUdzcExicVYyT3BJQ3JGSEhJMm5za2dTQ1lGMWpYdWRfNElTVkpyY2JUWlpyc3h6SmFnbndMY3lVUlpYcUFvM19Eay1fdmVwUTZyV01RX3Zvb3hSUmxpaTNrWEJhaWdjVDRGeE5RQ19qT3B0REl1TXZJUlZjcU5Qb1k0WmFibGtvTXl4dUt5d2xOcHNuUUI2ZHdSZTBsZE9IRk96dw?oc=5"
+            "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkZ1RUZUZEhkLTZlcXdtenVvWDdERF9BN3R4bXk2SEhQRHVxT05KMmVtZGJSYnQxX2ZkUkNoUEtZUThCejdoS1RZblRENE1oTjZfTUoxN3RiNlE3MG10MzV6N0hIMGlZQnM2Y1ZiSFY5d19BWHJNam1Xdm9kRUczVnE0MnliRVB1YUFLaG1HUEVST3ZxX01ncGY5TGNPWmVqRFVZMmwya1VJRmQyaVJPSEM5ZVR4WEIzcUVwbk9jRkQ0VHlxRmVtemdWOXZ3MWpFZEFGMWZ5SzU?oc=5",
+            "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRVVhVnUzSHVYWkljWlJqVHFyWnBoVmtJRWRIQ2xtdWZwdUhDOTU3OEpkaDdhM1paV3pNckdLYndXQ2VhRkplQzJ3WU9DOG9CZ2xxYVFMbjRpRUR0b1hmM0VPTWE0U2xhc2tZYXRScThELXV6c1VjXzhldk02aTNTNjJaaVRiU3ZrTDhXYXByNk45M1lJR0hEU0ZNS1dwVTIwU0xtb0tDWElHMEZTbmlhdTdnSHVFNEdSc21BVXd5MXBab3duck54U2lyRQ?oc=5",
+            "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmtUQ2tEVmF4amJzMkdxQXlDaVgyWWVQZzZSdWktbnp1cjZfVUhRVW9nX1BEejBJRWktTXFYMi1sVGR3MDh6eVNacl8wNlFQTHlMa0RCTm8zMzFSWmVGc0FGSXctRnNTdTJEY0tCQmsxMUJoZEZUOFJyeG5yZEs5cm15QWlTdkw1ZmZVRW9ycFNsTFZLQnRvNHF0TkNOX0E3aktRdmtQYlBKclotX2ZKUXAtdFI0QkpoZHRxQg?oc=5",
+            "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTHIwcENJaWwyeFd6N0hXQUxyUGszRXZMLTcyY0l5RkU1ZzhjNi1vNjZCbjVTbXpwLXJOSzgzOGR5eHlkakptczViUGFfeXQybWpSSEk3dEtOR0ViM2ZRLXFQemN3WDc1ZWZKZkFDa25vYTNTYXJ1TXJkX1U0c1pFNy0xTTN0Sk51TWYzVERBWlNOWmdIYWoydC1vZGZremo0QzZUbHBGSlhqRnNyRURVYTJGbTNUVnRFQ28yZlZOdWNqZUFjSXRtZjl0X3NINnlaS2VqdTJ0ZWFXelM5Q0p3QUxtdzFmaVFyUUE?oc=5",
+            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkRaZ2FoZlhCZ1dsT3QyTTVDZ0JFVWVMT0NkNGRqeHRVdjRscFlRVGZxay05T1JVQU85THZ5ejlFNUlzai1DYzBPZUZTMjdtS1lnNzBNNXlVU1VpMGJKTzJkQTlQQmtRODBCdmdvZDlPeEhlcUkzWG5pZTdIQ3dxakZGZVMzUHpsN0N3?oc=5",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGU1cHRuZmdKdENFeHRaQ1B4TXdNZEVRekpKekg3TF9fa1F4SHRueUoxd2hhellDUmd2Y1pMenRhbmc2dGNmeE1QQkg0bWF3SUZLaElPbDNuRUY0MTlxc2pKQldqVEpHdXNwVnk2Rm1RajdaLU5XNS1NV21vQWZha1NlVVQ5TnE0VWtpYldsSF9ZZGc0MWpQOS1EVlhNS3hqZ3ZkWXVSVWtVYzROaVppMmk2WkppWnl6djFIWF9R?oc=5"
           ]
         },
         "details": {
-          "recordCount": 1536,
-          "newCount": 9,
+          "recordCount": 1542,
+          "newCount": 6,
           "updatedCount": 0,
           "records": [
+            {
+              "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmtUQ2tEVmF4amJzMkdxQXlDaVgyWWVQZzZSdWktbnp1cjZfVUhRVW9nX1BEejBJRWktTXFYMi1sVGR3MDh6eVNacl8wNlFQTHlMa0RCTm8zMzFSWmVGc0FGSXctRnNTdTJEY0tCQmsxMUJoZEZUOFJyeG5yZEs5cm15QWlTdkw1ZmZVRW9ycFNsTFZLQnRvNHF0TkNOX0E3aktRdmtQYlBKclotX2ZKUXAtdFI0QkpoZHRxQg?oc=5",
+              "title": "Industrial supply chains in the sights of cargo thieves and fraudsters - Heavy Lift & Project Forwarding International",
+              "summary": null,
+              "timestamp": "2026-12-21T10:15:50.000Z",
+              "foundAt": "2026-12-21T14:44:42.293Z",
+              "location": null,
+              "category": "Carrier / Freight Fraud",
+              "severity": "medium",
+              "source": "Heavy Lift & Project Forwarding International",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmtUQ2tEVmF4amJzMkdxQXlDaVgyWWVQZzZSdWktbnp1cjZfVUhRVW9nX1BEejBJRWktTXFYMi1sVGR3MDh6eVNacl8wNlFQTHlMa0RCTm8zMzFSWmVGc0FGSXctRnNTdTJEY0tCQmsxMUJoZEZUOFJyeG5yZEs5cm15QWlTdkw1ZmZVRW9ycFNsTFZLQnRvNHF0TkNOX0E3aktRdmtQYlBKclotX2ZKUXAtdFI0QkpoZHRxQg?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTHIwcENJaWwyeFd6N0hXQUxyUGszRXZMLTcyY0l5RkU1ZzhjNi1vNjZCbjVTbXpwLXJOSzgzOGR5eHlkakptczViUGFfeXQybWpSSEk3dEtOR0ViM2ZRLXFQemN3WDc1ZWZKZkFDa25vYTNTYXJ1TXJkX1U0c1pFNy0xTTN0Sk51TWYzVERBWlNOWmdIYWoydC1vZGZremo0QzZUbHBGSlhqRnNyRURVYTJGbTNUVnRFQ28yZlZOdWNqZUFjSXRtZjl0X3NINnlaS2VqdTJ0ZWFXelM5Q0p3QUxtdzFmaVFyUUE?oc=5",
+              "title": "Marelli Europe in Chapter 11: What does the restructuring of the automotive giant mean for European suppliers and logistics? - Eurodebt.eu",
+              "summary": null,
+              "timestamp": "2026-11-05T08:00:00.000Z",
+              "foundAt": "2026-12-21T14:44:42.293Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "Eurodebt.eu",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTHIwcENJaWwyeFd6N0hXQUxyUGszRXZMLTcyY0l5RkU1ZzhjNi1vNjZCbjVTbXpwLXJOSzgzOGR5eHlkakptczViUGFfeXQybWpSSEk3dEtOR0ViM2ZRLXFQemN3WDc1ZWZKZkFDa25vYTNTYXJ1TXJkX1U0c1pFNy0xTTN0Sk51TWYzVERBWlNOWmdIYWoydC1vZGZremo0QzZUbHBGSlhqRnNyRURVYTJGbTNUVnRFQ28yZlZOdWNqZUFjSXRtZjl0X3NINnlaS2VqdTJ0ZWFXelM5Q0p3QUxtdzFmaVFyUUE?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkRaZ2FoZlhCZ1dsT3QyTTVDZ0JFVWVMT0NkNGRqeHRVdjRscFlRVGZxay05T1JVQU85THZ5ejlFNUlzai1DYzBPZUZTMjdtS1lnNzBNNXlVU1VpMGJKTzJkQTlQQmtRODBCdmdvZDlPeEhlcUkzWG5pZTdIQ3dxakZGZVMzUHpsN0N3?oc=5",
+              "title": "Forto: Insolvenzanträge und Suche nach Käufer - Trans.INFO",
+              "summary": null,
+              "timestamp": "2026-12-18T10:51:31.000Z",
+              "foundAt": "2026-12-21T14:44:42.293Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "Trans.INFO",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkRaZ2FoZlhCZ1dsT3QyTTVDZ0JFVWVMT0NkNGRqeHRVdjRscFlRVGZxay05T1JVQU85THZ5ejlFNUlzai1DYzBPZUZTMjdtS1lnNzBNNXlVU1VpMGJKTzJkQTlQQmtRODBCdmdvZDlPeEhlcUkzWG5pZTdIQ3dxakZGZVMzUHpsN0N3?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGU1cHRuZmdKdENFeHRaQ1B4TXdNZEVRekpKekg3TF9fa1F4SHRueUoxd2hhellDUmd2Y1pMenRhbmc2dGNmeE1QQkg0bWF3SUZLaElPbDNuRUY0MTlxc2pKQldqVEpHdXNwVnk2Rm1RajdaLU5XNS1NV21vQWZha1NlVVQ5TnE0VWtpYldsSF9ZZGc0MWpQOS1EVlhNS3hqZ3ZkWXVSVWtVYzROaVppMmk2WkppWnl6djFIWF9R?oc=5",
+              "title": "Verdi ruft zu Warnstreiks in Bayerns Logistik auf - verkehrsrundschau.de",
+              "summary": null,
+              "timestamp": "2026-12-01T08:00:00.000Z",
+              "foundAt": "2026-12-21T14:44:42.293Z",
+              "location": null,
+              "category": "Operational Disruption",
+              "severity": "high",
+              "source": "verkehrsrundschau.de",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGU1cHRuZmdKdENFeHRaQ1B4TXdNZEVRekpKekg3TF9fa1F4SHRueUoxd2hhellDUmd2Y1pMenRhbmc2dGNmeE1QQkg0bWF3SUZLaElPbDNuRUY0MTlxc2pKQldqVEpHdXNwVnk2Rm1RajdaLU5XNS1NV21vQWZha1NlVVQ5TnE0VWtpYldsSF9ZZGc0MWpQOS1EVlhNS3hqZ3ZkWXVSVWtVYzROaVppMmk2WkppWnl6djFIWF9R?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRVVhVnUzSHVYWkljWlJqVHFyWnBoVmtJRWRIQ2xtdWZwdUhDOTU3OEpkaDdhM1paV3pNckdLYndXQ2VhRkplQzJ3WU9DOG9CZ2xxYVFMbjRpRUR0b1hmM0VPTWE0U2xhc2tZYXRScThELXV6c1VjXzhldk02aTNTNjJaaVRiU3ZrTDhXYXByNk45M1lJR0hEU0ZNS1dwVTIwU0xtb0tDWElHMEZTbmlhdTdnSHVFNEdSc21BVXd5MXBab3duck54U2lyRQ?oc=5",
+              "title": "Payment crisis in Europe 2026: 62% of companies are late with payments, Poland among those at risk - Eurodebt.eu",
+              "summary": null,
+              "timestamp": "2026-04-30T07:00:00.000Z",
+              "foundAt": "2026-12-21T04:55:55.073Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "Eurodebt.eu",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRVVhVnUzSHVYWkljWlJqVHFyWnBoVmtJRWRIQ2xtdWZwdUhDOTU3OEpkaDdhM1paV3pNckdLYndXQ2VhRkplQzJ3WU9DOG9CZ2xxYVFMbjRpRUR0b1hmM0VPTWE0U2xhc2tZYXRScThELXV6c1VjXzhldk02aTNTNjJaaVRiU3ZrTDhXYXByNk45M1lJR0hEU0ZNS1dwVTIwU0xtb0tDWElHMEZTbmlhdTdnSHVFNEdSc21BVXd5MXBab3duck54U2lyRQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkZ1RUZUZEhkLTZlcXdtenVvWDdERF9BN3R4bXk2SEhQRHVxT05KMmVtZGJSYnQxX2ZkUkNoUEtZUThCejdoS1RZblRENE1oTjZfTUoxN3RiNlE3MG10MzV6N0hIMGlZQnM2Y1ZiSFY5d19BWHJNam1Xdm9kRUczVnE0MnliRVB1YUFLaG1HUEVST3ZxX01ncGY5TGNPWmVqRFVZMmwya1VJRmQyaVJPSEM5ZVR4WEIzcUVwbk9jRkQ0VHlxRmVtemdWOXZ3MWpFZEFGMWZ5SzU?oc=5",
+              "title": "Cargo Theft Continues to Plague Freight Shippers, Study Says - SupplyChainBrain",
+              "summary": null,
+              "timestamp": "2017-06-01T07:00:00.000Z",
+              "foundAt": "2026-12-20T21:20:31.316Z",
+              "location": null,
+              "category": "Cargo Theft",
+              "severity": "high",
+              "source": "SupplyChainBrain",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkZ1RUZUZEhkLTZlcXdtenVvWDdERF9BN3R4bXk2SEhQRHVxT05KMmVtZGJSYnQxX2ZkUkNoUEtZUThCejdoS1RZblRENE1oTjZfTUoxN3RiNlE3MG10MzV6N0hIMGlZQnM2Y1ZiSFY5d19BWHJNam1Xdm9kRUczVnE0MnliRVB1YUFLaG1HUEVST3ZxX01ncGY5TGNPWmVqRFVZMmwya1VJRmQyaVJPSEM5ZVR4WEIzcUVwbk9jRkQ0VHlxRmVtemdWOXZ3MWpFZEFGMWZ5SzU?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
             {
               "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTBFaGMycGNqWS1zcUozNGROU01tWmg5T3c0M2E5aTFSRUtGV19IU2prZ1N1UjlfcVE3cFh6SnBjZEZuZml1czZFQ1FXR3JrOUJIVzNOM2RCTlVfQmEyU084MUlucDNwWDV1SEFXQ2QxM1phcXJtT245VlFseTkxcmtyNlptYlo2T250ZXd5d3BZdV8zcXVmR0NZNHlzUQ?oc=5",
               "title": "Germany breaks records for business and enterprise bankruptcy · EIA - eia.media",
@@ -29845,9 +29958,9 @@
       {
         "id": "fraud-watch:briefing",
         "sourceProject": "Fraud Watch",
-        "timestamp": "2026-12-20T15:28:47.780Z",
+        "timestamp": "2026-12-21T19:37:06.144Z",
         "title": "Fraud Watch simulation state changed",
-        "summary": "Synthetic simulation day 90 contains 23 candidate methods of operation and 2 open investigations.",
+        "summary": "Synthetic simulation day 91 contains 23 candidate methods of operation and 1 open investigation.",
         "category": "risk-intelligence",
         "importance": "medium",
         "evidenceType": "SIMULATION",
@@ -29876,24 +29989,24 @@
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
           ],
-          "retrievedAt": "2026-12-20T15:28:47.780Z",
+          "retrievedAt": "2026-12-21T19:37:06.144Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp simulation day 90, 00:00:00",
+          "freshness": "source timestamp simulation day 91, 06:00:00",
           "changedRecords": [
+            "MO-0160",
+            "MO-0161",
             "MO-0158",
-            "MO-0159",
-            "MO-0156",
-            "MO-0157"
+            "MO-0159"
           ]
         },
         "details": {
           "simulation": {
-            "day": 90,
-            "timeOfDay": "00:00:00",
-            "activeSignals": 6,
-            "openInvestigations": 2,
-            "totalCases": 159
+            "day": 91,
+            "timeOfDay": "06:00:00",
+            "activeSignals": 4,
+            "openInvestigations": 1,
+            "totalCases": 161
           },
           "candidates": [
             {
@@ -30013,213 +30126,6 @@
             }
           ],
           "methods": [
-            {
-              "id": "MO-0148",
-              "status": "DISMISSED",
-              "classification": "MO_VARIANT",
-              "confidenceBand": "ELEVATED",
-              "noveltyScore": 100,
-              "signature": "EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED+TRAILER_SWAPPED",
-              "entities": {
-                "truckId": "TRU-010",
-                "driverId": "DRI-004",
-                "trailerId": "TRA-002",
-                "carrierId": "CAR-004",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 6974400,
-                  "type": "TRAILER_SWAPPED"
-                },
-                {
-                  "t": 6976844,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 6977100,
-                  "type": "FALSE_MILESTONE_STAMP"
-                },
-                {
-                  "t": 6981279,
-                  "type": "MANIFEST_CHANGED"
-                },
-                {
-                  "t": 6981300,
-                  "type": "EQUIPMENT_CARRIER_MISMATCH"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-004728",
-                  "signalType": "TRAILER_SWAPPED",
-                  "contribution": 0.5,
-                  "reliability": 0.5,
-                  "at": 6974400,
-                  "facilityId": "FAC-010",
-                  "facilityName": "East Gate"
-                },
-                {
-                  "signalId": "SIG-004733",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 6976844,
-                  "facilityId": "FAC-001",
-                  "facilityName": "North Gate"
-                },
-                {
-                  "signalId": "SIG-004732",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 6977100,
-                  "facilityId": "FAC-001",
-                  "facilityName": "North Gate"
-                },
-                {
-                  "signalId": "SIG-004740",
-                  "signalType": "MANIFEST_CHANGED",
-                  "contribution": 1.3,
-                  "reliability": 0.65,
-                  "at": 6981279,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004739",
-                  "signalType": "EQUIPMENT_CARRIER_MISMATCH",
-                  "contribution": 2.1,
-                  "reliability": 0.7,
-                  "at": 6981300,
-                  "facilityId": null,
-                  "facilityName": null
-                }
-              ]
-            },
-            {
-              "id": "MO-0149",
-              "status": "DISMISSED",
-              "classification": "KNOWN_MO",
-              "confidenceBand": "MINIMAL",
-              "noveltyScore": 5,
-              "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-              "entities": {
-                "truckId": "TRU-021",
-                "driverId": "DRI-030",
-                "trailerId": "TRA-028",
-                "carrierId": "CAR-006",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 7045609,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 7051864,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 7052100,
-                  "type": "FALSE_MILESTONE_STAMP"
-                },
-                {
-                  "t": 7060500,
-                  "type": "MANIFEST_CHANGED"
-                },
-                {
-                  "t": 7069500,
-                  "type": "UNEXPECTED_STOP"
-                },
-                {
-                  "t": 7089900,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 7101300,
-                  "type": "CARRIER_UNRESPONSIVE"
-                },
-                {
-                  "t": 7118100,
-                  "type": "HANDOVER_GAP"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-004783",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 7045609,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004787",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 7051864,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004786",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 7052100,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004791",
-                  "signalType": "MANIFEST_CHANGED",
-                  "contribution": 1.3,
-                  "reliability": 0.65,
-                  "at": 7060500,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004801",
-                  "signalType": "UNEXPECTED_STOP",
-                  "contribution": 0.6,
-                  "reliability": 0.6,
-                  "at": 7069500,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004814",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 7089900,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004821",
-                  "signalType": "CARRIER_UNRESPONSIVE",
-                  "contribution": 1,
-                  "reliability": 0.5,
-                  "at": 7101300,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-004840",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 7118100,
-                  "facilityId": null,
-                  "facilityName": null
-                }
-              ]
-            },
             {
               "id": "MO-0150",
               "status": "DISMISSED",
@@ -30855,9 +30761,9 @@
             },
             {
               "id": "MO-0158",
-              "status": "NEW",
+              "status": "DISMISSED",
               "classification": "KNOWN_MO",
-              "confidenceBand": "MINIMAL",
+              "confidenceBand": "WATCH",
               "noveltyScore": 10,
               "signature": "ACCOUNT_TAKEOVER+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
               "entities": {
@@ -30891,6 +30797,14 @@
                 {
                   "t": 7661700,
                   "type": "STAGED_BREAKDOWN"
+                },
+                {
+                  "t": 7689900,
+                  "type": "ROUTE_DEVIATION"
+                },
+                {
+                  "t": 7713300,
+                  "type": "ACCOUNT_TAKEOVER"
                 }
               ],
               "evidence": [
@@ -30947,14 +30861,32 @@
                   "at": 7661700,
                   "facilityId": null,
                   "facilityName": null
+                },
+                {
+                  "signalId": "SIG-005215",
+                  "signalType": "ROUTE_DEVIATION",
+                  "contribution": 1.4,
+                  "reliability": 0.7,
+                  "at": 7689900,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-005228",
+                  "signalType": "ACCOUNT_TAKEOVER",
+                  "contribution": 1.8,
+                  "reliability": 0.6,
+                  "at": 7713300,
+                  "facilityId": null,
+                  "facilityName": null
                 }
               ]
             },
             {
               "id": "MO-0159",
-              "status": "NEW",
+              "status": "DISMISSED",
               "classification": "KNOWN_MO",
-              "confidenceBand": "WATCH",
+              "confidenceBand": "MINIMAL",
               "noveltyScore": 5,
               "signature": "CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
               "entities": {
@@ -31020,6 +30952,122 @@
                   "facilityName": null
                 }
               ]
+            },
+            {
+              "id": "MO-0160",
+              "status": "DISMISSED",
+              "classification": "POTENTIAL_NEW_MO",
+              "confidenceBand": "ELEVATED",
+              "noveltyScore": 82,
+              "signature": "DRIVER_CHANGED+EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
+              "entities": {
+                "truckId": "TRU-015",
+                "driverId": "DRI-033",
+                "trailerId": "TRA-034",
+                "carrierId": "CAR-003",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 7735200,
+                  "type": "DRIVER_CHANGED"
+                },
+                {
+                  "t": 7741654,
+                  "type": "MANIFEST_CHANGED"
+                },
+                {
+                  "t": 7741800,
+                  "type": "EQUIPMENT_CARRIER_MISMATCH"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-005236",
+                  "signalType": "DRIVER_CHANGED",
+                  "contribution": 0.5,
+                  "reliability": 0.5,
+                  "at": 7735200,
+                  "facilityId": "FAC-001",
+                  "facilityName": "North Gate"
+                },
+                {
+                  "signalId": "SIG-005241",
+                  "signalType": "MANIFEST_CHANGED",
+                  "contribution": 1.3,
+                  "reliability": 0.65,
+                  "at": 7741654,
+                  "facilityId": "FAC-021",
+                  "facilityName": "Cross-dock E (south)"
+                },
+                {
+                  "signalId": "SIG-005240",
+                  "signalType": "EQUIPMENT_CARRIER_MISMATCH",
+                  "contribution": 2.1,
+                  "reliability": 0.7,
+                  "at": 7741800,
+                  "facilityId": "FAC-021",
+                  "facilityName": "Cross-dock E (south)"
+                }
+              ]
+            },
+            {
+              "id": "MO-0161",
+              "status": "NEW",
+              "classification": "KNOWN_MO",
+              "confidenceBand": "MINIMAL",
+              "noveltyScore": 46,
+              "signature": "FALSE_MILESTONE_STAMP+GPS_SIGNAL_LOST+HANDOVER_GAP",
+              "entities": {
+                "truckId": "TRU-017",
+                "driverId": "DRI-001",
+                "trailerId": "TRA-006",
+                "carrierId": "CAR-005",
+                "facilityId": "FAC-001"
+              },
+              "timeline": [
+                {
+                  "t": 7768840,
+                  "type": "HANDOVER_GAP"
+                },
+                {
+                  "t": 7769100,
+                  "type": "FALSE_MILESTONE_STAMP"
+                },
+                {
+                  "t": 7769400,
+                  "type": "GPS_SIGNAL_LOST"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-005262",
+                  "signalType": "HANDOVER_GAP",
+                  "contribution": 1.1,
+                  "reliability": 0.55,
+                  "at": 7768840,
+                  "facilityId": "FAC-001",
+                  "facilityName": "North Gate"
+                },
+                {
+                  "signalId": "SIG-005261",
+                  "signalType": "FALSE_MILESTONE_STAMP",
+                  "contribution": 1.7,
+                  "reliability": 0.55,
+                  "at": 7769100,
+                  "facilityId": "FAC-001",
+                  "facilityName": "North Gate"
+                },
+                {
+                  "signalId": "SIG-005263",
+                  "signalType": "GPS_SIGNAL_LOST",
+                  "contribution": 1.2,
+                  "reliability": 0.6,
+                  "at": 7769400,
+                  "facilityId": "FAC-001",
+                  "facilityName": "North Gate"
+                }
+              ]
             }
           ],
           "label": "SYNTHETIC SIMULATION — not real-world fraud cases"
@@ -31029,11 +31077,11 @@
       {
         "id": "shadow-network:briefing",
         "sourceProject": "Shadow Network",
-        "timestamp": "2026-12-20T15:28:47.780Z",
+        "timestamp": "2026-12-21T19:37:06.144Z",
         "title": "Shadow Network synthetic snapshot changed",
-        "summary": "Synthetic network day 90 was refreshed: 0 incidents and 0 verdicts are recorded in the latest state.",
+        "summary": "Synthetic network day 91 was refreshed: 1 incident and 1 verdict are recorded in the latest state.",
         "category": "risk-intelligence",
-        "importance": "low",
+        "importance": "medium",
         "evidenceType": "SIMULATION",
         "sourceType": "SYNTHETIC",
         "links": [
@@ -31054,19 +31102,59 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
           ],
-          "retrievedAt": "2026-12-20T15:28:47.780Z",
+          "retrievedAt": "2026-12-21T19:37:06.144Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-20T09:32:25.413Z",
+          "freshness": "source timestamp 2026-12-21T10:51:47.902Z",
           "changedRecords": [
             "snapshot"
           ]
         },
         "details": {
-          "day": 90,
-          "generatedAt": "2026-12-20T09:32:25.413Z",
-          "incidents": [],
-          "verdicts": [],
+          "day": 91,
+          "generatedAt": "2026-12-21T10:51:47.902Z",
+          "incidents": [
+            {
+              "id": "INC-91-1",
+              "day": 91,
+              "kind": "anomaly",
+              "severity": "low",
+              "carrierIds": [
+                "CAR-0089"
+              ],
+              "laneId": "LN-006",
+              "groundTruthFraud": false,
+              "causalTrace": [
+                "Carrier CAR-0089 legitimacy 100.0 is well above the corruption threshold.",
+                "A one-off operational anomaly on lane LN-006 tripped a detection rule with no corroborating signal."
+              ]
+            }
+          ],
+          "verdicts": [
+            {
+              "event": {
+                "id": "INC-91-1",
+                "day": 91,
+                "kind": "anomaly",
+                "severity": "low",
+                "carrierIds": [
+                  "CAR-0089"
+                ],
+                "laneId": "LN-006",
+                "groundTruthFraud": false,
+                "causalTrace": [
+                  "Carrier CAR-0089 legitimacy 100.0 is well above the corruption threshold.",
+                  "A one-off operational anomaly on lane LN-006 tripped a detection rule with no corroborating signal."
+                ]
+              },
+              "verdict": {
+                "eventId": "INC-91-1",
+                "decision": "clear",
+                "confidence": 0.95,
+                "reasoning": "CAR-0089 shows an average legitimacy signal of 100.0 on a low severity flag. Recommending clear."
+              }
+            }
+          ],
           "carrierCount": 120,
           "relationshipCount": 0,
           "label": "SYNTHETIC SIMULATION — not real carrier-network intelligence"
@@ -31076,9 +31164,9 @@
       {
         "id": "eu-ai-act-scanner:briefing",
         "sourceProject": "EU AI Act Scanner",
-        "timestamp": "2026-12-15T07:12:08.922Z",
+        "timestamp": "2026-12-21T19:37:06.144Z",
         "title": "Official EU AI monitoring completed",
-        "summary": "11 official source change records require human review. No compliance rule was rewritten by MESH.",
+        "summary": "12 official source change records require human review. No compliance rule was rewritten by MESH.",
         "category": "risk-intelligence",
         "importance": "high",
         "evidenceType": "OFFICIAL_SOURCE",
@@ -31107,10 +31195,10 @@
             "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-monitor.json",
             "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-changes.jsonl"
           ],
-          "retrievedAt": "2026-12-15T07:12:08.922Z",
+          "retrievedAt": "2026-12-21T19:37:06.144Z",
           "status": "OFFICIAL",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-15T03:12:46.552Z",
+          "freshness": "source timestamp 2026-12-21T16:38:59.152Z",
           "changedRecords": [
             "eu-ai-act-commission-framework"
           ]
@@ -31132,8 +31220,8 @@
               "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
               "status": "REVIEW_REQUIRED",
               "httpStatus": 200,
-              "contentHash": "e1a9cbf9bd2619b4ce46dd79753f9559dacb2796e33770efced4b6a95b87f565",
-              "retrievedAt": "2026-12-15T03:12:46.552285+00:00"
+              "contentHash": "a230e50a4073e377944a4695d53663b125cc406169146d247da250a8b7559a20",
+              "retrievedAt": "2026-12-21T16:38:59.152263+00:00"
             }
           ],
           "changes": [
@@ -31235,6 +31323,15 @@
               "review_status": "REVIEW_REQUIRED",
               "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
               "source_id": "eu-ai-act-commission-framework"
+            },
+            {
+              "current_hash": "a230e50a4073e377944a4695d53663b125cc406169146d247da250a8b7559a20",
+              "kind": "IMPLEMENTATION_INFORMATION",
+              "previous_hash": "e1a9cbf9bd2619b4ce46dd79753f9559dacb2796e33770efced4b6a95b87f565",
+              "retrieved_at": "2026-12-21T16:38:59.152263+00:00",
+              "review_status": "REVIEW_REQUIRED",
+              "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
+              "source_id": "eu-ai-act-commission-framework"
             }
           ],
           "label": "OFFICIAL SOURCE MONITOR — REVIEW_REQUIRED is not a legal conclusion"
@@ -31244,7 +31341,7 @@
       {
         "id": "risk-ring:briefing",
         "sourceProject": "Risk Ring",
-        "timestamp": "2026-12-15T07:12:08.922Z",
+        "timestamp": "2026-12-21T19:37:06.144Z",
         "title": "Risk Ring synthetic analysis changed",
         "summary": "Synthetic analysis contains 30 alerts across 20 rings; graph recovery covers 20 of 20 synthetic rings.",
         "category": "risk-intelligence",
@@ -31279,7 +31376,7 @@
             "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/metrics.json",
             "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/graph_metrics.json"
           ],
-          "retrievedAt": "2026-12-15T07:12:08.922Z",
+          "retrievedAt": "2026-12-21T19:37:06.144Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
           "freshness": "timestamp not supplied by source",
@@ -31298,27 +31395,27 @@
               "test_rows": 6112
             },
             "logistic_regression": {
-              "precision": 0.755,
+              "precision": 0.7824,
               "recall": 1,
-              "f1": 0.8604,
-              "roc_auc": 0.9993,
-              "pr_auc": 0.9594
+              "f1": 0.8779,
+              "roc_auc": 0.9994,
+              "pr_auc": 0.9621
             },
             "xgboost": {
-              "precision": 0.8207,
-              "recall": 1,
-              "f1": 0.9015,
-              "roc_auc": 0.9999,
-              "pr_auc": 0.996
+              "precision": 0.7937,
+              "recall": 0.9934,
+              "f1": 0.8824,
+              "roc_auc": 0.9998,
+              "pr_auc": 0.994
             }
           },
           "graphMetrics": {
             "seed_percentile": 0.95,
-            "subgraph_nodes": 2104,
-            "subgraph_edges": 10243,
-            "communities_detected": 218,
-            "avg_ring_recall": 0.77,
-            "avg_ring_precision": 0.771,
+            "subgraph_nodes": 2102,
+            "subgraph_edges": 10335,
+            "communities_detected": 229,
+            "avg_ring_recall": 0.775,
+            "avg_ring_precision": 0.765,
             "rings_recovered_ge_30pct": 20,
             "total_true_rings": 20,
             "per_ring": [
@@ -31326,9 +31423,9 @@
                 "ring_id": "010",
                 "typology": "layering",
                 "recall": 1,
-                "precision": 0.333,
+                "precision": 0.714,
                 "true_size": 5,
-                "matched_community_size": 15
+                "matched_community_size": 7
               },
               {
                 "ring_id": "015",
@@ -31342,33 +31439,33 @@
                 "ring_id": "007",
                 "typology": "layering",
                 "recall": 1,
-                "precision": 0.6,
+                "precision": 1,
                 "true_size": 6,
-                "matched_community_size": 10
+                "matched_community_size": 6
               },
               {
                 "ring_id": "013",
                 "typology": "layering",
                 "recall": 0.833,
-                "precision": 0.833,
+                "precision": 0.5,
                 "true_size": 6,
-                "matched_community_size": 6
+                "matched_community_size": 10
               },
               {
                 "ring_id": "000",
                 "typology": "smurfing",
-                "recall": 0.5,
-                "precision": 0.636,
+                "recall": 0.429,
+                "precision": 0.667,
                 "true_size": 14,
-                "matched_community_size": 11
+                "matched_community_size": 9
               },
               {
                 "ring_id": "004",
                 "typology": "layering",
                 "recall": 0.833,
-                "precision": 1,
+                "precision": 0.714,
                 "true_size": 6,
-                "matched_community_size": 5
+                "matched_community_size": 7
               },
               {
                 "ring_id": "008",
@@ -31398,17 +31495,17 @@
                 "ring_id": "012",
                 "typology": "smurfing",
                 "recall": 0.444,
-                "precision": 0.444,
+                "precision": 0.333,
                 "true_size": 9,
-                "matched_community_size": 9
+                "matched_community_size": 12
               },
               {
                 "ring_id": "009",
                 "typology": "smurfing",
-                "recall": 0.364,
-                "precision": 0.5,
+                "recall": 0.455,
+                "precision": 0.833,
                 "true_size": 11,
-                "matched_community_size": 8
+                "matched_community_size": 6
               },
               {
                 "ring_id": "019",
@@ -31438,9 +31535,9 @@
                 "ring_id": "011",
                 "typology": "round_trip",
                 "recall": 1,
-                "precision": 1,
+                "precision": 0.5,
                 "true_size": 4,
-                "matched_community_size": 4
+                "matched_community_size": 8
               },
               {
                 "ring_id": "002",
@@ -31462,15 +31559,15 @@
                 "ring_id": "003",
                 "typology": "smurfing",
                 "recall": 0.5,
-                "precision": 0.833,
+                "precision": 0.556,
                 "true_size": 10,
-                "matched_community_size": 6
+                "matched_community_size": 9
               },
               {
                 "ring_id": "018",
                 "typology": "smurfing",
-                "recall": 0.385,
-                "precision": 0.833,
+                "recall": 0.462,
+                "precision": 1,
                 "true_size": 13,
                 "matched_community_size": 6
               },
@@ -31478,18 +31575,18 @@
                 "ring_id": "016",
                 "typology": "layering",
                 "recall": 0.833,
-                "precision": 0.625,
+                "precision": 0.714,
                 "true_size": 6,
-                "matched_community_size": 8
+                "matched_community_size": 7
               }
             ]
           },
           "alerts": [
             {
-              "tx_id": "T0015574",
-              "orig": "R004_hop2",
-              "dest": "R004_hop3",
-              "amount": 36206.4,
+              "tx_id": "T0016245",
+              "orig": "R004_hop1",
+              "dest": "R004_hop2",
+              "amount": 38019.52,
               "tx_type": "TRANSFER",
               "risk_score": 1,
               "is_fraud_ground_truth": 1,
@@ -31498,135 +31595,48 @@
               "top_factors": [
                 {
                   "feature": "amount",
-                  "shap_value": 6.1341
+                  "shap_value": 5.7318
                 },
                 {
                   "feature": "dest_tx_count_prior",
-                  "shap_value": 3.3116
+                  "shap_value": 3.8553
                 },
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 2.9592
+                  "shap_value": 2.6597
                 },
                 {
-                  "feature": "near_threshold",
-                  "shap_value": 0.7383
+                  "feature": "dest_fanin_prior",
+                  "shap_value": -1.452
                 }
               ]
             },
             {
-              "tx_id": "T0016252",
-              "orig": "R004_hop2",
-              "dest": "R004_hop3",
-              "amount": 35985.14,
+              "tx_id": "T0014521",
+              "orig": "R016_hop1",
+              "dest": "R016_hop2",
+              "amount": 33489.89,
               "tx_type": "TRANSFER",
               "risk_score": 1,
               "is_fraud_ground_truth": 1,
-              "ring_id": "004",
+              "ring_id": "016",
               "typology": "layering",
               "top_factors": [
                 {
                   "feature": "amount",
-                  "shap_value": 6.0286
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.7002
+                  "shap_value": 6.3582
                 },
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 2.6036
+                  "shap_value": 3.0054
                 },
                 {
                   "feature": "near_threshold",
-                  "shap_value": 1.0531
-                }
-              ]
-            },
-            {
-              "tx_id": "T0015563",
-              "orig": "R013_hop0",
-              "dest": "R013_hop1",
-              "amount": 33881.71,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "013",
-              "typology": "layering",
-              "top_factors": [
-                {
-                  "feature": "amount",
-                  "shap_value": 5.9588
+                  "shap_value": 1.24
                 },
                 {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.7362
-                },
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 2.3904
-                },
-                {
-                  "feature": "near_threshold",
-                  "shap_value": 0.9093
-                }
-              ]
-            },
-            {
-              "tx_id": "T0017630",
-              "orig": "R017_loop1",
-              "dest": "R017_loop2",
-              "amount": 6281.35,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "017",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 4.5009
-                },
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.7137
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.3506
-                },
-                {
-                  "feature": "near_threshold",
-                  "shap_value": 1.1488
-                }
-              ]
-            },
-            {
-              "tx_id": "T0017256",
-              "orig": "R017_loop1",
-              "dest": "R017_loop2",
-              "amount": 6439.99,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "017",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 4.5973
-                },
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 4.2389
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.0921
-                },
-                {
-                  "feature": "near_threshold",
-                  "shap_value": 1.1498
+                  "feature": "orig_tx_count_prior",
+                  "shap_value": 0.9261
                 }
               ]
             },
@@ -31643,77 +31653,19 @@
               "top_factors": [
                 {
                   "feature": "amount",
-                  "shap_value": 6.2369
-                },
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 2.6767
+                  "shap_value": 5.6879
                 },
                 {
                   "feature": "dest_tx_count_prior",
-                  "shap_value": 1.7733
-                },
-                {
-                  "feature": "near_threshold",
-                  "shap_value": 0.7418
-                }
-              ]
-            },
-            {
-              "tx_id": "T0017875",
-              "orig": "R005_loop0",
-              "dest": "R005_loop1",
-              "amount": 5462.27,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "005",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "amount",
-                  "shap_value": 3.4909
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.44
+                  "shap_value": 3.3795
                 },
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 3.4322
-                },
-                {
-                  "feature": "near_threshold",
-                  "shap_value": 1.0979
-                }
-              ]
-            },
-            {
-              "tx_id": "T0017367",
-              "orig": "R005_loop2",
-              "dest": "R005_loop3",
-              "amount": 7241.07,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "005",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 4.2005
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 4.0602
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.2653
+                  "shap_value": 2.6246
                 },
                 {
                   "feature": "dest_fanin_prior",
-                  "shap_value": -1.0797
+                  "shap_value": -1.5061
                 }
               ]
             },
@@ -31730,56 +31682,172 @@
               "top_factors": [
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 3.7978
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.5333
+                  "shap_value": 3.916
                 },
                 {
                   "feature": "amount",
-                  "shap_value": 3.2102
+                  "shap_value": 3.3873
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.2798
                 },
                 {
                   "feature": "near_threshold",
-                  "shap_value": 1.1784
+                  "shap_value": 0.8565
                 }
               ]
             },
             {
-              "tx_id": "T0017895",
-              "orig": "R017_loop3",
-              "dest": "R017_loop0",
-              "amount": 6083.72,
+              "tx_id": "T0015523",
+              "orig": "R004_hop1",
+              "dest": "R004_hop2",
+              "amount": 37840.75,
               "tx_type": "TRANSFER",
               "risk_score": 1,
               "is_fraud_ground_truth": 1,
-              "ring_id": "017",
+              "ring_id": "004",
+              "typology": "layering",
+              "top_factors": [
+                {
+                  "feature": "amount",
+                  "shap_value": 5.8173
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.2307
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 2.7152
+                },
+                {
+                  "feature": "dest_fanin_prior",
+                  "shap_value": -1.5061
+                }
+              ]
+            },
+            {
+              "tx_id": "T0017306",
+              "orig": "R005_loop1",
+              "dest": "R005_loop2",
+              "amount": 7156.25,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "005",
               "typology": "round_trip",
               "top_factors": [
                 {
                   "feature": "dest_tx_count_prior",
-                  "shap_value": 4.5618
+                  "shap_value": 4.6184
                 },
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 3.8095
+                  "shap_value": 3.7845
                 },
                 {
                   "feature": "amount",
-                  "shap_value": 3.3292
+                  "shap_value": 3.3833
                 },
                 {
-                  "feature": "near_threshold",
-                  "shap_value": 1.0704
+                  "feature": "dest_fanin_prior",
+                  "shap_value": -1.9456
                 }
               ]
             },
             {
-              "tx_id": "T0017017",
+              "tx_id": "T0017417",
+              "orig": "R005_loop3",
+              "dest": "R005_loop0",
+              "amount": 7236.15,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "005",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 4.5515
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.998
+                },
+                {
+                  "feature": "amount",
+                  "shap_value": 3.3104
+                },
+                {
+                  "feature": "dest_fanin_prior",
+                  "shap_value": -1.5727
+                }
+              ]
+            },
+            {
+              "tx_id": "T0017122",
+              "orig": "R002_loop2",
+              "dest": "R002_loop0",
+              "amount": 7087.89,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "002",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 4.3166
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.961
+                },
+                {
+                  "feature": "amount",
+                  "shap_value": 3.2886
+                },
+                {
+                  "feature": "orig_tx_count_prior",
+                  "shap_value": 1.0836
+                }
+              ]
+            },
+            {
+              "tx_id": "T0017181",
+              "orig": "R005_loop0",
+              "dest": "R005_loop1",
+              "amount": 7304.57,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "005",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 4.0428
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.7429
+                },
+                {
+                  "feature": "amount",
+                  "shap_value": 3.355
+                },
+                {
+                  "feature": "orig_fanout_prior",
+                  "shap_value": -1.0663
+                }
+              ]
+            },
+            {
+              "tx_id": "T0017256",
               "orig": "R017_loop1",
               "dest": "R017_loop2",
-              "amount": 5524.02,
+              "amount": 6439.99,
               "tx_type": "TRANSFER",
               "risk_score": 1,
               "is_fraud_ground_truth": 1,
@@ -31787,20 +31855,20 @@
               "typology": "round_trip",
               "top_factors": [
                 {
-                  "feature": "pair_prior_count",
-                  "shap_value": 4.5105
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 5.4859
                 },
                 {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 4.0449
+                  "feature": "pair_prior_count",
+                  "shap_value": 4.2381
                 },
                 {
                   "feature": "amount",
-                  "shap_value": 3.2436
+                  "shap_value": 3.308
                 },
                 {
-                  "feature": "near_threshold",
-                  "shap_value": 0.8039
+                  "feature": "dest_fanin_prior",
+                  "shap_value": -2.0117
                 }
               ]
             },
@@ -31816,20 +31884,49 @@
               "typology": "round_trip",
               "top_factors": [
                 {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.7795
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 4.1256
                 },
                 {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.7307
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.5918
                 },
                 {
                   "feature": "amount",
-                  "shap_value": 3.3263
+                  "shap_value": 3.3487
+                },
+                {
+                  "feature": "dest_fanin_prior",
+                  "shap_value": -1.2904
+                }
+              ]
+            },
+            {
+              "tx_id": "T0016108",
+              "orig": "R002_loop0",
+              "dest": "R002_loop1",
+              "amount": 5062.95,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "002",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.8149
+                },
+                {
+                  "feature": "amount",
+                  "shap_value": 3.3712
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 2.835
                 },
                 {
                   "feature": "near_threshold",
-                  "shap_value": 1.0729
+                  "shap_value": 0.8789
                 }
               ]
             }
@@ -31839,7 +31936,7 @@
               "ring_id": "010",
               "typology": "layering",
               "recall": 1,
-              "precision": 0.333,
+              "precision": 0.714,
               "nodes": [
                 {
                   "id": "R010_hop0"
@@ -31887,13 +31984,19 @@
               "precision": 0.6,
               "nodes": [
                 {
-                  "id": "A00116"
+                  "id": "R015_smurf0"
+                },
+                {
+                  "id": "R015_smurf4"
                 },
                 {
                   "id": "A01881"
                 },
                 {
-                  "id": "R015_smurf4"
+                  "id": "A00886"
+                },
+                {
+                  "id": "A01101"
                 },
                 {
                   "id": "R015_smurf3"
@@ -31902,29 +32005,28 @@
                   "id": "R015_smurf2"
                 },
                 {
-                  "id": "A01101"
+                  "id": "R015_smurf1"
+                },
+                {
+                  "id": "A00116"
                 },
                 {
                   "id": "R015_collector"
                 },
                 {
-                  "id": "R015_smurf1"
-                },
-                {
                   "id": "A01703"
-                },
-                {
-                  "id": "R015_smurf0"
-                },
-                {
-                  "id": "A00886"
                 }
               ],
               "edges": [
                 {
-                  "source": "A00116",
+                  "source": "R015_smurf0",
                   "target": "R015_collector",
-                  "weight": 1
+                  "weight": 5
+                },
+                {
+                  "source": "R015_smurf4",
+                  "target": "R015_collector",
+                  "weight": 3
                 },
                 {
                   "source": "A01881",
@@ -31932,9 +32034,14 @@
                   "weight": 1
                 },
                 {
-                  "source": "R015_smurf4",
+                  "source": "A00886",
                   "target": "R015_collector",
-                  "weight": 3
+                  "weight": 1
+                },
+                {
+                  "source": "A01101",
+                  "target": "R015_collector",
+                  "weight": 1
                 },
                 {
                   "source": "R015_smurf3",
@@ -31947,23 +32054,13 @@
                   "weight": 5
                 },
                 {
-                  "source": "A01101",
+                  "source": "R015_smurf1",
                   "target": "R015_collector",
-                  "weight": 1
-                },
-                {
-                  "source": "R015_collector",
-                  "target": "R015_smurf1",
                   "weight": 5
                 },
                 {
-                  "source": "R015_collector",
-                  "target": "R015_smurf0",
-                  "weight": 5
-                },
-                {
-                  "source": "R015_collector",
-                  "target": "A00886",
+                  "source": "A00116",
+                  "target": "R015_collector",
                   "weight": 1
                 },
                 {
@@ -31977,10 +32074,16 @@
               "ring_id": "007",
               "typology": "layering",
               "recall": 1,
-              "precision": 0.6,
+              "precision": 1,
               "nodes": [
                 {
+                  "id": "R007_hop1"
+                },
+                {
                   "id": "R007_hop0"
+                },
+                {
+                  "id": "R007_hop2"
                 },
                 {
                   "id": "R007_hop3"
@@ -31989,24 +32092,23 @@
                   "id": "R007_hop4"
                 },
                 {
-                  "id": "R007_hop2"
-                },
-                {
-                  "id": "R007_hop1"
-                },
-                {
                   "id": "R007_hop5"
                 }
               ],
               "edges": [
                 {
-                  "source": "R007_hop0",
-                  "target": "R007_hop1",
+                  "source": "R007_hop1",
+                  "target": "R007_hop0",
                   "weight": 3
                 },
                 {
-                  "source": "R007_hop3",
+                  "source": "R007_hop1",
                   "target": "R007_hop2",
+                  "weight": 3
+                },
+                {
+                  "source": "R007_hop2",
+                  "target": "R007_hop3",
                   "weight": 3
                 },
                 {
@@ -32018,11 +32120,6 @@
                   "source": "R007_hop4",
                   "target": "R007_hop5",
                   "weight": 3
-                },
-                {
-                  "source": "R007_hop2",
-                  "target": "R007_hop1",
-                  "weight": 3
                 }
               ]
             },
@@ -32030,33 +32127,28 @@
               "ring_id": "013",
               "typology": "layering",
               "recall": 0.833,
-              "precision": 0.833,
+              "precision": 0.5,
               "nodes": [
-                {
-                  "id": "R013_hop5"
-                },
                 {
                   "id": "R013_hop3"
                 },
                 {
-                  "id": "R013_hop1"
+                  "id": "R013_hop5"
                 },
                 {
                   "id": "R013_hop0"
                 },
                 {
-                  "id": "R013_hop4"
+                  "id": "R013_hop1"
                 },
                 {
                   "id": "R013_hop2"
+                },
+                {
+                  "id": "R013_hop4"
                 }
               ],
               "edges": [
-                {
-                  "source": "R013_hop5",
-                  "target": "R013_hop4",
-                  "weight": 1
-                },
                 {
                   "source": "R013_hop3",
                   "target": "R013_hop2",
@@ -32068,8 +32160,13 @@
                   "weight": 4
                 },
                 {
-                  "source": "R013_hop1",
-                  "target": "R013_hop0",
+                  "source": "R013_hop5",
+                  "target": "R013_hop4",
+                  "weight": 1
+                },
+                {
+                  "source": "R013_hop0",
+                  "target": "R013_hop1",
                   "weight": 6
                 },
                 {
@@ -32082,26 +32179,20 @@
             {
               "ring_id": "000",
               "typology": "smurfing",
-              "recall": 0.5,
-              "precision": 0.636,
+              "recall": 0.429,
+              "precision": 0.667,
               "nodes": [
                 {
-                  "id": "A01525"
+                  "id": "A01559"
                 },
                 {
                   "id": "A00764"
                 },
                 {
-                  "id": "A01046"
-                },
-                {
                   "id": "R000_smurf3"
                 },
                 {
-                  "id": "R000_smurf2"
-                },
-                {
-                  "id": "A01693"
+                  "id": "R000_smurf5"
                 },
                 {
                   "id": "R000_smurf1"
@@ -32113,16 +32204,22 @@
                   "id": "A01913"
                 },
                 {
+                  "id": "A01525"
+                },
+                {
+                  "id": "R000_smurf2"
+                },
+                {
                   "id": "A01293"
                 },
                 {
+                  "id": "A01693"
+                },
+                {
+                  "id": "A01046"
+                },
+                {
                   "id": "R000_smurf0"
-                },
-                {
-                  "id": "R000_smurf5"
-                },
-                {
-                  "id": "A01559"
                 },
                 {
                   "id": "R000_collector"
@@ -32130,7 +32227,7 @@
               ],
               "edges": [
                 {
-                  "source": "A01525",
+                  "source": "A01559",
                   "target": "R000_collector",
                   "weight": 1
                 },
@@ -32140,24 +32237,14 @@
                   "weight": 1
                 },
                 {
-                  "source": "A01046",
-                  "target": "R000_collector",
-                  "weight": 1
-                },
-                {
                   "source": "R000_smurf3",
                   "target": "R000_collector",
                   "weight": 5
                 },
                 {
-                  "source": "R000_smurf2",
+                  "source": "R000_smurf5",
                   "target": "R000_collector",
-                  "weight": 7
-                },
-                {
-                  "source": "A01693",
-                  "target": "R000_collector",
-                  "weight": 1
+                  "weight": 2
                 },
                 {
                   "source": "R000_smurf1",
@@ -32175,7 +32262,27 @@
                   "weight": 1
                 },
                 {
+                  "source": "A01525",
+                  "target": "R000_collector",
+                  "weight": 1
+                },
+                {
+                  "source": "R000_smurf2",
+                  "target": "R000_collector",
+                  "weight": 7
+                },
+                {
                   "source": "A01293",
+                  "target": "R000_collector",
+                  "weight": 1
+                },
+                {
+                  "source": "A01693",
+                  "target": "R000_collector",
+                  "weight": 1
+                },
+                {
+                  "source": "A01046",
                   "target": "R000_collector",
                   "weight": 1
                 },
@@ -32183,16 +32290,6 @@
                   "source": "R000_smurf0",
                   "target": "R000_collector",
                   "weight": 7
-                },
-                {
-                  "source": "R000_smurf5",
-                  "target": "R000_collector",
-                  "weight": 2
-                },
-                {
-                  "source": "A01559",
-                  "target": "R000_collector",
-                  "weight": 1
                 }
               ]
             },
@@ -32200,8 +32297,14 @@
               "ring_id": "004",
               "typology": "layering",
               "recall": 0.833,
-              "precision": 1,
+              "precision": 0.714,
               "nodes": [
+                {
+                  "id": "R004_hop4"
+                },
+                {
+                  "id": "R004_hop5"
+                },
                 {
                   "id": "R004_hop2"
                 },
@@ -32209,19 +32312,23 @@
                   "id": "R004_hop1"
                 },
                 {
-                  "id": "R004_hop5"
-                },
-                {
-                  "id": "R004_hop4"
+                  "id": "R004_hop3"
                 },
                 {
                   "id": "R004_hop0"
-                },
-                {
-                  "id": "R004_hop3"
                 }
               ],
               "edges": [
+                {
+                  "source": "R004_hop4",
+                  "target": "R004_hop3",
+                  "weight": 5
+                },
+                {
+                  "source": "R004_hop4",
+                  "target": "R004_hop5",
+                  "weight": 2
+                },
                 {
                   "source": "R004_hop2",
                   "target": "R004_hop1",
@@ -32236,16 +32343,6 @@
                   "source": "R004_hop1",
                   "target": "R004_hop0",
                   "weight": 7
-                },
-                {
-                  "source": "R004_hop5",
-                  "target": "R004_hop4",
-                  "weight": 2
-                },
-                {
-                  "source": "R004_hop4",
-                  "target": "R004_hop3",
-                  "weight": 5
                 }
               ]
             },
@@ -32256,29 +32353,29 @@
               "precision": 1,
               "nodes": [
                 {
-                  "id": "R008_loop1"
+                  "id": "R008_loop2"
                 },
                 {
                   "id": "R008_loop0"
                 },
                 {
-                  "id": "R008_loop2"
+                  "id": "R008_loop1"
                 }
               ],
               "edges": [
                 {
-                  "source": "R008_loop1",
+                  "source": "R008_loop2",
+                  "target": "R008_loop1",
+                  "weight": 9
+                },
+                {
+                  "source": "R008_loop2",
                   "target": "R008_loop0",
                   "weight": 9
                 },
                 {
-                  "source": "R008_loop1",
-                  "target": "R008_loop2",
-                  "weight": 9
-                },
-                {
                   "source": "R008_loop0",
-                  "target": "R008_loop2",
+                  "target": "R008_loop1",
                   "weight": 9
                 }
               ]
@@ -32290,49 +32387,49 @@
               "precision": 0.833,
               "nodes": [
                 {
-                  "id": "R001_hop0"
-                },
-                {
-                  "id": "R001_hop2"
+                  "id": "R001_hop3"
                 },
                 {
                   "id": "R001_hop1"
                 },
                 {
-                  "id": "R001_hop5"
-                },
-                {
-                  "id": "R001_hop3"
+                  "id": "R001_hop0"
                 },
                 {
                   "id": "R001_hop4"
+                },
+                {
+                  "id": "R001_hop2"
+                },
+                {
+                  "id": "R001_hop5"
                 }
               ],
               "edges": [
                 {
-                  "source": "R001_hop0",
-                  "target": "R001_hop1",
+                  "source": "R001_hop3",
+                  "target": "R001_hop2",
                   "weight": 4
-                },
-                {
-                  "source": "R001_hop2",
-                  "target": "R001_hop1",
-                  "weight": 4
-                },
-                {
-                  "source": "R001_hop2",
-                  "target": "R001_hop3",
-                  "weight": 4
-                },
-                {
-                  "source": "R001_hop5",
-                  "target": "R001_hop4",
-                  "weight": 1
                 },
                 {
                   "source": "R001_hop3",
                   "target": "R001_hop4",
                   "weight": 3
+                },
+                {
+                  "source": "R001_hop1",
+                  "target": "R001_hop0",
+                  "weight": 4
+                },
+                {
+                  "source": "R001_hop1",
+                  "target": "R001_hop2",
+                  "weight": 4
+                },
+                {
+                  "source": "R001_hop4",
+                  "target": "R001_hop5",
+                  "weight": 1
                 }
               ]
             }
@@ -32344,7 +32441,7 @@
       {
         "id": "forecast-ledger:briefing",
         "sourceProject": "Forecast Ledger",
-        "timestamp": "2026-12-14T01:28:35.093Z",
+        "timestamp": "2026-12-21T19:37:06.144Z",
         "title": "Forecast Ledger refresh completed",
         "summary": "2 forecasts sealed, 1 graded, and 1 explicitly refused by the eligibility rules.",
         "category": "risk-intelligence",
@@ -32373,10 +32470,10 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/Forecast-Ledger/main/site/data.json"
           ],
-          "retrievedAt": "2026-12-14T01:28:35.093Z",
+          "retrievedAt": "2026-12-21T19:37:06.144Z",
           "status": "OFFICIAL",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-12T11:00:00+0100",
+          "freshness": "source timestamp 2026-12-18T11:00:00+0100",
           "changedRecords": [
             "ledger"
           ]
@@ -32421,7 +32518,7 @@
               "dataset": "sts_trtu_q",
               "seriesId": "sts_trtu_q.EU27_2020.G47.VOL_SLS.I21.SCA",
               "role": "forecastable",
-              "fetchedAt": "2026-12-13T12:51:46.502362+00:00"
+              "fetchedAt": "2026-12-21T13:37:34.737985+00:00"
             },
             {
               "dataset": "road_go_ta_tott",

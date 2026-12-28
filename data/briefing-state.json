@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-12-27T16:44:18.996Z",
+  "generated_at": "2026-12-28T21:11:43.569Z",
   "sourceStates": {
     "fomo": {
       "id": "fomo",
@@ -14,15 +14,15 @@
         "new external freight-risk signals",
         "source titles and links"
       ],
-      "retrievedAt": "2026-12-27T16:44:18.996Z",
-      "sourceTimestamp": "2026-12-22T15:40:05.000Z",
-      "freshness": "source timestamp 2026-12-22T15:40:05.000Z; checked 2026-12-27T16:44:18.996Z",
+      "retrievedAt": "2026-12-28T21:11:43.569Z",
+      "sourceTimestamp": "2026-12-28T09:01:34.000Z",
+      "freshness": "source timestamp 2026-12-28T09:01:34.000Z; checked 2026-12-28T21:11:43.569Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
       ],
       "origin": "GitHub raw snapshot",
-      "recordCount": 1588,
-      "fingerprint": "1fb124c097ca6acc7bc7870f4c820093c3391bf39a08209644962d0efad850c3",
+      "recordCount": 1614,
+      "fingerprint": "02ce7971184d519e9c999a1905e30db08be2f0a2dbcb8132f44e7f8824c3dda6",
       "records": {
         "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGQTJVX2Uxajk1OU95QjlCanZtR01rZ0k4T0k1SDdNTDBlM3B6d3RLMVpXc056eTlkOFJOYWtkMktmdzFTbnJ6X1RtYi04Ymo3SVZTZFRmcw?oc=5": "6d0448978fb26ed82decc3444796019c52412248179b5157ba609a0101b0cf0c",
         "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMWd5SUtZcC1BUmVvdkxPU1BPdWJDWUpNMGpua3pKMDl5ZFhJZkJSaVNacWhIUktHVjhVajdNQ3RWTGFJSFZ1Y0lfM0Z6RmxoYW9yOTBfSmZ4OV8xbVZaZ21yZ25jN1A5UUN5djBTV3d3aTJpdUVVTHRSNEJvVzBRcg?oc=5": "64eb9fbfbd598648f99d5c973780aab2529733f101fb5135c16d681da833bb5b",
@@ -1611,7 +1611,33 @@
         "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMWQwaWJNT0x0bTRGOEx1NEhDQzJlNGJLZmczSVZJNzFZaUQxY1RjSFhWZ1ptdUg1b2VmM3NQYzdGVTlsQl9TaWRUU1pZbzFsV1ROQ0pTbWQxMERURFBnRWhWU2Y3X01xVVdxWDdDOEdDeHVNZ0tsb0dycS05eGZyWE53NF9fbWd1aXdVMlg5YVRxNndfRFJMNkNoQXJxallkZVVDclE1SkFSZ0hnY1dZNE1GX2NPNVNhVExuYg?oc=5": "7ff7a14ec37d62a02b6fe66182cfe6df7c6112ae8886b10b3a5ac6c2e9ce8e00",
         "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX0drSjRCNHBHVHhZbEtBeEE5SWo0TUZhNW5pSkI5TW80STR2MGJXU3I5UXlBSWlnUGhpQV9MUnlWVzAxMkM5cS1UY3JyYzNoeF9NN0wzVzAzVlBOSDVHb2tCbWlXNWpRVlJNMmFmb1U3ZHYyRmZRR3ZuN0M0emprdmxraGt3Z2g4OURKMk8zX043ak9uS3k1LVZMZndMUnVYV05zT1dHYktwY0NCNV9HQkhZX2xmVlhXbTgyam9iSU5BX3JWQnZWMUtzNHJVZEFQS3pab0pKc3FHTXBUWjlJdlRIY3k1UmZoUFE?oc=5": "40d943b5a86d659b34735591cda104a871ec915a77d8ac403067189f9e98402b",
         "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6aDJLNXV5UU9LS29xZ0dybFRuc3ZfSzlMdTI1emgxUTE1cXcwLVNxdjFEQnJfaHF6Wnh1OC1GY0lDb3otaG1sbkpNX3dsakF6M09nTkZZVUtUUlJXWF9kajd5ZWw0eUF2WUZtWEtOU2YyYzIyOXl2alN5WUZlTXM?oc=5": "69822220edad76e49571091f2d827ce5bbd2f1e4c309a5469dfc44453e679c8c",
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcm5xeFhIczBoQlVvYU5tRHp5V0hXU1FzYS05M2Q1YmpqRVJPU0lYRlEyck13N01RQlRVaXpLMmU5aGJrbGxiV3U0VjdnTlRIRWpEcURRUTlSRnc5Z191WEhRYkt2WXFwb1dDQ0taOFRkSkZxQ0w3Y3FBZ093eHBCMl9mNlM1NjVDc1dGSFg2UXRWZE1iU0tNZzRiYVdZTVh1YVBmdjMxNl9zNlZHRmhKb3pwU05rRUpQbWkyWmhRREsxX0xpRkFYZkVZRTdvSDE2Z05WMXp3?oc=5": "086a1d15bfecad5bb6fb03d99850d52ad2235253191eb3fa6b30d2b894c51a04"
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcm5xeFhIczBoQlVvYU5tRHp5V0hXU1FzYS05M2Q1YmpqRVJPU0lYRlEyck13N01RQlRVaXpLMmU5aGJrbGxiV3U0VjdnTlRIRWpEcURRUTlSRnc5Z191WEhRYkt2WXFwb1dDQ0taOFRkSkZxQ0w3Y3FBZ093eHBCMl9mNlM1NjVDc1dGSFg2UXRWZE1iU0tNZzRiYVdZTVh1YVBmdjMxNl9zNlZHRmhKb3pwU05rRUpQbWkyWmhRREsxX0xpRkFYZkVZRTdvSDE2Z05WMXp3?oc=5": "086a1d15bfecad5bb6fb03d99850d52ad2235253191eb3fa6b30d2b894c51a04",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVlMRG53R0gzY3lmZzFDX3pBekhfV0U3OFhLSFFpR0RyelVsQmpiY0NRUjJGb0FDejJmRXo3OXJVU1VVY0RNQS1sTjRTSEw4RW9adGhpNG5MWV9SQy0yeVUteDdMRV9wb012YXFDUjFHRlZHX3YxSy1Vd3A2Szk4aUNpb0pmOXM?oc=5": "2bca57ae95f56ba76d3d6bb9cf40ccc841348a5a7313664c431531178628c0eb",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MWWZmZHRrclppc01qUEo4dFIxMXpfVUNIQnotd2Qxa09YUHhDaHdLOEZaUzdjWWxoUjZqbllZbWZKYVNhYm1QM0Q0YnBlTVNuR3F5SkN3U1R0UUR6UmdqZnpLYlpJTlhJc3h2VDdZOExURWRBcEtrLUt1NA?oc=5": "201cca7ac923850c28a44553f310cf7514e0b28b7510334338b75372cbb1149b",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWRPM1NsbWVNYUs0a2l5LU5XRkhRUDY2bkxtTm82UlpnaUN0QXlRY0pDS2dkNnhNc3EtQWlQMUJkbFBJcXJTeFF3a1FWaHpDSVhJejQxUGhYWGc1aW9FVDAtdjVSdnhTUFF2WllPeG1iQUZhb2RSdDNqb0ZMY1ltUVZ6MlpiZUdKdjV6MVJ4Skh5SUp4cWZxdlRLc3Z1N0EwRHdVMmVVWERuWEhsSmJzRG14NkYyZGhyamphSnhOem83d0gzcF9Z?oc=5": "d17e1ffe8313c3f2161568641c6e008572ab6fce903da3e22be016b8f08b3e78",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFdtZkd4bnBjTVNzRElBbmstekdoT2R4R29FaXdMLWppcjVZWnZwam9qNzJSZlVxRjNBLTVUZmRxdkpyV25oMGRXYlhwU1FBc2xtYXU0SFRLemdZNldFcWY5WjZTNWVRcElOVTROZGJtY3ZUSFR5dERYaDBqVjBzTlZLd0hfOHZCcXpzeEdraWFQM0RTU0Ewc0gteEFPWEl1MUdyOHRpM29INUFHNFhaWHdqQ1FnS3JCbTA1dlJNUDg5WllZVkE?oc=5": "3c2aace7da90fdd28e83ff796b3160aa00fbd7490920cbd8f02ddfaa5300bb02",
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWDNndE9nNTYxLWFocDZCcW1JVnRySTItcjJBMmtmTlZXNDJRRVFRXy1ZUGZibjk2Q3p2LWxkX3VlaWFHV3h0SVJzY1Q2WnFuWXlmcUk2cFZPOFlMUGJxNUVVSTU0d1diVGhNWmtDQi1kWjVpQ3ZUVDlDTXBzbjg4TFBhYVB6aFFva24wYmtvUTlJajV3YTRYdE9xTWJfcWh1SmpmYmZDdnVrZDZmdENOZ1M2WlNwWl8wT0J1MnljeE5PaXRob1oxUkRzY0VTdkR0WFRHZ3NPSnJ5ZXF1Wm9GWkFoUEFpUFlX?oc=5": "f45a9ab041975dd5a6819eb9bb05277f40e2d2d8eddff5c73e0c81f67689d5e9",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EcGJaM2FOaG9Ka0JyTF91ZlJiSjJoX29ETDFKQlN0anl1VGZJUTBuaERxckdwY0ZxY21PS29EMXUzbW9QRTBxdG9vU25ZVkh5eDBlUS1ibWRDMnVwV084N0h0WTBhcC1vUXZPbXFhTXZReUUzb1UxWlYxX1paRFU?oc=5": "011f9632bc2dcfe69666efef9b0cde99c18ead2d68ebc6e1bbbabea34b15632b",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmI2dTVVUnFIclgtTExOeEZSRUJuNGRqUlczNExPYVRPbTc0QmFFWHNxc2loMFpGUko0ZDJxb0lpZDd4QTdjTzhWYy1tS240UUZGVXpEb0FiMVM4QU9Fd2xDd2owRElBX0xZbjd0UlNvTFNXSzExX011WkxSSDI3T2UxUjJpcUZDbVhjWExDZW5vM3h0RWxhNTl5N0RmUnUxYmd3?oc=5": "92ca469a2733c794a914d4a24c8c64cc4fb1528652599bc1d0e46502454b1a14",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZWZUcW9tVHoyb3MtRGRUU05HcllXZXBLWG52ZkdMWUF6bmE0WFNSWmIwSnBNLXJWVHdOS2gwc2tiTEcyUGJXZHVvd1VyOHgyeWkyODZtTkhWQ001Ny1kWS1kSkZCRnl1NTl1VTk2aGY4TUFESjdWU0x2TWZ2MzVGYUN4RFEwXzNnT1E?oc=5": "8bccbe8e5b7f0922daf1e7bee0dd016ddaa9a157fcf869d1a430d7ee12d6d2e9",
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSWNydDhKX3hzczFKNk85TGpWNV9pb085QVJ0M3VRdVJuelVNbkdDWUJMb1ZiRFctUnNqWWcwUFJ0Ujg2LWlxMXhlRXo4QmpEa1R5NnVPUlJlQVF5aF9DeEFrNTZYR2VPNlhIWGdYb2J1OEljdnlXYjI2TXhHb2ZrU255M3Zha2VEWHJQZXk1YTg0RDc1Rm16bTJVMkh1ZnhjZ1NGVlRiOGQ1N2w2d0lVUjZEMGpSVmpmNVZEX1hnSUQ0VzdCcjlObWkwTWZua3JmWXFIWHhGb0hoaEdJaHFYbER1WnkwOW5QdTlRSHpsRlRwUQ?oc=5": "3df551a2615f1901e2b49b7005d23975252dd7070b4f57ff8c8090195861b00b",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtVkZRcFBaMU5HeFJsS2JNbzhDUWVFTkxja0RzaHFRWTZXbzJNWHFCOHdHbEhxSVNfRk1FSkt0dkdId240RVRady1kQ1hlVmpVM2k1T2gyNW9jNENNUVFwMGZzOElTSEduelg3YTJidEdtbnJw?oc=5": "335feecdd162e87658f2e37566b057628b78bc6a96dfaea512755fc05e667d79",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHgwWXpPYWJnUkNVRTdYYVBBTUhmbHB2MDJWZ1BCU2xUUDBmQXFIRGo1WFVaa3g4Tl8xUmozalNyckllZ25fYWNoUzlEc2doQ21HYWlndHlCejhxNzhQOE9DRFJMbktZbTNCVms3dlRhU2xobW05ek5DU3ZUMnZucjBBNjVLLTlZeHJpTGlLNVhGX051QUJmTDQwaVVkMzRkbnoyMlZmOVByX1VsSVNodGNCMHhGZw?oc=5": "a9e4789c0b910f5698227f9d35dd93ac04c7def0fbbe3783f5d1fdf4e28e4066",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeDAxR2ZFWlk0R2tXM0poYllNQUZ5X08zTVFNcndTZklIQnpFWkJYcXBNNkQ3dzdVSmdYTHR0cFdJRTF3Z2E2WHg2Ui1jRXE1MUpDdmRRYV9hTGYxaEt5UzFvaFlUY04zSHM2QWpuV25ydVBHX3FtUGpsWVpJMkRiTFJuYUstYS1BdndMZkpqSTVPWXlxYWJUN3lQNjdLTnRGNEHSAaIBQVVfeXFMTXVhbGthaXVMZjZlTDZtUTY4T2F3UVlWOXJnejdUOWNQUEh0a2Vwc0RVQ0pwaWlHMHhtdEItb2ktREp4bnlBWkxJTTJJbUZUUURtU0RONVB2ZFVKZkZtclQ3clZLYTFpb3B2M1c1cG85YWdKUFlYNDRDZFBJUXA1MDVQaGZuVHVDNk5Dd0Z1Y2pjREVra2JtMzFhOURnb2dqTWZB?oc=5": "bec4473d9a6924245a2b94e4c59092531d069a8d946aa203012549f646d14dde",
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMEdoNVBOLVpQR0xoekdidjh2ZUxmRElYUjFQUFFkYWVuMEwyV3JudWQyY1Q4clR3aW1vWFlGRlRmMUxFYUpwS1R0czFrMmU1dk8tNHBQeWJYVEl6UlIzTElEbGNkNVNaRFhTNFpkTWlDeXprYVV5eG9uZWFwVDI3SzA3T2VqTU9VdUpkOElGN0pCUmxHWklKaW5VX2E4UHhkb19SQUFpRHJwTUM2TlhlbVVSVWdfdHgyRkJ4VDhQdmxielZJSmZndldrOWlTX3paRW5zN1BEWWdwdjRKN3VUY2hiLXBMVVZKTmc?oc=5": "14da5043f455bf8391eb6a01a26ec1f333ef70432b3e945f867c83a6b8f70844",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdEWTZBVUdaOEpzWTZPQ0dCQzVlSGsySF83Y2hVdFFnaWdLM2xSbmxBVEsxVnQwSmZuWm44WWc1UUNMczBlZUgxR2dqaE5MQ29JSkIwYloydFVjR2tfc2d4eWgzZmVYdXJuY1QzQUJ6aGhEd3ZiaUNQR2VnTnpjR3BB?oc=5": "4be2cdf3082b03cc5c9f0e81997d66f324bef24d955528bacd833f5582ebe67c",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2Q5RWNrOE9WTkI1SW1wRUwwX05aQWRCWkc2N0dvaFctUkJFWVdnR0doOEdWLTFqTDBWN3JLcGM1V1N0NXA2elBsaW1WOWpfQ0k1V0pUSUVRaXhOWXhwYXZaVjRXTVdmRXg3QkZqWlhna0JnZXRiMm5EeHdRVTVZQg?oc=5": "cce5e007a087252a31b0a30b1d5796723c5cd0582dcdb5c20dd7b5098aba4165",
+        "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4VGlONkxhTDVkVkRJZ3Z3V0NaakNWcDh5Z1M3LWE5MlVEYVNNYWRsX0tsMXRCRFBXNEVXa3lxdENaZDZXTml3TnEwTDg?oc=5": "de1be809d1fefdeda75233a20568d037d809e0c6157f65e43f7ff615a3d7b9ed",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOEpyRWxYaml6SUd0YUpTZ0VxSVJrbzFvalpHSVlyVUlvUWdsOXlkQjJuUVAzX3VtM0V2M0Z6N1d0OG1rS3NNMGFOSXQ1UXZsMnJBanFNMzB1VHdLbHpHT1pOTHRfb1k0YWNHdTZmUU9Wdkc0QXlkTzVhN3RpTS12Q28xM1FiYl8weUdTTkljNnZzcWU4YWVMNl9kMXlLSVBjZ0RvSlFBYWpjX2JhaElKakJ2c2hmc2RBZUdzR2s2SzN0THc4NjNTMk5xZzZWdw?oc=5": "a9e76b496f00b1b91a0cdf223821fb51f296c50f1cf26bd888e3910a9754cce7",
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSXJKa0pJUlJ4Q0I5YVBwSWdZWG5hNGFIZkVfN3MwWFZURTc1R3ZDRVotVDB2ODhtYl8zd0tOTVRrVGg0ZzFhLWMtU1lraXcwX21XM0l6eHE5TnBfV1NqZVcwbjhTaGdURldibVIxcVY3N3diRERJcVE3VF9QS3dmTG9NaTg5SE11YmVTVVM1MGsyNzdWYmI0bTkyNmI4ZHRob3RSeG54X3F6aHNfLWVoUTRsb2xLb2ZjSVdWdHJrM2dhWDhwTHMybTBRdzdoNUhoSGZOTWs5QjVKQjkyV1U4?oc=5": "a9f2133c291c433dbff396f5d6373c260d2582179c854c2bfe2e123898548ede",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal9WUzdXQmZUUXBrYjhoUjdfejRjVF9fUzRYSnFnc3FPRmt6RHFRWW5HOURpT3cyUEw1aVVYazYwd095RHU0LUd2RmdoMnhJY1N6NHpaUV9pNmZYZlJ3QUlPRWdYUEU2cENtZFFuSng4bGZLR1ZMa2NZd1o4N1ViRXo5S0RFQkVOaEtFcG9lb0I2NFJpMWFvTURETUJCMjJXUVpuZzU0dG5Pdkt1TXdQLXJobUpFVHhHcTVVZDFKMGhHd2g5aHV1TXRTVQ?oc=5": "086cc00e0a3d917feb7cf32d8dd2fc64bd53e2955f4762dc1924d0499c3899c4",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSm11dzZUdGs4b1VSRkhUOUNTWDhmUnFzcXVtbkxTN2gydXN2bXFUYWdGMm1GT3BHekRhUUd6OWstanRocGFNYld5NUZXLWRoNGJFQ0l3QkE3dDJpdGFZZzEya0d6bGlkY3NWZTlZcXFPUzROLXFueWRCenVBMWd2RWlSMGxSczJfSGx2cTFTMXk2M215dHhpT2NDU0xpUkxJazhOc3dkMEJkeWxpRU5KU2ZDNmR2UGM1OXJUVjlfYWMwRGs?oc=5": "d25ccdd4f0597c0a1b8b13141299c5e06d8dc294160f459bc4a90b3a695a7221",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3JqNUlGU3ZuZ2NyaVBhU2Y5SnNoczMxRnlYWUo5OThZd1VKT0tObUNWcXhOTHE1MUZvMDN4aUQwaFQ3eU9seEEtUjBNT00zT1pvVlkxQ2YzenBSS2xyeEFJYVNBcUtmQzRNTEF0LWt6YUN2R0J6MTR6eHJaNUtYMWt4VFJNZw?oc=5": "bda6eaa8c94a413bc9bcb1a94fbb37bdcd1fb837e97aab14f0f70faa218e04ba",
+        "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWk5fT0lydC11X3ZuTzJ0Z2RZWVhBdjY2eGVfUVJFVXo4TXpGNVV2VnJvUUNEeWtjRmVqMXBYbkJ4R2tNaTBsY2xPOU43OTNYbjlscENEYkIzSXUyS21QSkIzTVdMQ3FqdFZfY1NvNmdJcVZ3dThQaUswelU5LTM3ZFBEZXlJYUdXM3VhN0E2Q2x3cWljT25CaC1KNG52ZDFUNElCMTB6Q3IxcTQ1dG1kcEJvYUFldVZLcHgxZjhSd2ZWVGlRdHQ4QTRhRWd3OFB2TTNuRHE3MnlqMUMybG9uR2RuaHFxTmRMRUx2YmYzXzRaeW9yaXFBNHp2WUxTVElUUG9NRzR1VUV0OUlaNktkNG5WWGZBZEcycFduRzV0QQ?oc=5": "d89604ebd8a4bed75d9a34fd906ea740ba6c24c5fa45bac0ccda6efa973b9798",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOGhvYWUxRm9yUnJ2VzVCQlRDMXhySS1aYlptcjJvWnktdkJWd1c5T3R5QVBYd2IxZjVORlFNNHdFY1NnTmJ2a0ZEaTNjemw0bF90ZEU4RmxJV3hvQjlyYkg4aHJPOWRaaVlmeHlKVEMxU3EycHhZOS1FaWlKQ3JXbklQVWdTM2hzcXJ6TGtBcUJrcmhsSzlXYkY1elRXX2h5V3c?oc=5": "094ef29a448f6a4477815905f16bdd197a0ebf14dcad7a0ec1afe47e35acc55d",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VY05ZcE9ITkRzNnpKMGpzRHcxZ0JpYXpHUG1RZ0ZCTkpDMmhsb1pKN1ZrQ2ktQ0w2NnF6YWNuZGhxNEY5RXhTZk9hSmdGajNSYUJ5bUdRLTBabEtHV1I4blI4Y3QwOUVuMnh5Q0xNY1FYNjA?oc=5": "adb151f2094ad53899258f561419a556ed8f164decd430785b0988ee9dbddd1f",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRXdoZjFQLS1ZUWZiM1g0X0V0UnVZNzFMcGpIZEk2dGdXNzNKbUJPbVhhVzVJLTZ0anUyd1lLZC16ZHUxa1Zjdy1Ic245VjNRSlJEZW9KN1ZzTkVJTE1wbHhCTXlZSGJ5NTNSTHdqTXJPOFo3UDR3Q19kMkttRjEyVUhLVzVFdkMzcWcyWHUtVjNlcU1CZmdRZWZuaDBjVllJTmc4U0NkWjExVEhKT2JXQ1hWMnRNVmYzOU5ncUhVeWdzdk14UHR3Zm93?oc=5": "daf4bc87a52aa0dd0eab186decb81608136703596762effd76f5dd11edbfcfa5",
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92VVRBN2NPc2cyVTVCQTc0NUNTTndSdXVLZm5Ka1B4dFJIanpWb1JvMC13UzQ2dXpYU2s5UzRnWmdZZnNpSjFYbkhaZ0RMM0Vzd1AxNDJR?oc=5": "247cebf918f4dbf7c31d420219d77ef0012abf49fae64d121c49f81d65cc2672"
       },
       "error": null
     },
@@ -1627,17 +1653,17 @@
         "synthetic MO and candidate counts",
         "simulation freshness and state"
       ],
-      "retrievedAt": "2026-12-27T16:44:18.996Z",
-      "sourceTimestamp": "simulation day 96, 18:00:00",
-      "freshness": "source timestamp simulation day 96, 18:00:00; checked 2026-12-27T16:44:18.996Z",
+      "retrievedAt": "2026-12-28T21:11:43.569Z",
+      "sourceTimestamp": "simulation day 97, 06:00:00",
+      "freshness": "source timestamp simulation day 97, 06:00:00; checked 2026-12-28T21:11:43.569Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 201,
-      "simulationDay": 96,
-      "fingerprint": "378c8776bd00cb24d5de712cc36cc44190b93d48f4b7f0019848d8bb51157e3e",
+      "simulationDay": 97,
+      "fingerprint": "6caca0d602ac6c6c98624738e10638f2cf66a0cb6cb349de8659224d7b041e93",
       "records": {
         "MO-0001": "0feb7d5b5575064bfb3b54504f56dbe31c377f593a989fab72e8962e0bf7f548",
         "MO-0002": "1c57dce81bfef1cfc493e2e6a7b537a4a1c12ef1d29e196d24f1a4bb1a89a4c0",
@@ -1811,9 +1837,9 @@
         "MO-0170": "3b5c3b7adb298b1451f72f34ad852e7d3cfae7debd3fa428a8f004ce3cb2e7b2",
         "MO-0171": "321e51d1372f5718c3c46524534fed968fc61d0adc64dd2c6edad9aeb0b86b61",
         "MO-0172": "3c474d8189d7e4847d935fe43bd4bf6754390d90a426b476585b36e1b38c3d72",
-        "MO-0173": "2c21ee473b00b501605f16ee2c5214b94de5dfd3e6a1dbe353ef0f24fbc92aa7",
-        "MO-0174": "2c1988ebfcf9181938f2d37ab2b598c21027d3e1ce6d069799a51dd1aad5302c",
-        "MO-0175": "fc970c275efee54da519e5435621cb493717ac2c113c8e7243c2edc9e6455afe",
+        "MO-0173": "23bcbbc2370b4d4d29d8bd2685209098f55eafbf56e4c78ae4880dce172350e2",
+        "MO-0174": "ec04ba336cb0cf45c0ab5deeb30284e2287fcf7782d1c07942dbef1ab5f6ffeb",
+        "MO-0175": "55600d96e48daa4c2828f87bf964fffa9359e191ef046f2e0c4ea0cded847c0f",
         "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED": "315d0ddbe5e150bbabdd5c50a243af93934c253224131d9ff656f01939007e5e",
         "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN+UNEXPECTED_STOP": "d07e41fe4ea1b0fd276782c28adcb60cb1e86d488adf55f69a065087d8023cb4",
         "fraud-watch:CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP": "2f7060f90d7f25327b5711aabe7d9336c4f6e97a3cc82bf08e7bd31bd865e62a",
@@ -1855,18 +1881,18 @@
         "synthetic day, incidents and verdicts",
         "carrier-network snapshot"
       ],
-      "retrievedAt": "2026-12-27T16:44:18.996Z",
-      "sourceTimestamp": "2026-12-27T10:29:27.953Z",
-      "freshness": "source timestamp 2026-12-27T10:29:27.953Z; checked 2026-12-27T16:44:18.996Z",
+      "retrievedAt": "2026-12-28T21:11:43.569Z",
+      "sourceTimestamp": "2026-12-28T11:50:27.940Z",
+      "freshness": "source timestamp 2026-12-28T11:50:27.940Z; checked 2026-12-28T21:11:43.569Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 1,
-      "simulationDay": 97,
-      "fingerprint": "4ce95e88ceeef2c8d40a1115d7433853958cf54c666dcf38f29b38c7e3ecd359",
+      "simulationDay": 98,
+      "fingerprint": "7a3682bf79ab55106b099a1c40f8ca69d331182a5dfce994f1bcaa2d39121402",
       "records": {
-        "snapshot": "99b18afed2f607b383649870587b99b9b7efdbf9872ccfee32aeae8ef17ca57c"
+        "snapshot": "91d6054bb5baac36586794c3f95087f677f66f93aa77550f3c3e14a3b000bcc9"
       },
       "error": null
     },
@@ -1882,20 +1908,20 @@
         "official source check status",
         "review-required regulatory hashes"
       ],
-      "retrievedAt": "2026-12-21T19:37:06.144Z",
-      "sourceTimestamp": "2026-12-21T16:38:59.152Z",
-      "freshness": "source timestamp 2026-12-21T16:38:59.152Z; checked 2026-12-21T19:37:06.144Z",
+      "retrievedAt": "2026-12-28T21:11:43.569Z",
+      "sourceTimestamp": "2026-12-28T17:29:57.073Z",
+      "freshness": "source timestamp 2026-12-28T17:29:57.073Z; checked 2026-12-28T21:11:43.569Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-monitor.json",
         "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-changes.jsonl"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 2,
-      "reviewRequired": 12,
-      "fingerprint": "1fdfea227a2d6525df3b3d549365dce3d3a21192ae100abde637546aab7c649d",
+      "reviewRequired": 13,
+      "fingerprint": "5f59a59bad8c16d614387cb20cfc986480a816ca95a274be95a61198db2bec8c",
       "records": {
         "eu-ai-act-consolidated": "07cd5dc335c8d63672a15ba810e5b3e4fd831f3dc40a555119df9724e6d63696",
-        "eu-ai-act-commission-framework": "0554f6e5e678951f5c3f1ba0ebfca19f7794ad5b91d0ea68aa70c038f2573441"
+        "eu-ai-act-commission-framework": "0289875ac744c31dd5af87ed114038c0e67952c4dc1ed11e1502fdbc205a1cfd"
       },
       "error": null
     },
@@ -1911,9 +1937,9 @@
         "synthetic alerts and rings",
         "model and graph metrics"
       ],
-      "retrievedAt": "2026-12-21T19:37:06.144Z",
+      "retrievedAt": "2026-12-28T21:11:43.569Z",
       "sourceTimestamp": null,
-      "freshness": "checked 2026-12-21T19:37:06.144Z",
+      "freshness": "checked 2026-12-28T21:11:43.569Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/alerts.json",
         "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/rings.json",
@@ -1922,9 +1948,9 @@
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 50,
-      "fingerprint": "b2453116a95baec3e2153b00bedbadcd5120313b01b357d67a514b8f5b5e2e3d",
+      "fingerprint": "cd036735935773245cf02a3a62608f0a2c0dfb945d2e7a07eebea16bf1565827",
       "records": {
-        "analysis": "64b541a34a930eed0cf384c00ed7dfd69ade572d74514274fca9e6003335be32"
+        "analysis": "1c3aed3dc100e349f230f746f07c55cba710a3aa27ac57243d575fa2ee35e272"
       },
       "error": null
     },
@@ -1940,17 +1966,17 @@
         "sealed and graded forecast counts",
         "explicit eligibility refusals"
       ],
-      "retrievedAt": "2026-12-21T19:37:06.144Z",
-      "sourceTimestamp": "2026-12-18T11:00:00+0100",
-      "freshness": "source timestamp 2026-12-18T11:00:00+0100; checked 2026-12-21T19:37:06.144Z",
+      "retrievedAt": "2026-12-28T21:11:43.569Z",
+      "sourceTimestamp": "2026-12-23T11:00:00+0100",
+      "freshness": "source timestamp 2026-12-23T11:00:00+0100; checked 2026-12-28T21:11:43.569Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/Forecast-Ledger/main/site/data.json"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 2,
-      "fingerprint": "5f39e41d1c662a580d592ae06ac444767b8a9588299a1dc00da81ec304cba1b6",
+      "fingerprint": "6a4b4092bd2e85bfa8cab70e75cac9356a4208eb9daf6f5445fa643d60e56f0a",
       "records": {
-        "ledger": "4b5ad581d9994e315dd6f20bbd10c4e39f24d242b85629c8d02a0d7b8d3ee805"
+        "ledger": "1536d62d2ec3926a5a376f1b69d37988962badc66024400cabf9f811b5feca94"
       },
       "error": null
     },
@@ -2014,7 +2040,7 @@
   },
   "payload": {
     "schema_version": "1.2",
-    "generatedAt": "2026-12-27T16:44:18.996Z",
+    "generatedAt": "2026-12-28T21:11:43.569Z",
     "headline": "Good morning, Jeevan. 7 source updates are ready.",
     "sources": [
       {
@@ -2029,14 +2055,14 @@
           "new external freight-risk signals",
           "source titles and links"
         ],
-        "retrievedAt": "2026-12-27T16:44:18.996Z",
-        "sourceTimestamp": "2026-12-22T15:40:05.000Z",
-        "freshness": "source timestamp 2026-12-22T15:40:05.000Z; checked 2026-12-27T16:44:18.996Z",
+        "retrievedAt": "2026-12-28T21:11:43.569Z",
+        "sourceTimestamp": "2026-12-28T09:01:34.000Z",
+        "freshness": "source timestamp 2026-12-28T09:01:34.000Z; checked 2026-12-28T21:11:43.569Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
         ],
         "origin": "GitHub raw snapshot",
-        "recordCount": 1588,
+        "recordCount": 1614,
         "error": null
       },
       {
@@ -2051,16 +2077,16 @@
           "synthetic MO and candidate counts",
           "simulation freshness and state"
         ],
-        "retrievedAt": "2026-12-27T16:44:18.996Z",
-        "sourceTimestamp": "simulation day 96, 18:00:00",
-        "freshness": "source timestamp simulation day 96, 18:00:00; checked 2026-12-27T16:44:18.996Z",
+        "retrievedAt": "2026-12-28T21:11:43.569Z",
+        "sourceTimestamp": "simulation day 97, 06:00:00",
+        "freshness": "source timestamp simulation day 97, 06:00:00; checked 2026-12-28T21:11:43.569Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
         ],
         "origin": "GitHub raw snapshot",
         "recordCount": 201,
-        "simulationDay": 96,
+        "simulationDay": 97,
         "error": null
       },
       {
@@ -2075,15 +2101,15 @@
           "synthetic day, incidents and verdicts",
           "carrier-network snapshot"
         ],
-        "retrievedAt": "2026-12-27T16:44:18.996Z",
-        "sourceTimestamp": "2026-12-27T10:29:27.953Z",
-        "freshness": "source timestamp 2026-12-27T10:29:27.953Z; checked 2026-12-27T16:44:18.996Z",
+        "retrievedAt": "2026-12-28T21:11:43.569Z",
+        "sourceTimestamp": "2026-12-28T11:50:27.940Z",
+        "freshness": "source timestamp 2026-12-28T11:50:27.940Z; checked 2026-12-28T21:11:43.569Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
         ],
         "origin": "GitHub raw snapshot",
         "recordCount": 1,
-        "simulationDay": 97,
+        "simulationDay": 98,
         "error": null
       },
       {
@@ -2098,16 +2124,16 @@
           "official source check status",
           "review-required regulatory hashes"
         ],
-        "retrievedAt": "2026-12-21T19:37:06.144Z",
-        "sourceTimestamp": "2026-12-21T16:38:59.152Z",
-        "freshness": "source timestamp 2026-12-21T16:38:59.152Z; checked 2026-12-21T19:37:06.144Z",
+        "retrievedAt": "2026-12-28T21:11:43.569Z",
+        "sourceTimestamp": "2026-12-28T17:29:57.073Z",
+        "freshness": "source timestamp 2026-12-28T17:29:57.073Z; checked 2026-12-28T21:11:43.569Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-monitor.json",
           "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-changes.jsonl"
         ],
         "origin": "GitHub raw snapshot",
         "recordCount": 2,
-        "reviewRequired": 12,
+        "reviewRequired": 13,
         "error": null
       },
       {
@@ -2122,9 +2148,9 @@
           "synthetic alerts and rings",
           "model and graph metrics"
         ],
-        "retrievedAt": "2026-12-21T19:37:06.144Z",
+        "retrievedAt": "2026-12-28T21:11:43.569Z",
         "sourceTimestamp": null,
-        "freshness": "checked 2026-12-21T19:37:06.144Z",
+        "freshness": "checked 2026-12-28T21:11:43.569Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/alerts.json",
           "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/rings.json",
@@ -2147,9 +2173,9 @@
           "sealed and graded forecast counts",
           "explicit eligibility refusals"
         ],
-        "retrievedAt": "2026-12-21T19:37:06.144Z",
-        "sourceTimestamp": "2026-12-18T11:00:00+0100",
-        "freshness": "source timestamp 2026-12-18T11:00:00+0100; checked 2026-12-21T19:37:06.144Z",
+        "retrievedAt": "2026-12-28T21:11:43.569Z",
+        "sourceTimestamp": "2026-12-23T11:00:00+0100",
+        "freshness": "source timestamp 2026-12-23T11:00:00+0100; checked 2026-12-28T21:11:43.569Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/Forecast-Ledger/main/site/data.json"
         ],
@@ -2215,9 +2241,9 @@
       {
         "id": "fomo:briefing",
         "sourceProject": "FOMO",
-        "timestamp": "2026-12-27T16:44:18.996Z",
+        "timestamp": "2026-12-28T21:11:43.569Z",
         "title": "New external freight-risk signals",
-        "summary": "1 new and 0 updated external freight-risk report detected.",
+        "summary": "26 new and 0 updated external freight-risk reports detected.",
         "category": "risk-intelligence",
         "importance": "high",
         "evidenceType": "EXTERNAL_SOURCE",
@@ -2240,19 +2266,512 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
           ],
-          "retrievedAt": "2026-12-27T16:44:18.996Z",
+          "retrievedAt": "2026-12-28T21:11:43.569Z",
           "status": "SNAPSHOT",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-22T15:40:05.000Z",
+          "freshness": "source timestamp 2026-12-28T09:01:34.000Z",
           "changedRecords": [
-            "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcm5xeFhIczBoQlVvYU5tRHp5V0hXU1FzYS05M2Q1YmpqRVJPU0lYRlEyck13N01RQlRVaXpLMmU5aGJrbGxiV3U0VjdnTlRIRWpEcURRUTlSRnc5Z191WEhRYkt2WXFwb1dDQ0taOFRkSkZxQ0w3Y3FBZ093eHBCMl9mNlM1NjVDc1dGSFg2UXRWZE1iU0tNZzRiYVdZTVh1YVBmdjMxNl9zNlZHRmhKb3pwU05rRUpQbWkyWmhRREsxX0xpRkFYZkVZRTdvSDE2Z05WMXp3?oc=5"
+            "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVlMRG53R0gzY3lmZzFDX3pBekhfV0U3OFhLSFFpR0RyelVsQmpiY0NRUjJGb0FDejJmRXo3OXJVU1VVY0RNQS1sTjRTSEw4RW9adGhpNG5MWV9SQy0yeVUteDdMRV9wb012YXFDUjFHRlZHX3YxSy1Vd3A2Szk4aUNpb0pmOXM?oc=5",
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MWWZmZHRrclppc01qUEo4dFIxMXpfVUNIQnotd2Qxa09YUHhDaHdLOEZaUzdjWWxoUjZqbllZbWZKYVNhYm1QM0Q0YnBlTVNuR3F5SkN3U1R0UUR6UmdqZnpLYlpJTlhJc3h2VDdZOExURWRBcEtrLUt1NA?oc=5",
+            "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWRPM1NsbWVNYUs0a2l5LU5XRkhRUDY2bkxtTm82UlpnaUN0QXlRY0pDS2dkNnhNc3EtQWlQMUJkbFBJcXJTeFF3a1FWaHpDSVhJejQxUGhYWGc1aW9FVDAtdjVSdnhTUFF2WllPeG1iQUZhb2RSdDNqb0ZMY1ltUVZ6MlpiZUdKdjV6MVJ4Skh5SUp4cWZxdlRLc3Z1N0EwRHdVMmVVWERuWEhsSmJzRG14NkYyZGhyamphSnhOem83d0gzcF9Z?oc=5",
+            "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFdtZkd4bnBjTVNzRElBbmstekdoT2R4R29FaXdMLWppcjVZWnZwam9qNzJSZlVxRjNBLTVUZmRxdkpyV25oMGRXYlhwU1FBc2xtYXU0SFRLemdZNldFcWY5WjZTNWVRcElOVTROZGJtY3ZUSFR5dERYaDBqVjBzTlZLd0hfOHZCcXpzeEdraWFQM0RTU0Ewc0gteEFPWEl1MUdyOHRpM29INUFHNFhaWHdqQ1FnS3JCbTA1dlJNUDg5WllZVkE?oc=5",
+            "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWDNndE9nNTYxLWFocDZCcW1JVnRySTItcjJBMmtmTlZXNDJRRVFRXy1ZUGZibjk2Q3p2LWxkX3VlaWFHV3h0SVJzY1Q2WnFuWXlmcUk2cFZPOFlMUGJxNUVVSTU0d1diVGhNWmtDQi1kWjVpQ3ZUVDlDTXBzbjg4TFBhYVB6aFFva24wYmtvUTlJajV3YTRYdE9xTWJfcWh1SmpmYmZDdnVrZDZmdENOZ1M2WlNwWl8wT0J1MnljeE5PaXRob1oxUkRzY0VTdkR0WFRHZ3NPSnJ5ZXF1Wm9GWkFoUEFpUFlX?oc=5",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EcGJaM2FOaG9Ka0JyTF91ZlJiSjJoX29ETDFKQlN0anl1VGZJUTBuaERxckdwY0ZxY21PS29EMXUzbW9QRTBxdG9vU25ZVkh5eDBlUS1ibWRDMnVwV084N0h0WTBhcC1vUXZPbXFhTXZReUUzb1UxWlYxX1paRFU?oc=5",
+            "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmI2dTVVUnFIclgtTExOeEZSRUJuNGRqUlczNExPYVRPbTc0QmFFWHNxc2loMFpGUko0ZDJxb0lpZDd4QTdjTzhWYy1tS240UUZGVXpEb0FiMVM4QU9Fd2xDd2owRElBX0xZbjd0UlNvTFNXSzExX011WkxSSDI3T2UxUjJpcUZDbVhjWExDZW5vM3h0RWxhNTl5N0RmUnUxYmd3?oc=5",
+            "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZWZUcW9tVHoyb3MtRGRUU05HcllXZXBLWG52ZkdMWUF6bmE0WFNSWmIwSnBNLXJWVHdOS2gwc2tiTEcyUGJXZHVvd1VyOHgyeWkyODZtTkhWQ001Ny1kWS1kSkZCRnl1NTl1VTk2aGY4TUFESjdWU0x2TWZ2MzVGYUN4RFEwXzNnT1E?oc=5",
+            "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSWNydDhKX3hzczFKNk85TGpWNV9pb085QVJ0M3VRdVJuelVNbkdDWUJMb1ZiRFctUnNqWWcwUFJ0Ujg2LWlxMXhlRXo4QmpEa1R5NnVPUlJlQVF5aF9DeEFrNTZYR2VPNlhIWGdYb2J1OEljdnlXYjI2TXhHb2ZrU255M3Zha2VEWHJQZXk1YTg0RDc1Rm16bTJVMkh1ZnhjZ1NGVlRiOGQ1N2w2d0lVUjZEMGpSVmpmNVZEX1hnSUQ0VzdCcjlObWkwTWZua3JmWXFIWHhGb0hoaEdJaHFYbER1WnkwOW5QdTlRSHpsRlRwUQ?oc=5",
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtVkZRcFBaMU5HeFJsS2JNbzhDUWVFTkxja0RzaHFRWTZXbzJNWHFCOHdHbEhxSVNfRk1FSkt0dkdId240RVRady1kQ1hlVmpVM2k1T2gyNW9jNENNUVFwMGZzOElTSEduelg3YTJidEdtbnJw?oc=5",
+            "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHgwWXpPYWJnUkNVRTdYYVBBTUhmbHB2MDJWZ1BCU2xUUDBmQXFIRGo1WFVaa3g4Tl8xUmozalNyckllZ25fYWNoUzlEc2doQ21HYWlndHlCejhxNzhQOE9DRFJMbktZbTNCVms3dlRhU2xobW05ek5DU3ZUMnZucjBBNjVLLTlZeHJpTGlLNVhGX051QUJmTDQwaVVkMzRkbnoyMlZmOVByX1VsSVNodGNCMHhGZw?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeDAxR2ZFWlk0R2tXM0poYllNQUZ5X08zTVFNcndTZklIQnpFWkJYcXBNNkQ3dzdVSmdYTHR0cFdJRTF3Z2E2WHg2Ui1jRXE1MUpDdmRRYV9hTGYxaEt5UzFvaFlUY04zSHM2QWpuV25ydVBHX3FtUGpsWVpJMkRiTFJuYUstYS1BdndMZkpqSTVPWXlxYWJUN3lQNjdLTnRGNEHSAaIBQVVfeXFMTXVhbGthaXVMZjZlTDZtUTY4T2F3UVlWOXJnejdUOWNQUEh0a2Vwc0RVQ0pwaWlHMHhtdEItb2ktREp4bnlBWkxJTTJJbUZUUURtU0RONVB2ZFVKZkZtclQ3clZLYTFpb3B2M1c1cG85YWdKUFlYNDRDZFBJUXA1MDVQaGZuVHVDNk5Dd0Z1Y2pjREVra2JtMzFhOURnb2dqTWZB?oc=5",
+            "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMEdoNVBOLVpQR0xoekdidjh2ZUxmRElYUjFQUFFkYWVuMEwyV3JudWQyY1Q4clR3aW1vWFlGRlRmMUxFYUpwS1R0czFrMmU1dk8tNHBQeWJYVEl6UlIzTElEbGNkNVNaRFhTNFpkTWlDeXprYVV5eG9uZWFwVDI3SzA3T2VqTU9VdUpkOElGN0pCUmxHWklKaW5VX2E4UHhkb19SQUFpRHJwTUM2TlhlbVVSVWdfdHgyRkJ4VDhQdmxielZJSmZndldrOWlTX3paRW5zN1BEWWdwdjRKN3VUY2hiLXBMVVZKTmc?oc=5",
+            "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdEWTZBVUdaOEpzWTZPQ0dCQzVlSGsySF83Y2hVdFFnaWdLM2xSbmxBVEsxVnQwSmZuWm44WWc1UUNMczBlZUgxR2dqaE5MQ29JSkIwYloydFVjR2tfc2d4eWgzZmVYdXJuY1QzQUJ6aGhEd3ZiaUNQR2VnTnpjR3BB?oc=5",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2Q5RWNrOE9WTkI1SW1wRUwwX05aQWRCWkc2N0dvaFctUkJFWVdnR0doOEdWLTFqTDBWN3JLcGM1V1N0NXA2elBsaW1WOWpfQ0k1V0pUSUVRaXhOWXhwYXZaVjRXTVdmRXg3QkZqWlhna0JnZXRiMm5EeHdRVTVZQg?oc=5",
+            "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4VGlONkxhTDVkVkRJZ3Z3V0NaakNWcDh5Z1M3LWE5MlVEYVNNYWRsX0tsMXRCRFBXNEVXa3lxdENaZDZXTml3TnEwTDg?oc=5",
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOEpyRWxYaml6SUd0YUpTZ0VxSVJrbzFvalpHSVlyVUlvUWdsOXlkQjJuUVAzX3VtM0V2M0Z6N1d0OG1rS3NNMGFOSXQ1UXZsMnJBanFNMzB1VHdLbHpHT1pOTHRfb1k0YWNHdTZmUU9Wdkc0QXlkTzVhN3RpTS12Q28xM1FiYl8weUdTTkljNnZzcWU4YWVMNl9kMXlLSVBjZ0RvSlFBYWpjX2JhaElKakJ2c2hmc2RBZUdzR2s2SzN0THc4NjNTMk5xZzZWdw?oc=5",
+            "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSXJKa0pJUlJ4Q0I5YVBwSWdZWG5hNGFIZkVfN3MwWFZURTc1R3ZDRVotVDB2ODhtYl8zd0tOTVRrVGg0ZzFhLWMtU1lraXcwX21XM0l6eHE5TnBfV1NqZVcwbjhTaGdURldibVIxcVY3N3diRERJcVE3VF9QS3dmTG9NaTg5SE11YmVTVVM1MGsyNzdWYmI0bTkyNmI4ZHRob3RSeG54X3F6aHNfLWVoUTRsb2xLb2ZjSVdWdHJrM2dhWDhwTHMybTBRdzdoNUhoSGZOTWs5QjVKQjkyV1U4?oc=5",
+            "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal9WUzdXQmZUUXBrYjhoUjdfejRjVF9fUzRYSnFnc3FPRmt6RHFRWW5HOURpT3cyUEw1aVVYazYwd095RHU0LUd2RmdoMnhJY1N6NHpaUV9pNmZYZlJ3QUlPRWdYUEU2cENtZFFuSng4bGZLR1ZMa2NZd1o4N1ViRXo5S0RFQkVOaEtFcG9lb0I2NFJpMWFvTURETUJCMjJXUVpuZzU0dG5Pdkt1TXdQLXJobUpFVHhHcTVVZDFKMGhHd2g5aHV1TXRTVQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSm11dzZUdGs4b1VSRkhUOUNTWDhmUnFzcXVtbkxTN2gydXN2bXFUYWdGMm1GT3BHekRhUUd6OWstanRocGFNYld5NUZXLWRoNGJFQ0l3QkE3dDJpdGFZZzEya0d6bGlkY3NWZTlZcXFPUzROLXFueWRCenVBMWd2RWlSMGxSczJfSGx2cTFTMXk2M215dHhpT2NDU0xpUkxJazhOc3dkMEJkeWxpRU5KU2ZDNmR2UGM1OXJUVjlfYWMwRGs?oc=5",
+            "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3JqNUlGU3ZuZ2NyaVBhU2Y5SnNoczMxRnlYWUo5OThZd1VKT0tObUNWcXhOTHE1MUZvMDN4aUQwaFQ3eU9seEEtUjBNT00zT1pvVlkxQ2YzenBSS2xyeEFJYVNBcUtmQzRNTEF0LWt6YUN2R0J6MTR6eHJaNUtYMWt4VFJNZw?oc=5",
+            "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWk5fT0lydC11X3ZuTzJ0Z2RZWVhBdjY2eGVfUVJFVXo4TXpGNVV2VnJvUUNEeWtjRmVqMXBYbkJ4R2tNaTBsY2xPOU43OTNYbjlscENEYkIzSXUyS21QSkIzTVdMQ3FqdFZfY1NvNmdJcVZ3dThQaUswelU5LTM3ZFBEZXlJYUdXM3VhN0E2Q2x3cWljT25CaC1KNG52ZDFUNElCMTB6Q3IxcTQ1dG1kcEJvYUFldVZLcHgxZjhSd2ZWVGlRdHQ4QTRhRWd3OFB2TTNuRHE3MnlqMUMybG9uR2RuaHFxTmRMRUx2YmYzXzRaeW9yaXFBNHp2WUxTVElUUG9NRzR1VUV0OUlaNktkNG5WWGZBZEcycFduRzV0QQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOGhvYWUxRm9yUnJ2VzVCQlRDMXhySS1aYlptcjJvWnktdkJWd1c5T3R5QVBYd2IxZjVORlFNNHdFY1NnTmJ2a0ZEaTNjemw0bF90ZEU4RmxJV3hvQjlyYkg4aHJPOWRaaVlmeHlKVEMxU3EycHhZOS1FaWlKQ3JXbklQVWdTM2hzcXJ6TGtBcUJrcmhsSzlXYkY1elRXX2h5V3c?oc=5",
+            "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VY05ZcE9ITkRzNnpKMGpzRHcxZ0JpYXpHUG1RZ0ZCTkpDMmhsb1pKN1ZrQ2ktQ0w2NnF6YWNuZGhxNEY5RXhTZk9hSmdGajNSYUJ5bUdRLTBabEtHV1I4blI4Y3QwOUVuMnh5Q0xNY1FYNjA?oc=5",
+            "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRXdoZjFQLS1ZUWZiM1g0X0V0UnVZNzFMcGpIZEk2dGdXNzNKbUJPbVhhVzVJLTZ0anUyd1lLZC16ZHUxa1Zjdy1Ic245VjNRSlJEZW9KN1ZzTkVJTE1wbHhCTXlZSGJ5NTNSTHdqTXJPOFo3UDR3Q19kMkttRjEyVUhLVzVFdkMzcWcyWHUtVjNlcU1CZmdRZWZuaDBjVllJTmc4U0NkWjExVEhKT2JXQ1hWMnRNVmYzOU5ncUhVeWdzdk14UHR3Zm93?oc=5",
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92VVRBN2NPc2cyVTVCQTc0NUNTTndSdXVLZm5Ka1B4dFJIanpWb1JvMC13UzQ2dXpYU2s5UzRnWmdZZnNpSjFYbkhaZ0RMM0Vzd1AxNDJR?oc=5"
           ]
         },
         "details": {
-          "recordCount": 1588,
-          "newCount": 1,
+          "recordCount": 1614,
+          "newCount": 26,
           "updatedCount": 0,
           "records": [
+            {
+              "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MWWZmZHRrclppc01qUEo4dFIxMXpfVUNIQnotd2Qxa09YUHhDaHdLOEZaUzdjWWxoUjZqbllZbWZKYVNhYm1QM0Q0YnBlTVNuR3F5SkN3U1R0UUR6UmdqZnpLYlpJTlhJc3h2VDdZOExURWRBcEtrLUt1NA?oc=5",
+              "title": "Logistics insolvencies in 2026: what Germany’s wave means for Europe - Trans.INFO",
+              "summary": null,
+              "timestamp": "2026-12-28T09:01:34.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "medium",
+              "source": "Trans.INFO",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MWWZmZHRrclppc01qUEo4dFIxMXpfVUNIQnotd2Qxa09YUHhDaHdLOEZaUzdjWWxoUjZqbllZbWZKYVNhYm1QM0Q0YnBlTVNuR3F5SkN3U1R0UUR6UmdqZnpLYlpJTlhJc3h2VDdZOExURWRBcEtrLUt1NA?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWRPM1NsbWVNYUs0a2l5LU5XRkhRUDY2bkxtTm82UlpnaUN0QXlRY0pDS2dkNnhNc3EtQWlQMUJkbFBJcXJTeFF3a1FWaHpDSVhJejQxUGhYWGc1aW9FVDAtdjVSdnhTUFF2WllPeG1iQUZhb2RSdDNqb0ZMY1ltUVZ6MlpiZUdKdjV6MVJ4Skh5SUp4cWZxdlRLc3Z1N0EwRHdVMmVVWERuWEhsSmJzRG14NkYyZGhyamphSnhOem83d0gzcF9Z?oc=5",
+              "title": "Federal cabinet resolves reforms to the German Supply Chain Act and implementation of the CSRD - Noerr",
+              "summary": null,
+              "timestamp": "2025-09-05T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Noerr",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWRPM1NsbWVNYUs0a2l5LU5XRkhRUDY2bkxtTm82UlpnaUN0QXlRY0pDS2dkNnhNc3EtQWlQMUJkbFBJcXJTeFF3a1FWaHpDSVhJejQxUGhYWGc1aW9FVDAtdjVSdnhTUFF2WllPeG1iQUZhb2RSdDNqb0ZMY1ltUVZ6MlpiZUdKdjV6MVJ4Skh5SUp4cWZxdlRLc3Z1N0EwRHdVMmVVWERuWEhsSmJzRG14NkYyZGhyamphSnhOem83d0gzcF9Z?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFdtZkd4bnBjTVNzRElBbmstekdoT2R4R29FaXdMLWppcjVZWnZwam9qNzJSZlVxRjNBLTVUZmRxdkpyV25oMGRXYlhwU1FBc2xtYXU0SFRLemdZNldFcWY5WjZTNWVRcElOVTROZGJtY3ZUSFR5dERYaDBqVjBzTlZLd0hfOHZCcXpzeEdraWFQM0RTU0Ewc0gteEFPWEl1MUdyOHRpM29INUFHNFhaWHdqQ1FnS3JCbTA1dlJNUDg5WllZVkE?oc=5",
+              "title": "The German Supply Chain Due Diligence Act and the Chemical Industry - Mayer Brown",
+              "summary": null,
+              "timestamp": "2023-03-21T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Mayer Brown",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFdtZkd4bnBjTVNzRElBbmstekdoT2R4R29FaXdMLWppcjVZWnZwam9qNzJSZlVxRjNBLTVUZmRxdkpyV25oMGRXYlhwU1FBc2xtYXU0SFRLemdZNldFcWY5WjZTNWVRcElOVTROZGJtY3ZUSFR5dERYaDBqVjBzTlZLd0hfOHZCcXpzeEdraWFQM0RTU0Ewc0gteEFPWEl1MUdyOHRpM29INUFHNFhaWHdqQ1FnS3JCbTA1dlJNUDg5WllZVkE?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWDNndE9nNTYxLWFocDZCcW1JVnRySTItcjJBMmtmTlZXNDJRRVFRXy1ZUGZibjk2Q3p2LWxkX3VlaWFHV3h0SVJzY1Q2WnFuWXlmcUk2cFZPOFlMUGJxNUVVSTU0d1diVGhNWmtDQi1kWjVpQ3ZUVDlDTXBzbjg4TFBhYVB6aFFva24wYmtvUTlJajV3YTRYdE9xTWJfcWh1SmpmYmZDdnVrZDZmdENOZ1M2WlNwWl8wT0J1MnljeE5PaXRob1oxUkRzY0VTdkR0WFRHZ3NPSnJ5ZXF1Wm9GWkFoUEFpUFlX?oc=5",
+              "title": "Balancing ambition and mitigating bureaucracy: Revising the German Supply Chain Duty of Care Act - Freshfields",
+              "summary": null,
+              "timestamp": "2025-09-03T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Freshfields",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWDNndE9nNTYxLWFocDZCcW1JVnRySTItcjJBMmtmTlZXNDJRRVFRXy1ZUGZibjk2Q3p2LWxkX3VlaWFHV3h0SVJzY1Q2WnFuWXlmcUk2cFZPOFlMUGJxNUVVSTU0d1diVGhNWmtDQi1kWjVpQ3ZUVDlDTXBzbjg4TFBhYVB6aFFva24wYmtvUTlJajV3YTRYdE9xTWJfcWh1SmpmYmZDdnVrZDZmdENOZ1M2WlNwWl8wT0J1MnljeE5PaXRob1oxUkRzY0VTdkR0WFRHZ3NPSnJ5ZXF1Wm9GWkFoUEFpUFlX?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EcGJaM2FOaG9Ka0JyTF91ZlJiSjJoX29ETDFKQlN0anl1VGZJUTBuaERxckdwY0ZxY21PS29EMXUzbW9QRTBxdG9vU25ZVkh5eDBlUS1ibWRDMnVwV084N0h0WTBhcC1vUXZPbXFhTXZReUUzb1UxWlYxX1paRFU?oc=5",
+              "title": "LkSG: Transition phase until CSDDD implementation - Taylor Wessing",
+              "summary": null,
+              "timestamp": "2026-02-16T08:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Taylor Wessing",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EcGJaM2FOaG9Ka0JyTF91ZlJiSjJoX29ETDFKQlN0anl1VGZJUTBuaERxckdwY0ZxY21PS29EMXUzbW9QRTBxdG9vU25ZVkh5eDBlUS1ibWRDMnVwV084N0h0WTBhcC1vUXZPbXFhTXZReUUzb1UxWlYxX1paRFU?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmI2dTVVUnFIclgtTExOeEZSRUJuNGRqUlczNExPYVRPbTc0QmFFWHNxc2loMFpGUko0ZDJxb0lpZDd4QTdjTzhWYy1tS240UUZGVXpEb0FiMVM4QU9Fd2xDd2owRElBX0xZbjd0UlNvTFNXSzExX011WkxSSDI3T2UxUjJpcUZDbVhjWExDZW5vM3h0RWxhNTl5N0RmUnUxYmd3?oc=5",
+              "title": "Germany’s New Coalition Government Eliminates Sustainability Due Diligence Law - ESG Today",
+              "summary": null,
+              "timestamp": "2025-04-10T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "ESG Today",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmI2dTVVUnFIclgtTExOeEZSRUJuNGRqUlczNExPYVRPbTc0QmFFWHNxc2loMFpGUko0ZDJxb0lpZDd4QTdjTzhWYy1tS240UUZGVXpEb0FiMVM4QU9Fd2xDd2owRElBX0xZbjd0UlNvTFNXSzExX011WkxSSDI3T2UxUjJpcUZDbVhjWExDZW5vM3h0RWxhNTl5N0RmUnUxYmd3?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZWZUcW9tVHoyb3MtRGRUU05HcllXZXBLWG52ZkdMWUF6bmE0WFNSWmIwSnBNLXJWVHdOS2gwc2tiTEcyUGJXZHVvd1VyOHgyeWkyODZtTkhWQ001Ny1kWS1kSkZCRnl1NTl1VTk2aGY4TUFESjdWU0x2TWZ2MzVGYUN4RFEwXzNnT1E?oc=5",
+              "title": "Embedding Informality in Human Rights Due Diligence - Völkerrechtsblog",
+              "summary": null,
+              "timestamp": "2025-10-29T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Völkerrechtsblog",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZWZUcW9tVHoyb3MtRGRUU05HcllXZXBLWG52ZkdMWUF6bmE0WFNSWmIwSnBNLXJWVHdOS2gwc2tiTEcyUGJXZHVvd1VyOHgyeWkyODZtTkhWQ001Ny1kWS1kSkZCRnl1NTl1VTk2aGY4TUFESjdWU0x2TWZ2MzVGYUN4RFEwXzNnT1E?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSWNydDhKX3hzczFKNk85TGpWNV9pb085QVJ0M3VRdVJuelVNbkdDWUJMb1ZiRFctUnNqWWcwUFJ0Ujg2LWlxMXhlRXo4QmpEa1R5NnVPUlJlQVF5aF9DeEFrNTZYR2VPNlhIWGdYb2J1OEljdnlXYjI2TXhHb2ZrU255M3Zha2VEWHJQZXk1YTg0RDc1Rm16bTJVMkh1ZnhjZ1NGVlRiOGQ1N2w2d0lVUjZEMGpSVmpmNVZEX1hnSUQ0VzdCcjlObWkwTWZua3JmWXFIWHhGb0hoaEdJaHFYbER1WnkwOW5QdTlRSHpsRlRwUQ?oc=5",
+              "title": "ESG Due Diligence in Supply Chains: Is Your Company Ready for the German Supply Chain Act? - Sustainalytics",
+              "summary": null,
+              "timestamp": "2022-06-23T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Sustainalytics",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSWNydDhKX3hzczFKNk85TGpWNV9pb085QVJ0M3VRdVJuelVNbkdDWUJMb1ZiRFctUnNqWWcwUFJ0Ujg2LWlxMXhlRXo4QmpEa1R5NnVPUlJlQVF5aF9DeEFrNTZYR2VPNlhIWGdYb2J1OEljdnlXYjI2TXhHb2ZrU255M3Zha2VEWHJQZXk1YTg0RDc1Rm16bTJVMkh1ZnhjZ1NGVlRiOGQ1N2w2d0lVUjZEMGpSVmpmNVZEX1hnSUQ0VzdCcjlObWkwTWZua3JmWXFIWHhGb0hoaEdJaHFYbER1WnkwOW5QdTlRSHpsRlRwUQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtVkZRcFBaMU5HeFJsS2JNbzhDUWVFTkxja0RzaHFRWTZXbzJNWHFCOHdHbEhxSVNfRk1FSkt0dkdId240RVRady1kQ1hlVmpVM2k1T2gyNW9jNENNUVFwMGZzOElTSEduelg3YTJidEdtbnJw?oc=5",
+              "title": "The German Supply Chain Act (SCDDA) - Z2Data",
+              "summary": null,
+              "timestamp": "2023-03-07T08:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Z2Data",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtVkZRcFBaMU5HeFJsS2JNbzhDUWVFTkxja0RzaHFRWTZXbzJNWHFCOHdHbEhxSVNfRk1FSkt0dkdId240RVRady1kQ1hlVmpVM2k1T2gyNW9jNENNUVFwMGZzOElTSEduelg3YTJidEdtbnJw?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHgwWXpPYWJnUkNVRTdYYVBBTUhmbHB2MDJWZ1BCU2xUUDBmQXFIRGo1WFVaa3g4Tl8xUmozalNyckllZ25fYWNoUzlEc2doQ21HYWlndHlCejhxNzhQOE9DRFJMbktZbTNCVms3dlRhU2xobW05ek5DU3ZUMnZucjBBNjVLLTlZeHJpTGlLNVhGX051QUJmTDQwaVVkMzRkbnoyMlZmOVByX1VsSVNodGNCMHhGZw?oc=5",
+              "title": "Volkswagen overhauls human rights due diligence in materials supply chain - Supply Chain Dive",
+              "summary": null,
+              "timestamp": "2023-07-20T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Supply Chain Dive",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHgwWXpPYWJnUkNVRTdYYVBBTUhmbHB2MDJWZ1BCU2xUUDBmQXFIRGo1WFVaa3g4Tl8xUmozalNyckllZ25fYWNoUzlEc2doQ21HYWlndHlCejhxNzhQOE9DRFJMbktZbTNCVms3dlRhU2xobW05ek5DU3ZUMnZucjBBNjVLLTlZeHJpTGlLNVhGX051QUJmTDQwaVVkMzRkbnoyMlZmOVByX1VsSVNodGNCMHhGZw?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeDAxR2ZFWlk0R2tXM0poYllNQUZ5X08zTVFNcndTZklIQnpFWkJYcXBNNkQ3dzdVSmdYTHR0cFdJRTF3Z2E2WHg2Ui1jRXE1MUpDdmRRYV9hTGYxaEt5UzFvaFlUY04zSHM2QWpuV25ydVBHX3FtUGpsWVpJMkRiTFJuYUstYS1BdndMZkpqSTVPWXlxYWJUN3lQNjdLTnRGNEHSAaIBQVVfeXFMTXVhbGthaXVMZjZlTDZtUTY4T2F3UVlWOXJnejdUOWNQUEh0a2Vwc0RVQ0pwaWlHMHhtdEItb2ktREp4bnlBWkxJTTJJbUZUUURtU0RONVB2ZFVKZkZtclQ3clZLYTFpb3B2M1c1cG85YWdKUFlYNDRDZFBJUXA1MDVQaGZuVHVDNk5Dd0Z1Y2pjREVra2JtMzFhOURnb2dqTWZB?oc=5",
+              "title": "What does the German Supply Chain Act bring to Africa? - DW.com",
+              "summary": null,
+              "timestamp": "2023-06-23T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "DW.com",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeDAxR2ZFWlk0R2tXM0poYllNQUZ5X08zTVFNcndTZklIQnpFWkJYcXBNNkQ3dzdVSmdYTHR0cFdJRTF3Z2E2WHg2Ui1jRXE1MUpDdmRRYV9hTGYxaEt5UzFvaFlUY04zSHM2QWpuV25ydVBHX3FtUGpsWVpJMkRiTFJuYUstYS1BdndMZkpqSTVPWXlxYWJUN3lQNjdLTnRGNEHSAaIBQVVfeXFMTXVhbGthaXVMZjZlTDZtUTY4T2F3UVlWOXJnejdUOWNQUEh0a2Vwc0RVQ0pwaWlHMHhtdEItb2ktREp4bnlBWkxJTTJJbUZUUURtU0RONVB2ZFVKZkZtclQ3clZLYTFpb3B2M1c1cG85YWdKUFlYNDRDZFBJUXA1MDVQaGZuVHVDNk5Dd0Z1Y2pjREVra2JtMzFhOURnb2dqTWZB?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMEdoNVBOLVpQR0xoekdidjh2ZUxmRElYUjFQUFFkYWVuMEwyV3JudWQyY1Q4clR3aW1vWFlGRlRmMUxFYUpwS1R0czFrMmU1dk8tNHBQeWJYVEl6UlIzTElEbGNkNVNaRFhTNFpkTWlDeXprYVV5eG9uZWFwVDI3SzA3T2VqTU9VdUpkOElGN0pCUmxHWklKaW5VX2E4UHhkb19SQUFpRHJwTUM2TlhlbVVSVWdfdHgyRkJ4VDhQdmxielZJSmZndldrOWlTX3paRW5zN1BEWWdwdjRKN3VUY2hiLXBMVVZKTmc?oc=5",
+              "title": "Navigating the new scope of the German Supply Chain Act and looking ahead for the EU - Freshfields",
+              "summary": null,
+              "timestamp": "2024-02-07T08:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Freshfields",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMEdoNVBOLVpQR0xoekdidjh2ZUxmRElYUjFQUFFkYWVuMEwyV3JudWQyY1Q4clR3aW1vWFlGRlRmMUxFYUpwS1R0czFrMmU1dk8tNHBQeWJYVEl6UlIzTElEbGNkNVNaRFhTNFpkTWlDeXprYVV5eG9uZWFwVDI3SzA3T2VqTU9VdUpkOElGN0pCUmxHWklKaW5VX2E4UHhkb19SQUFpRHJwTUM2TlhlbVVSVWdfdHgyRkJ4VDhQdmxielZJSmZndldrOWlTX3paRW5zN1BEWWdwdjRKN3VUY2hiLXBMVVZKTmc?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdEWTZBVUdaOEpzWTZPQ0dCQzVlSGsySF83Y2hVdFFnaWdLM2xSbmxBVEsxVnQwSmZuWm44WWc1UUNMczBlZUgxR2dqaE5MQ29JSkIwYloydFVjR2tfc2d4eWgzZmVYdXJuY1QzQUJ6aGhEd3ZiaUNQR2VnTnpjR3BB?oc=5",
+              "title": "German Supply Chain Act to be abolished - Pinsent Masons",
+              "summary": null,
+              "timestamp": "2025-04-22T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Pinsent Masons",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdEWTZBVUdaOEpzWTZPQ0dCQzVlSGsySF83Y2hVdFFnaWdLM2xSbmxBVEsxVnQwSmZuWm44WWc1UUNMczBlZUgxR2dqaE5MQ29JSkIwYloydFVjR2tfc2d4eWgzZmVYdXJuY1QzQUJ6aGhEd3ZiaUNQR2VnTnpjR3BB?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2Q5RWNrOE9WTkI1SW1wRUwwX05aQWRCWkc2N0dvaFctUkJFWVdnR0doOEdWLTFqTDBWN3JLcGM1V1N0NXA2elBsaW1WOWpfQ0k1V0pUSUVRaXhOWXhwYXZaVjRXTVdmRXg3QkZqWlhna0JnZXRiMm5EeHdRVTVZQg?oc=5",
+              "title": "German supply chain law comes into force - European Coalition for Corporate Justice - ECCJ",
+              "summary": null,
+              "timestamp": "2023-01-10T08:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "European Coalition for Corporate Justice - ECCJ",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2Q5RWNrOE9WTkI1SW1wRUwwX05aQWRCWkc2N0dvaFctUkJFWVdnR0doOEdWLTFqTDBWN3JLcGM1V1N0NXA2elBsaW1WOWpfQ0k1V0pUSUVRaXhOWXhwYXZaVjRXTVdmRXg3QkZqWlhna0JnZXRiMm5EeHdRVTVZQg?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4VGlONkxhTDVkVkRJZ3Z3V0NaakNWcDh5Z1M3LWE5MlVEYVNNYWRsX0tsMXRCRFBXNEVXa3lxdENaZDZXTml3TnEwTDg?oc=5",
+              "title": "Why environmental due diligence matters in minerals supply chain : the case of Cerro Mataso, Colombia - Germanwatch e.V.",
+              "summary": null,
+              "timestamp": "2021-02-08T08:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Germanwatch e.V.",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4VGlONkxhTDVkVkRJZ3Z3V0NaakNWcDh5Z1M3LWE5MlVEYVNNYWRsX0tsMXRCRFBXNEVXa3lxdENaZDZXTml3TnEwTDg?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOEpyRWxYaml6SUd0YUpTZ0VxSVJrbzFvalpHSVlyVUlvUWdsOXlkQjJuUVAzX3VtM0V2M0Z6N1d0OG1rS3NNMGFOSXQ1UXZsMnJBanFNMzB1VHdLbHpHT1pOTHRfb1k0YWNHdTZmUU9Wdkc0QXlkTzVhN3RpTS12Q28xM1FiYl8weUdTTkljNnZzcWU4YWVMNl9kMXlLSVBjZ0RvSlFBYWpjX2JhaElKakJ2c2hmc2RBZUdzR2s2SzN0THc4NjNTMk5xZzZWdw?oc=5",
+              "title": "From law to action: New centre to strengthen workers’ rights through human rights due diligence laws - IndustriALL Global Union",
+              "summary": null,
+              "timestamp": "2025-03-20T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "IndustriALL Global Union",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOEpyRWxYaml6SUd0YUpTZ0VxSVJrbzFvalpHSVlyVUlvUWdsOXlkQjJuUVAzX3VtM0V2M0Z6N1d0OG1rS3NNMGFOSXQ1UXZsMnJBanFNMzB1VHdLbHpHT1pOTHRfb1k0YWNHdTZmUU9Wdkc0QXlkTzVhN3RpTS12Q28xM1FiYl8weUdTTkljNnZzcWU4YWVMNl9kMXlLSVBjZ0RvSlFBYWpjX2JhaElKakJ2c2hmc2RBZUdzR2s2SzN0THc4NjNTMk5xZzZWdw?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSXJKa0pJUlJ4Q0I5YVBwSWdZWG5hNGFIZkVfN3MwWFZURTc1R3ZDRVotVDB2ODhtYl8zd0tOTVRrVGg0ZzFhLWMtU1lraXcwX21XM0l6eHE5TnBfV1NqZVcwbjhTaGdURldibVIxcVY3N3diRERJcVE3VF9QS3dmTG9NaTg5SE11YmVTVVM1MGsyNzdWYmI0bTkyNmI4ZHRob3RSeG54X3F6aHNfLWVoUTRsb2xLb2ZjSVdWdHJrM2dhWDhwTHMybTBRdzdoNUhoSGZOTWs5QjVKQjkyV1U4?oc=5",
+              "title": "Navigating Legal Complexities in Cross-Border Supply Chain Investigations - Freshfields",
+              "summary": null,
+              "timestamp": "2024-12-19T08:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Freshfields",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSXJKa0pJUlJ4Q0I5YVBwSWdZWG5hNGFIZkVfN3MwWFZURTc1R3ZDRVotVDB2ODhtYl8zd0tOTVRrVGg0ZzFhLWMtU1lraXcwX21XM0l6eHE5TnBfV1NqZVcwbjhTaGdURldibVIxcVY3N3diRERJcVE3VF9QS3dmTG9NaTg5SE11YmVTVVM1MGsyNzdWYmI0bTkyNmI4ZHRob3RSeG54X3F6aHNfLWVoUTRsb2xLb2ZjSVdWdHJrM2dhWDhwTHMybTBRdzdoNUhoSGZOTWs5QjVKQjkyV1U4?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal9WUzdXQmZUUXBrYjhoUjdfejRjVF9fUzRYSnFnc3FPRmt6RHFRWW5HOURpT3cyUEw1aVVYazYwd095RHU0LUd2RmdoMnhJY1N6NHpaUV9pNmZYZlJ3QUlPRWdYUEU2cENtZFFuSng4bGZLR1ZMa2NZd1o4N1ViRXo5S0RFQkVOaEtFcG9lb0I2NFJpMWFvTURETUJCMjJXUVpuZzU0dG5Pdkt1TXdQLXJobUpFVHhHcTVVZDFKMGhHd2g5aHV1TXRTVQ?oc=5",
+              "title": "Child Labor Investigation at Tyson Foods, Inc.: Is Supply Chain Due Diligence the Next Step? - Jurist.org",
+              "summary": null,
+              "timestamp": "2023-12-06T08:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Jurist.org",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal9WUzdXQmZUUXBrYjhoUjdfejRjVF9fUzRYSnFnc3FPRmt6RHFRWW5HOURpT3cyUEw1aVVYazYwd095RHU0LUd2RmdoMnhJY1N6NHpaUV9pNmZYZlJ3QUlPRWdYUEU2cENtZFFuSng4bGZLR1ZMa2NZd1o4N1ViRXo5S0RFQkVOaEtFcG9lb0I2NFJpMWFvTURETUJCMjJXUVpuZzU0dG5Pdkt1TXdQLXJobUpFVHhHcTVVZDFKMGhHd2g5aHV1TXRTVQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSm11dzZUdGs4b1VSRkhUOUNTWDhmUnFzcXVtbkxTN2gydXN2bXFUYWdGMm1GT3BHekRhUUd6OWstanRocGFNYld5NUZXLWRoNGJFQ0l3QkE3dDJpdGFZZzEya0d6bGlkY3NWZTlZcXFPUzROLXFueWRCenVBMWd2RWlSMGxSczJfSGx2cTFTMXk2M215dHhpT2NDU0xpUkxJazhOc3dkMEJkeWxpRU5KU2ZDNmR2UGM1OXJUVjlfYWMwRGs?oc=5",
+              "title": "Mandatory supply chain due diligence: Canada pledges sweeping reforms to forced labour and child labour laws - Borden Ladner Gervais LLP (BLG)",
+              "summary": null,
+              "timestamp": "2025-01-21T08:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Borden Ladner Gervais LLP (BLG)",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSm11dzZUdGs4b1VSRkhUOUNTWDhmUnFzcXVtbkxTN2gydXN2bXFUYWdGMm1GT3BHekRhUUd6OWstanRocGFNYld5NUZXLWRoNGJFQ0l3QkE3dDJpdGFZZzEya0d6bGlkY3NWZTlZcXFPUzROLXFueWRCenVBMWd2RWlSMGxSczJfSGx2cTFTMXk2M215dHhpT2NDU0xpUkxJazhOc3dkMEJkeWxpRU5KU2ZDNmR2UGM1OXJUVjlfYWMwRGs?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3JqNUlGU3ZuZ2NyaVBhU2Y5SnNoczMxRnlYWUo5OThZd1VKT0tObUNWcXhOTHE1MUZvMDN4aUQwaFQ3eU9seEEtUjBNT00zT1pvVlkxQ2YzenBSS2xyeEFJYVNBcUtmQzRNTEF0LWt6YUN2R0J6MTR6eHJaNUtYMWt4VFJNZw?oc=5",
+              "title": "End-of-Year Recap on Major Regulations of 2023 - Z2Data",
+              "summary": null,
+              "timestamp": "2023-12-21T08:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Z2Data",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3JqNUlGU3ZuZ2NyaVBhU2Y5SnNoczMxRnlYWUo5OThZd1VKT0tObUNWcXhOTHE1MUZvMDN4aUQwaFQ3eU9seEEtUjBNT00zT1pvVlkxQ2YzenBSS2xyeEFJYVNBcUtmQzRNTEF0LWt6YUN2R0J6MTR6eHJaNUtYMWt4VFJNZw?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWk5fT0lydC11X3ZuTzJ0Z2RZWVhBdjY2eGVfUVJFVXo4TXpGNVV2VnJvUUNEeWtjRmVqMXBYbkJ4R2tNaTBsY2xPOU43OTNYbjlscENEYkIzSXUyS21QSkIzTVdMQ3FqdFZfY1NvNmdJcVZ3dThQaUswelU5LTM3ZFBEZXlJYUdXM3VhN0E2Q2x3cWljT25CaC1KNG52ZDFUNElCMTB6Q3IxcTQ1dG1kcEJvYUFldVZLcHgxZjhSd2ZWVGlRdHQ4QTRhRWd3OFB2TTNuRHE3MnlqMUMybG9uR2RuaHFxTmRMRUx2YmYzXzRaeW9yaXFBNHp2WUxTVElUUG9NRzR1VUV0OUlaNktkNG5WWGZBZEcycFduRzV0QQ?oc=5",
+              "title": "German Regulator Highlights Antitrust Risks Associated With The Use Of Industry Initiatives For Supply Chain Due Diligence - Legal 500",
+              "summary": null,
+              "timestamp": "2026-09-24T07:22:07.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Legal 500",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWk5fT0lydC11X3ZuTzJ0Z2RZWVhBdjY2eGVfUVJFVXo4TXpGNVV2VnJvUUNEeWtjRmVqMXBYbkJ4R2tNaTBsY2xPOU43OTNYbjlscENEYkIzSXUyS21QSkIzTVdMQ3FqdFZfY1NvNmdJcVZ3dThQaUswelU5LTM3ZFBEZXlJYUdXM3VhN0E2Q2x3cWljT25CaC1KNG52ZDFUNElCMTB6Q3IxcTQ1dG1kcEJvYUFldVZLcHgxZjhSd2ZWVGlRdHQ4QTRhRWd3OFB2TTNuRHE3MnlqMUMybG9uR2RuaHFxTmRMRUx2YmYzXzRaeW9yaXFBNHp2WUxTVElUUG9NRzR1VUV0OUlaNktkNG5WWGZBZEcycFduRzV0QQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOGhvYWUxRm9yUnJ2VzVCQlRDMXhySS1aYlptcjJvWnktdkJWd1c5T3R5QVBYd2IxZjVORlFNNHdFY1NnTmJ2a0ZEaTNjemw0bF90ZEU4RmxJV3hvQjlyYkg4aHJPOWRaaVlmeHlKVEMxU3EycHhZOS1FaWlKQ3JXbklQVWdTM2hzcXJ6TGtBcUJrcmhsSzlXYkY1elRXX2h5V3c?oc=5",
+              "title": "New rules threaten German investments in Xinjiang - www.politico.eu",
+              "summary": null,
+              "timestamp": "2021-05-17T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "www.politico.eu",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOGhvYWUxRm9yUnJ2VzVCQlRDMXhySS1aYlptcjJvWnktdkJWd1c5T3R5QVBYd2IxZjVORlFNNHdFY1NnTmJ2a0ZEaTNjemw0bF90ZEU4RmxJV3hvQjlyYkg4aHJPOWRaaVlmeHlKVEMxU3EycHhZOS1FaWlKQ3JXbklQVWdTM2hzcXJ6TGtBcUJrcmhsSzlXYkY1elRXX2h5V3c?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VY05ZcE9ITkRzNnpKMGpzRHcxZ0JpYXpHUG1RZ0ZCTkpDMmhsb1pKN1ZrQ2ktQ0w2NnF6YWNuZGhxNEY5RXhTZk9hSmdGajNSYUJ5bUdRLTBabEtHV1I4blI4Y3QwOUVuMnh5Q0xNY1FYNjA?oc=5",
+              "title": "EU legislation to overtake Germany supply chain law - Börsen-Zeitung",
+              "summary": null,
+              "timestamp": "2024-09-23T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Börsen-Zeitung",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VY05ZcE9ITkRzNnpKMGpzRHcxZ0JpYXpHUG1RZ0ZCTkpDMmhsb1pKN1ZrQ2ktQ0w2NnF6YWNuZGhxNEY5RXhTZk9hSmdGajNSYUJ5bUdRLTBabEtHV1I4blI4Y3QwOUVuMnh5Q0xNY1FYNjA?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRXdoZjFQLS1ZUWZiM1g0X0V0UnVZNzFMcGpIZEk2dGdXNzNKbUJPbVhhVzVJLTZ0anUyd1lLZC16ZHUxa1Zjdy1Ic245VjNRSlJEZW9KN1ZzTkVJTE1wbHhCTXlZSGJ5NTNSTHdqTXJPOFo3UDR3Q19kMkttRjEyVUhLVzVFdkMzcWcyWHUtVjNlcU1CZmdRZWZuaDBjVllJTmc4U0NkWjExVEhKT2JXQ1hWMnRNVmYzOU5ncUhVeWdzdk14UHR3Zm93?oc=5",
+              "title": "EHI-Statement: Lieferkettengesetz entschärft – was bedeutet das für den Handel? - stores+shops",
+              "summary": null,
+              "timestamp": "2025-12-11T08:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "stores+shops",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRXdoZjFQLS1ZUWZiM1g0X0V0UnVZNzFMcGpIZEk2dGdXNzNKbUJPbVhhVzVJLTZ0anUyd1lLZC16ZHUxa1Zjdy1Ic245VjNRSlJEZW9KN1ZzTkVJTE1wbHhCTXlZSGJ5NTNSTHdqTXJPOFo3UDR3Q19kMkttRjEyVUhLVzVFdkMzcWcyWHUtVjNlcU1CZmdRZWZuaDBjVllJTmc4U0NkWjExVEhKT2JXQ1hWMnRNVmYzOU5ncUhVeWdzdk14UHR3Zm93?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92VVRBN2NPc2cyVTVCQTc0NUNTTndSdXVLZm5Ka1B4dFJIanpWb1JvMC13UzQ2dXpYU2s5UzRnWmdZZnNpSjFYbkhaZ0RMM0Vzd1AxNDJR?oc=5",
+              "title": "Der große Streik am Montag wird wohl dafür sorgen, dass auf den Straßen deutlich mehr los ist - und damit auch Probleme für den Güterverkehr entstehen. Darum hat das Brandenburger Verkehrsministerium das Sonntagsfahrverbot für LKW auf Autobahnen - Instagram",
+              "summary": null,
+              "timestamp": "2023-03-25T07:00:00.000Z",
+              "foundAt": "2026-12-28T16:00:26.726Z",
+              "location": null,
+              "category": "Operational Disruption",
+              "severity": "high",
+              "source": "Instagram",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92VVRBN2NPc2cyVTVCQTc0NUNTTndSdXVLZm5Ka1B4dFJIanpWb1JvMC13UzQ2dXpYU2s5UzRnWmdZZnNpSjFYbkhaZ0RMM0Vzd1AxNDJR?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVlMRG53R0gzY3lmZzFDX3pBekhfV0U3OFhLSFFpR0RyelVsQmpiY0NRUjJGb0FDejJmRXo3OXJVU1VVY0RNQS1sTjRTSEw4RW9adGhpNG5MWV9SQy0yeVUteDdMRV9wb012YXFDUjFHRlZHX3YxSy1Vd3A2Szk4aUNpb0pmOXM?oc=5",
+              "title": "Lieferkettensorgfaltspflichtengesetz und Betriebsrat: Neue Unterrichtungspflichten und Mitbestimmungsrechte - Expertenforum Arbeitsrecht",
+              "summary": null,
+              "timestamp": "2021-07-01T07:00:00.000Z",
+              "foundAt": "2026-12-27T22:00:15.072Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Expertenforum Arbeitsrecht",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVlMRG53R0gzY3lmZzFDX3pBekhfV0U3OFhLSFFpR0RyelVsQmpiY0NRUjJGb0FDejJmRXo3OXJVU1VVY0RNQS1sTjRTSEw4RW9adGhpNG5MWV9SQy0yeVUteDdMRV9wb012YXFDUjFHRlZHX3YxSy1Vd3A2Szk4aUNpb0pmOXM?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
             {
               "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcm5xeFhIczBoQlVvYU5tRHp5V0hXU1FzYS05M2Q1YmpqRVJPU0lYRlEyck13N01RQlRVaXpLMmU5aGJrbGxiV3U0VjdnTlRIRWpEcURRUTlSRnc5Z191WEhRYkt2WXFwb1dDQ0taOFRkSkZxQ0w3Y3FBZ093eHBCMl9mNlM1NjVDc1dGSFg2UXRWZE1iU0tNZzRiYVdZTVh1YVBmdjMxNl9zNlZHRmhKb3pwU05rRUpQbWkyWmhRREsxX0xpRkFYZkVZRTdvSDE2Z05WMXp3?oc=5",
               "title": "Nach drei Streiktagen erkämpfen sich die Mitarbeiter hohe Abfindungen - Merkur.de",
@@ -30844,9 +31363,9 @@
       {
         "id": "fraud-watch:briefing",
         "sourceProject": "Fraud Watch",
-        "timestamp": "2026-12-27T16:44:18.996Z",
+        "timestamp": "2026-12-28T21:11:43.569Z",
         "title": "Fraud Watch simulation state changed",
-        "summary": "Synthetic simulation day 96 contains 26 candidate methods of operation and 3 open investigations.",
+        "summary": "Synthetic simulation day 97 contains 26 candidate methods of operation and 0 open investigations.",
         "category": "risk-intelligence",
         "importance": "medium",
         "evidenceType": "SIMULATION",
@@ -30875,22 +31394,22 @@
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
           ],
-          "retrievedAt": "2026-12-27T16:44:18.996Z",
+          "retrievedAt": "2026-12-28T21:11:43.569Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp simulation day 96, 18:00:00",
+          "freshness": "source timestamp simulation day 97, 06:00:00",
           "changedRecords": [
+            "MO-0173",
             "MO-0174",
-            "MO-0175",
-            "MO-0173"
+            "MO-0175"
           ]
         },
         "details": {
           "simulation": {
-            "day": 96,
-            "timeOfDay": "18:00:00",
+            "day": 97,
+            "timeOfDay": "06:00:00",
             "activeSignals": 2,
-            "openInvestigations": 3,
+            "openInvestigations": 0,
             "totalCases": 175
           },
           "candidates": [
@@ -31693,7 +32212,7 @@
             },
             {
               "id": "MO-0173",
-              "status": "NEW",
+              "status": "DISMISSED",
               "classification": "POTENTIAL_NEW_MO",
               "confidenceBand": "WATCH",
               "noveltyScore": 64,
@@ -31777,7 +32296,7 @@
             },
             {
               "id": "MO-0174",
-              "status": "NEW",
+              "status": "DISMISSED",
               "classification": "KNOWN_MO",
               "confidenceBand": "MINIMAL",
               "noveltyScore": 5,
@@ -31835,9 +32354,9 @@
             },
             {
               "id": "MO-0175",
-              "status": "NEW",
+              "status": "DISMISSED",
               "classification": "KNOWN_MO",
-              "confidenceBand": "ELEVATED",
+              "confidenceBand": "MINIMAL",
               "noveltyScore": 5,
               "signature": "DUPLICATE_ASSET_ID+EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
               "entities": {
@@ -31859,6 +32378,10 @@
                 {
                   "t": 8253300,
                   "type": "EQUIPMENT_CARRIER_MISMATCH"
+                },
+                {
+                  "t": 8276400,
+                  "type": "ROUTE_DEVIATION"
                 }
               ],
               "evidence": [
@@ -31888,6 +32411,15 @@
                   "at": 8253300,
                   "facilityId": "FAC-002",
                   "facilityName": "South Gate"
+                },
+                {
+                  "signalId": "SIG-005654",
+                  "signalType": "ROUTE_DEVIATION",
+                  "contribution": 1.4,
+                  "reliability": 0.7,
+                  "at": 8276400,
+                  "facilityId": "FAC-002",
+                  "facilityName": "South Gate"
                 }
               ]
             }
@@ -31899,9 +32431,9 @@
       {
         "id": "shadow-network:briefing",
         "sourceProject": "Shadow Network",
-        "timestamp": "2026-12-27T16:44:18.996Z",
+        "timestamp": "2026-12-28T21:11:43.569Z",
         "title": "Shadow Network synthetic snapshot changed",
-        "summary": "Synthetic network day 97 was refreshed: 0 incidents and 0 verdicts are recorded in the latest state.",
+        "summary": "Synthetic network day 98 was refreshed: 0 incidents and 0 verdicts are recorded in the latest state.",
         "category": "risk-intelligence",
         "importance": "low",
         "evidenceType": "SIMULATION",
@@ -31924,17 +32456,17 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
           ],
-          "retrievedAt": "2026-12-27T16:44:18.996Z",
+          "retrievedAt": "2026-12-28T21:11:43.569Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-27T10:29:27.953Z",
+          "freshness": "source timestamp 2026-12-28T11:50:27.940Z",
           "changedRecords": [
             "snapshot"
           ]
         },
         "details": {
-          "day": 97,
-          "generatedAt": "2026-12-27T10:29:27.953Z",
+          "day": 98,
+          "generatedAt": "2026-12-28T11:50:27.940Z",
           "incidents": [],
           "verdicts": [],
           "carrierCount": 120,
@@ -31946,9 +32478,9 @@
       {
         "id": "eu-ai-act-scanner:briefing",
         "sourceProject": "EU AI Act Scanner",
-        "timestamp": "2026-12-21T19:37:06.144Z",
+        "timestamp": "2026-12-28T21:11:43.569Z",
         "title": "Official EU AI monitoring completed",
-        "summary": "12 official source change records require human review. No compliance rule was rewritten by MESH.",
+        "summary": "13 official source change records require human review. No compliance rule was rewritten by MESH.",
         "category": "risk-intelligence",
         "importance": "high",
         "evidenceType": "OFFICIAL_SOURCE",
@@ -31977,10 +32509,10 @@
             "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-monitor.json",
             "https://raw.githubusercontent.com/Jeevan-0508/eu-ai-act-scanner/main/data/regulatory-changes.jsonl"
           ],
-          "retrievedAt": "2026-12-21T19:37:06.144Z",
+          "retrievedAt": "2026-12-28T21:11:43.569Z",
           "status": "OFFICIAL",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-21T16:38:59.152Z",
+          "freshness": "source timestamp 2026-12-28T17:29:57.073Z",
           "changedRecords": [
             "eu-ai-act-commission-framework"
           ]
@@ -32002,8 +32534,8 @@
               "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
               "status": "REVIEW_REQUIRED",
               "httpStatus": 200,
-              "contentHash": "a230e50a4073e377944a4695d53663b125cc406169146d247da250a8b7559a20",
-              "retrievedAt": "2026-12-21T16:38:59.152263+00:00"
+              "contentHash": "dddb2864c8311a83a198a4152f89528edbb8b8b5ba8df568e7c60466159d0579",
+              "retrievedAt": "2026-12-28T17:29:57.073545+00:00"
             }
           ],
           "changes": [
@@ -32114,6 +32646,15 @@
               "review_status": "REVIEW_REQUIRED",
               "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
               "source_id": "eu-ai-act-commission-framework"
+            },
+            {
+              "current_hash": "dddb2864c8311a83a198a4152f89528edbb8b8b5ba8df568e7c60466159d0579",
+              "kind": "IMPLEMENTATION_INFORMATION",
+              "previous_hash": "a230e50a4073e377944a4695d53663b125cc406169146d247da250a8b7559a20",
+              "retrieved_at": "2026-12-28T17:29:57.073545+00:00",
+              "review_status": "REVIEW_REQUIRED",
+              "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
+              "source_id": "eu-ai-act-commission-framework"
             }
           ],
           "label": "OFFICIAL SOURCE MONITOR — REVIEW_REQUIRED is not a legal conclusion"
@@ -32123,7 +32664,7 @@
       {
         "id": "risk-ring:briefing",
         "sourceProject": "Risk Ring",
-        "timestamp": "2026-12-21T19:37:06.144Z",
+        "timestamp": "2026-12-28T21:11:43.569Z",
         "title": "Risk Ring synthetic analysis changed",
         "summary": "Synthetic analysis contains 30 alerts across 20 rings; graph recovery covers 20 of 20 synthetic rings.",
         "category": "risk-intelligence",
@@ -32158,7 +32699,7 @@
             "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/metrics.json",
             "https://raw.githubusercontent.com/Jeevan-0508/risk-ring/main/data/graph_metrics.json"
           ],
-          "retrievedAt": "2026-12-21T19:37:06.144Z",
+          "retrievedAt": "2026-12-28T21:11:43.569Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
           "freshness": "timestamp not supplied by source",
@@ -32177,27 +32718,27 @@
               "test_rows": 6112
             },
             "logistic_regression": {
-              "precision": 0.7824,
+              "precision": 0.7402,
               "recall": 1,
-              "f1": 0.8779,
-              "roc_auc": 0.9994,
-              "pr_auc": 0.9621
+              "f1": 0.8507,
+              "roc_auc": 0.9993,
+              "pr_auc": 0.9594
             },
             "xgboost": {
-              "precision": 0.7937,
+              "precision": 0.7772,
               "recall": 0.9934,
-              "f1": 0.8824,
+              "f1": 0.8721,
               "roc_auc": 0.9998,
-              "pr_auc": 0.994
+              "pr_auc": 0.9928
             }
           },
           "graphMetrics": {
             "seed_percentile": 0.95,
-            "subgraph_nodes": 2102,
-            "subgraph_edges": 10335,
-            "communities_detected": 229,
-            "avg_ring_recall": 0.775,
-            "avg_ring_precision": 0.765,
+            "subgraph_nodes": 2103,
+            "subgraph_edges": 10200,
+            "communities_detected": 217,
+            "avg_ring_recall": 0.774,
+            "avg_ring_precision": 0.737,
             "rings_recovered_ge_30pct": 20,
             "total_true_rings": 20,
             "per_ring": [
@@ -32205,9 +32746,9 @@
                 "ring_id": "010",
                 "typology": "layering",
                 "recall": 1,
-                "precision": 0.714,
+                "precision": 0.556,
                 "true_size": 5,
-                "matched_community_size": 7
+                "matched_community_size": 9
               },
               {
                 "ring_id": "015",
@@ -32221,17 +32762,17 @@
                 "ring_id": "007",
                 "typology": "layering",
                 "recall": 1,
-                "precision": 1,
+                "precision": 0.545,
                 "true_size": 6,
-                "matched_community_size": 6
+                "matched_community_size": 11
               },
               {
                 "ring_id": "013",
                 "typology": "layering",
                 "recall": 0.833,
-                "precision": 0.5,
+                "precision": 0.556,
                 "true_size": 6,
-                "matched_community_size": 10
+                "matched_community_size": 9
               },
               {
                 "ring_id": "000",
@@ -32245,9 +32786,9 @@
                 "ring_id": "004",
                 "typology": "layering",
                 "recall": 0.833,
-                "precision": 0.714,
+                "precision": 0.833,
                 "true_size": 6,
-                "matched_community_size": 7
+                "matched_community_size": 6
               },
               {
                 "ring_id": "008",
@@ -32276,26 +32817,26 @@
               {
                 "ring_id": "012",
                 "typology": "smurfing",
-                "recall": 0.444,
-                "precision": 0.333,
+                "recall": 0.333,
+                "precision": 0.375,
                 "true_size": 9,
-                "matched_community_size": 12
+                "matched_community_size": 8
               },
               {
                 "ring_id": "009",
                 "typology": "smurfing",
                 "recall": 0.455,
-                "precision": 0.833,
+                "precision": 0.455,
                 "true_size": 11,
-                "matched_community_size": 6
+                "matched_community_size": 11
               },
               {
                 "ring_id": "019",
                 "typology": "layering",
                 "recall": 0.833,
-                "precision": 1,
+                "precision": 0.714,
                 "true_size": 6,
-                "matched_community_size": 5
+                "matched_community_size": 7
               },
               {
                 "ring_id": "017",
@@ -32309,17 +32850,17 @@
                 "ring_id": "006",
                 "typology": "smurfing",
                 "recall": 0.5,
-                "precision": 0.545,
+                "precision": 0.6,
                 "true_size": 12,
-                "matched_community_size": 11
+                "matched_community_size": 10
               },
               {
                 "ring_id": "011",
                 "typology": "round_trip",
                 "recall": 1,
-                "precision": 0.5,
+                "precision": 1,
                 "true_size": 4,
-                "matched_community_size": 8
+                "matched_community_size": 4
               },
               {
                 "ring_id": "002",
@@ -32340,10 +32881,10 @@
               {
                 "ring_id": "003",
                 "typology": "smurfing",
-                "recall": 0.5,
-                "precision": 0.556,
+                "recall": 0.6,
+                "precision": 0.5,
                 "true_size": 10,
-                "matched_community_size": 9
+                "matched_community_size": 12
               },
               {
                 "ring_id": "018",
@@ -32365,64 +32906,6 @@
           },
           "alerts": [
             {
-              "tx_id": "T0016245",
-              "orig": "R004_hop1",
-              "dest": "R004_hop2",
-              "amount": 38019.52,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "004",
-              "typology": "layering",
-              "top_factors": [
-                {
-                  "feature": "amount",
-                  "shap_value": 5.7318
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.8553
-                },
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 2.6597
-                },
-                {
-                  "feature": "dest_fanin_prior",
-                  "shap_value": -1.452
-                }
-              ]
-            },
-            {
-              "tx_id": "T0014521",
-              "orig": "R016_hop1",
-              "dest": "R016_hop2",
-              "amount": 33489.89,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "016",
-              "typology": "layering",
-              "top_factors": [
-                {
-                  "feature": "amount",
-                  "shap_value": 6.3582
-                },
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.0054
-                },
-                {
-                  "feature": "near_threshold",
-                  "shap_value": 1.24
-                },
-                {
-                  "feature": "orig_tx_count_prior",
-                  "shap_value": 0.9261
-                }
-              ]
-            },
-            {
               "tx_id": "T0015610",
               "orig": "R013_hop1",
               "dest": "R013_hop2",
@@ -32435,48 +32918,164 @@
               "top_factors": [
                 {
                   "feature": "amount",
-                  "shap_value": 5.6879
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.3795
+                  "shap_value": 5.7384
                 },
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 2.6246
+                  "shap_value": 3.0233
                 },
                 {
-                  "feature": "dest_fanin_prior",
-                  "shap_value": -1.5061
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 2.5889
+                },
+                {
+                  "feature": "near_threshold",
+                  "shap_value": 1.1836
                 }
               ]
             },
             {
-              "tx_id": "T0017069",
-              "orig": "R002_loop0",
-              "dest": "R002_loop1",
-              "amount": 7137.04,
+              "tx_id": "T0016245",
+              "orig": "R004_hop1",
+              "dest": "R004_hop2",
+              "amount": 38019.52,
               "tx_type": "TRANSFER",
               "risk_score": 1,
               "is_fraud_ground_truth": 1,
-              "ring_id": "002",
-              "typology": "round_trip",
+              "ring_id": "004",
+              "typology": "layering",
               "top_factors": [
                 {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.916
-                },
-                {
                   "feature": "amount",
-                  "shap_value": 3.3873
+                  "shap_value": 5.6534
                 },
                 {
                   "feature": "dest_tx_count_prior",
-                  "shap_value": 3.2798
+                  "shap_value": 2.7338
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 2.6012
                 },
                 {
                   "feature": "near_threshold",
-                  "shap_value": 0.8565
+                  "shap_value": 1.3605
+                }
+              ]
+            },
+            {
+              "tx_id": "T0016252",
+              "orig": "R004_hop2",
+              "dest": "R004_hop3",
+              "amount": 35985.14,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "004",
+              "typology": "layering",
+              "top_factors": [
+                {
+                  "feature": "amount",
+                  "shap_value": 5.8146
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 2.9801
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 2.9781
+                },
+                {
+                  "feature": "near_threshold",
+                  "shap_value": 1.3214
+                }
+              ]
+            },
+            {
+              "tx_id": "T0018391",
+              "orig": "R016_hop2",
+              "dest": "R016_hop3",
+              "amount": 21267.59,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "016",
+              "typology": "layering",
+              "top_factors": [
+                {
+                  "feature": "amount",
+                  "shap_value": 5.0895
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.1514
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.0999
+                },
+                {
+                  "feature": "near_threshold",
+                  "shap_value": 0.7968
+                }
+              ]
+            },
+            {
+              "tx_id": "T0017875",
+              "orig": "R005_loop0",
+              "dest": "R005_loop1",
+              "amount": 5462.27,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "005",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "amount",
+                  "shap_value": 3.4328
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.3207
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.0585
+                },
+                {
+                  "feature": "near_threshold",
+                  "shap_value": 1.147
+                }
+              ]
+            },
+            {
+              "tx_id": "T0018023",
+              "orig": "R017_loop0",
+              "dest": "R017_loop1",
+              "amount": 7287.59,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "017",
+              "typology": "round_trip",
+              "top_factors": [
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 3.9913
+                },
+                {
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.7403
+                },
+                {
+                  "feature": "amount",
+                  "shap_value": 3.4059
+                },
+                {
+                  "feature": "near_threshold",
+                  "shap_value": 1.1422
                 }
               ]
             },
@@ -32493,48 +33092,77 @@
               "top_factors": [
                 {
                   "feature": "amount",
-                  "shap_value": 5.8173
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.2307
+                  "shap_value": 6.2007
                 },
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 2.7152
+                  "shap_value": 3.0837
                 },
                 {
-                  "feature": "dest_fanin_prior",
-                  "shap_value": -1.5061
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 1.5807
+                },
+                {
+                  "feature": "near_threshold",
+                  "shap_value": 0.8318
                 }
               ]
             },
             {
-              "tx_id": "T0017306",
-              "orig": "R005_loop1",
-              "dest": "R005_loop2",
-              "amount": 7156.25,
+              "tx_id": "T0016189",
+              "orig": "R004_hop0",
+              "dest": "R004_hop1",
+              "amount": 39474.17,
               "tx_type": "TRANSFER",
               "risk_score": 1,
               "is_fraud_ground_truth": 1,
-              "ring_id": "005",
-              "typology": "round_trip",
+              "ring_id": "004",
+              "typology": "layering",
               "top_factors": [
                 {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 4.6184
+                  "feature": "amount",
+                  "shap_value": 6.6155
                 },
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 3.7845
+                  "shap_value": 2.9375
                 },
+                {
+                  "feature": "near_threshold",
+                  "shap_value": 1.4637
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 0.6468
+                }
+              ]
+            },
+            {
+              "tx_id": "T0014578",
+              "orig": "R016_hop2",
+              "dest": "R016_hop3",
+              "amount": 32525.32,
+              "tx_type": "TRANSFER",
+              "risk_score": 1,
+              "is_fraud_ground_truth": 1,
+              "ring_id": "016",
+              "typology": "layering",
+              "top_factors": [
                 {
                   "feature": "amount",
-                  "shap_value": 3.3833
+                  "shap_value": 6.2418
                 },
                 {
-                  "feature": "dest_fanin_prior",
-                  "shap_value": -1.9456
+                  "feature": "pair_prior_count",
+                  "shap_value": 3.3106
+                },
+                {
+                  "feature": "dest_tx_count_prior",
+                  "shap_value": 1.267
+                },
+                {
+                  "feature": "near_threshold",
+                  "shap_value": 1.2197
                 }
               ]
             },
@@ -32551,85 +33179,27 @@
               "top_factors": [
                 {
                   "feature": "dest_tx_count_prior",
-                  "shap_value": 4.5515
+                  "shap_value": 3.9506
                 },
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 3.998
+                  "shap_value": 3.8451
                 },
                 {
                   "feature": "amount",
-                  "shap_value": 3.3104
-                },
-                {
-                  "feature": "dest_fanin_prior",
-                  "shap_value": -1.5727
-                }
-              ]
-            },
-            {
-              "tx_id": "T0017122",
-              "orig": "R002_loop2",
-              "dest": "R002_loop0",
-              "amount": 7087.89,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "002",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 4.3166
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.961
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.2886
-                },
-                {
-                  "feature": "orig_tx_count_prior",
-                  "shap_value": 1.0836
-                }
-              ]
-            },
-            {
-              "tx_id": "T0017181",
-              "orig": "R005_loop0",
-              "dest": "R005_loop1",
-              "amount": 7304.57,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "005",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 4.0428
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 3.7429
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.355
+                  "shap_value": 3.3694
                 },
                 {
                   "feature": "orig_fanout_prior",
-                  "shap_value": -1.0663
+                  "shap_value": -0.9106
                 }
               ]
             },
             {
-              "tx_id": "T0017256",
-              "orig": "R017_loop1",
-              "dest": "R017_loop2",
-              "amount": 6439.99,
+              "tx_id": "T0018260",
+              "orig": "R017_loop2",
+              "dest": "R017_loop3",
+              "amount": 7316.84,
               "tx_type": "TRANSFER",
               "risk_score": 1,
               "is_fraud_ground_truth": 1,
@@ -32638,27 +33208,27 @@
               "top_factors": [
                 {
                   "feature": "dest_tx_count_prior",
-                  "shap_value": 5.4859
+                  "shap_value": 4.1735
                 },
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 4.2381
+                  "shap_value": 4.0185
                 },
                 {
                   "feature": "amount",
-                  "shap_value": 3.308
+                  "shap_value": 3.3318
                 },
                 {
-                  "feature": "dest_fanin_prior",
-                  "shap_value": -2.0117
+                  "feature": "near_threshold",
+                  "shap_value": 1.1526
                 }
               ]
             },
             {
-              "tx_id": "T0015895",
-              "orig": "R005_loop1",
-              "dest": "R005_loop2",
-              "amount": 5202.1,
+              "tx_id": "T0017367",
+              "orig": "R005_loop2",
+              "dest": "R005_loop3",
+              "amount": 7241.07,
               "tx_type": "TRANSFER",
               "risk_score": 1,
               "is_fraud_ground_truth": 1,
@@ -32667,48 +33237,19 @@
               "top_factors": [
                 {
                   "feature": "dest_tx_count_prior",
-                  "shap_value": 4.1256
+                  "shap_value": 4.0504
                 },
                 {
                   "feature": "pair_prior_count",
-                  "shap_value": 3.5918
+                  "shap_value": 3.8586
                 },
                 {
                   "feature": "amount",
-                  "shap_value": 3.3487
+                  "shap_value": 3.374
                 },
                 {
-                  "feature": "dest_fanin_prior",
-                  "shap_value": -1.2904
-                }
-              ]
-            },
-            {
-              "tx_id": "T0016108",
-              "orig": "R002_loop0",
-              "dest": "R002_loop1",
-              "amount": 5062.95,
-              "tx_type": "TRANSFER",
-              "risk_score": 1,
-              "is_fraud_ground_truth": 1,
-              "ring_id": "002",
-              "typology": "round_trip",
-              "top_factors": [
-                {
-                  "feature": "pair_prior_count",
-                  "shap_value": 3.8149
-                },
-                {
-                  "feature": "amount",
-                  "shap_value": 3.3712
-                },
-                {
-                  "feature": "dest_tx_count_prior",
-                  "shap_value": 2.835
-                },
-                {
-                  "feature": "near_threshold",
-                  "shap_value": 0.8789
+                  "feature": "orig_fanout_prior",
+                  "shap_value": -0.9697
                 }
               ]
             }
@@ -32718,22 +33259,22 @@
               "ring_id": "010",
               "typology": "layering",
               "recall": 1,
-              "precision": 0.714,
+              "precision": 0.556,
               "nodes": [
                 {
                   "id": "R010_hop0"
-                },
-                {
-                  "id": "R010_hop4"
-                },
-                {
-                  "id": "R010_hop3"
                 },
                 {
                   "id": "R010_hop1"
                 },
                 {
                   "id": "R010_hop2"
+                },
+                {
+                  "id": "R010_hop4"
+                },
+                {
+                  "id": "R010_hop3"
                 }
               ],
               "edges": [
@@ -32743,19 +33284,19 @@
                   "weight": 5
                 },
                 {
-                  "source": "R010_hop4",
-                  "target": "R010_hop3",
-                  "weight": 4
-                },
-                {
-                  "source": "R010_hop3",
-                  "target": "R010_hop2",
-                  "weight": 5
-                },
-                {
                   "source": "R010_hop1",
                   "target": "R010_hop2",
                   "weight": 5
+                },
+                {
+                  "source": "R010_hop2",
+                  "target": "R010_hop3",
+                  "weight": 5
+                },
+                {
+                  "source": "R010_hop4",
+                  "target": "R010_hop3",
+                  "weight": 4
                 }
               ]
             },
@@ -32769,34 +33310,34 @@
                   "id": "R015_smurf0"
                 },
                 {
-                  "id": "R015_smurf4"
+                  "id": "R015_smurf3"
                 },
                 {
                   "id": "A01881"
                 },
                 {
-                  "id": "A00886"
+                  "id": "A00116"
                 },
                 {
                   "id": "A01101"
                 },
                 {
-                  "id": "R015_smurf3"
-                },
-                {
-                  "id": "R015_smurf2"
-                },
-                {
-                  "id": "R015_smurf1"
-                },
-                {
-                  "id": "A00116"
+                  "id": "A01703"
                 },
                 {
                   "id": "R015_collector"
                 },
                 {
-                  "id": "A01703"
+                  "id": "R015_smurf2"
+                },
+                {
+                  "id": "A00886"
+                },
+                {
+                  "id": "R015_smurf4"
+                },
+                {
+                  "id": "R015_smurf1"
                 }
               ],
               "edges": [
@@ -32806,9 +33347,9 @@
                   "weight": 5
                 },
                 {
-                  "source": "R015_smurf4",
+                  "source": "R015_smurf3",
                   "target": "R015_collector",
-                  "weight": 3
+                  "weight": 4
                 },
                 {
                   "source": "A01881",
@@ -32816,7 +33357,7 @@
                   "weight": 1
                 },
                 {
-                  "source": "A00886",
+                  "source": "A00116",
                   "target": "R015_collector",
                   "weight": 1
                 },
@@ -32826,28 +33367,28 @@
                   "weight": 1
                 },
                 {
-                  "source": "R015_smurf3",
-                  "target": "R015_collector",
-                  "weight": 4
-                },
-                {
-                  "source": "R015_smurf2",
-                  "target": "R015_collector",
-                  "weight": 5
-                },
-                {
-                  "source": "R015_smurf1",
-                  "target": "R015_collector",
-                  "weight": 5
-                },
-                {
-                  "source": "A00116",
+                  "source": "A01703",
                   "target": "R015_collector",
                   "weight": 1
                 },
                 {
                   "source": "R015_collector",
-                  "target": "A01703",
+                  "target": "R015_smurf4",
+                  "weight": 3
+                },
+                {
+                  "source": "R015_collector",
+                  "target": "R015_smurf2",
+                  "weight": 5
+                },
+                {
+                  "source": "R015_collector",
+                  "target": "R015_smurf1",
+                  "weight": 5
+                },
+                {
+                  "source": "R015_collector",
+                  "target": "A00886",
                   "weight": 1
                 }
               ]
@@ -32856,51 +33397,51 @@
               "ring_id": "007",
               "typology": "layering",
               "recall": 1,
-              "precision": 1,
+              "precision": 0.545,
               "nodes": [
-                {
-                  "id": "R007_hop1"
-                },
-                {
-                  "id": "R007_hop0"
-                },
-                {
-                  "id": "R007_hop2"
-                },
-                {
-                  "id": "R007_hop3"
-                },
                 {
                   "id": "R007_hop4"
                 },
                 {
                   "id": "R007_hop5"
+                },
+                {
+                  "id": "R007_hop3"
+                },
+                {
+                  "id": "R007_hop0"
+                },
+                {
+                  "id": "R007_hop1"
+                },
+                {
+                  "id": "R007_hop2"
                 }
               ],
               "edges": [
                 {
-                  "source": "R007_hop1",
-                  "target": "R007_hop0",
-                  "weight": 3
-                },
-                {
-                  "source": "R007_hop1",
-                  "target": "R007_hop2",
-                  "weight": 3
-                },
-                {
-                  "source": "R007_hop2",
+                  "source": "R007_hop4",
                   "target": "R007_hop3",
-                  "weight": 3
-                },
-                {
-                  "source": "R007_hop3",
-                  "target": "R007_hop4",
                   "weight": 3
                 },
                 {
                   "source": "R007_hop4",
                   "target": "R007_hop5",
+                  "weight": 3
+                },
+                {
+                  "source": "R007_hop3",
+                  "target": "R007_hop2",
+                  "weight": 3
+                },
+                {
+                  "source": "R007_hop0",
+                  "target": "R007_hop1",
+                  "weight": 3
+                },
+                {
+                  "source": "R007_hop1",
+                  "target": "R007_hop2",
                   "weight": 3
                 }
               ]
@@ -32909,10 +33450,13 @@
               "ring_id": "013",
               "typology": "layering",
               "recall": 0.833,
-              "precision": 0.5,
+              "precision": 0.556,
               "nodes": [
                 {
-                  "id": "R013_hop3"
+                  "id": "R013_hop1"
+                },
+                {
+                  "id": "R013_hop2"
                 },
                 {
                   "id": "R013_hop5"
@@ -32921,10 +33465,7 @@
                   "id": "R013_hop0"
                 },
                 {
-                  "id": "R013_hop1"
-                },
-                {
-                  "id": "R013_hop2"
+                  "id": "R013_hop3"
                 },
                 {
                   "id": "R013_hop4"
@@ -32932,14 +33473,19 @@
               ],
               "edges": [
                 {
-                  "source": "R013_hop3",
+                  "source": "R013_hop1",
+                  "target": "R013_hop0",
+                  "weight": 6
+                },
+                {
+                  "source": "R013_hop1",
                   "target": "R013_hop2",
                   "weight": 6
                 },
                 {
-                  "source": "R013_hop3",
-                  "target": "R013_hop4",
-                  "weight": 4
+                  "source": "R013_hop2",
+                  "target": "R013_hop3",
+                  "weight": 6
                 },
                 {
                   "source": "R013_hop5",
@@ -32947,14 +33493,9 @@
                   "weight": 1
                 },
                 {
-                  "source": "R013_hop0",
-                  "target": "R013_hop1",
-                  "weight": 6
-                },
-                {
-                  "source": "R013_hop1",
-                  "target": "R013_hop2",
-                  "weight": 6
+                  "source": "R013_hop3",
+                  "target": "R013_hop4",
+                  "weight": 4
                 }
               ]
             },
@@ -32965,63 +33506,53 @@
               "precision": 0.667,
               "nodes": [
                 {
-                  "id": "A01559"
-                },
-                {
-                  "id": "A00764"
-                },
-                {
-                  "id": "R000_smurf3"
+                  "id": "R000_smurf1"
                 },
                 {
                   "id": "R000_smurf5"
                 },
                 {
-                  "id": "R000_smurf1"
-                },
-                {
-                  "id": "R000_smurf4"
-                },
-                {
                   "id": "A01913"
-                },
-                {
-                  "id": "A01525"
                 },
                 {
                   "id": "R000_smurf2"
                 },
                 {
-                  "id": "A01293"
+                  "id": "A01559"
                 },
                 {
                   "id": "A01693"
                 },
                 {
-                  "id": "A01046"
+                  "id": "R000_smurf4"
                 },
                 {
                   "id": "R000_smurf0"
                 },
                 {
+                  "id": "A01293"
+                },
+                {
                   "id": "R000_collector"
+                },
+                {
+                  "id": "A00764"
+                },
+                {
+                  "id": "A01046"
+                },
+                {
+                  "id": "A01525"
+                },
+                {
+                  "id": "R000_smurf3"
                 }
               ],
               "edges": [
                 {
-                  "source": "A01559",
+                  "source": "R000_smurf1",
                   "target": "R000_collector",
-                  "weight": 1
-                },
-                {
-                  "source": "A00764",
-                  "target": "R000_collector",
-                  "weight": 1
-                },
-                {
-                  "source": "R000_smurf3",
-                  "target": "R000_collector",
-                  "weight": 5
+                  "weight": 7
                 },
                 {
                   "source": "R000_smurf5",
@@ -33029,22 +33560,7 @@
                   "weight": 2
                 },
                 {
-                  "source": "R000_smurf1",
-                  "target": "R000_collector",
-                  "weight": 7
-                },
-                {
-                  "source": "R000_smurf4",
-                  "target": "R000_collector",
-                  "weight": 4
-                },
-                {
                   "source": "A01913",
-                  "target": "R000_collector",
-                  "weight": 1
-                },
-                {
-                  "source": "A01525",
                   "target": "R000_collector",
                   "weight": 1
                 },
@@ -33054,7 +33570,7 @@
                   "weight": 7
                 },
                 {
-                  "source": "A01293",
+                  "source": "A01559",
                   "target": "R000_collector",
                   "weight": 1
                 },
@@ -33064,14 +33580,39 @@
                   "weight": 1
                 },
                 {
-                  "source": "A01046",
+                  "source": "R000_smurf4",
                   "target": "R000_collector",
-                  "weight": 1
+                  "weight": 4
                 },
                 {
                   "source": "R000_smurf0",
                   "target": "R000_collector",
                   "weight": 7
+                },
+                {
+                  "source": "A01293",
+                  "target": "R000_collector",
+                  "weight": 1
+                },
+                {
+                  "source": "R000_collector",
+                  "target": "R000_smurf3",
+                  "weight": 5
+                },
+                {
+                  "source": "R000_collector",
+                  "target": "A00764",
+                  "weight": 1
+                },
+                {
+                  "source": "R000_collector",
+                  "target": "A01525",
+                  "weight": 1
+                },
+                {
+                  "source": "R000_collector",
+                  "target": "A01046",
+                  "weight": 1
                 }
               ]
             },
@@ -33079,37 +33620,32 @@
               "ring_id": "004",
               "typology": "layering",
               "recall": 0.833,
-              "precision": 0.714,
+              "precision": 0.833,
               "nodes": [
                 {
-                  "id": "R004_hop4"
-                },
-                {
-                  "id": "R004_hop5"
+                  "id": "R004_hop0"
                 },
                 {
                   "id": "R004_hop2"
                 },
                 {
-                  "id": "R004_hop1"
-                },
-                {
                   "id": "R004_hop3"
                 },
                 {
-                  "id": "R004_hop0"
+                  "id": "R004_hop5"
+                },
+                {
+                  "id": "R004_hop4"
+                },
+                {
+                  "id": "R004_hop1"
                 }
               ],
               "edges": [
                 {
-                  "source": "R004_hop4",
-                  "target": "R004_hop3",
-                  "weight": 5
-                },
-                {
-                  "source": "R004_hop4",
-                  "target": "R004_hop5",
-                  "weight": 2
+                  "source": "R004_hop0",
+                  "target": "R004_hop1",
+                  "weight": 7
                 },
                 {
                   "source": "R004_hop2",
@@ -33122,9 +33658,14 @@
                   "weight": 7
                 },
                 {
-                  "source": "R004_hop1",
-                  "target": "R004_hop0",
-                  "weight": 7
+                  "source": "R004_hop3",
+                  "target": "R004_hop4",
+                  "weight": 5
+                },
+                {
+                  "source": "R004_hop5",
+                  "target": "R004_hop4",
+                  "weight": 2
                 }
               ]
             },
@@ -33135,29 +33676,29 @@
               "precision": 1,
               "nodes": [
                 {
-                  "id": "R008_loop2"
+                  "id": "R008_loop1"
                 },
                 {
                   "id": "R008_loop0"
                 },
                 {
-                  "id": "R008_loop1"
+                  "id": "R008_loop2"
                 }
               ],
               "edges": [
                 {
-                  "source": "R008_loop2",
-                  "target": "R008_loop1",
-                  "weight": 9
-                },
-                {
-                  "source": "R008_loop2",
+                  "source": "R008_loop1",
                   "target": "R008_loop0",
                   "weight": 9
                 },
                 {
+                  "source": "R008_loop1",
+                  "target": "R008_loop2",
+                  "weight": 9
+                },
+                {
                   "source": "R008_loop0",
-                  "target": "R008_loop1",
+                  "target": "R008_loop2",
                   "weight": 9
                 }
               ]
@@ -33169,49 +33710,49 @@
               "precision": 0.833,
               "nodes": [
                 {
-                  "id": "R001_hop3"
+                  "id": "R001_hop4"
                 },
                 {
-                  "id": "R001_hop1"
+                  "id": "R001_hop5"
+                },
+                {
+                  "id": "R001_hop3"
                 },
                 {
                   "id": "R001_hop0"
                 },
                 {
-                  "id": "R001_hop4"
+                  "id": "R001_hop1"
                 },
                 {
                   "id": "R001_hop2"
-                },
-                {
-                  "id": "R001_hop5"
                 }
               ],
               "edges": [
                 {
-                  "source": "R001_hop3",
-                  "target": "R001_hop2",
-                  "weight": 4
-                },
-                {
-                  "source": "R001_hop3",
-                  "target": "R001_hop4",
+                  "source": "R001_hop4",
+                  "target": "R001_hop3",
                   "weight": 3
-                },
-                {
-                  "source": "R001_hop1",
-                  "target": "R001_hop0",
-                  "weight": 4
-                },
-                {
-                  "source": "R001_hop1",
-                  "target": "R001_hop2",
-                  "weight": 4
                 },
                 {
                   "source": "R001_hop4",
                   "target": "R001_hop5",
                   "weight": 1
+                },
+                {
+                  "source": "R001_hop3",
+                  "target": "R001_hop2",
+                  "weight": 4
+                },
+                {
+                  "source": "R001_hop0",
+                  "target": "R001_hop1",
+                  "weight": 4
+                },
+                {
+                  "source": "R001_hop1",
+                  "target": "R001_hop2",
+                  "weight": 4
                 }
               ]
             }
@@ -33223,7 +33764,7 @@
       {
         "id": "forecast-ledger:briefing",
         "sourceProject": "Forecast Ledger",
-        "timestamp": "2026-12-21T19:37:06.144Z",
+        "timestamp": "2026-12-28T21:11:43.569Z",
         "title": "Forecast Ledger refresh completed",
         "summary": "2 forecasts sealed, 1 graded, and 1 explicitly refused by the eligibility rules.",
         "category": "risk-intelligence",
@@ -33252,10 +33793,10 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/Forecast-Ledger/main/site/data.json"
           ],
-          "retrievedAt": "2026-12-21T19:37:06.144Z",
+          "retrievedAt": "2026-12-28T21:11:43.569Z",
           "status": "OFFICIAL",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-18T11:00:00+0100",
+          "freshness": "source timestamp 2026-12-23T11:00:00+0100",
           "changedRecords": [
             "ledger"
           ]
@@ -33297,16 +33838,16 @@
           ],
           "series": [
             {
-              "dataset": "sts_trtu_q",
-              "seriesId": "sts_trtu_q.EU27_2020.G47.VOL_SLS.I21.SCA",
-              "role": "forecastable",
-              "fetchedAt": "2026-12-21T13:37:34.737985+00:00"
-            },
-            {
               "dataset": "road_go_ta_tott",
               "seriesId": "road_go_ta_tott.DE.TOTAL.TOTAL.MIO_TKM",
               "role": "refusal_demo",
               "fetchedAt": "2026-10-02T11:49:52.894762+00:00"
+            },
+            {
+              "dataset": "sts_trtu_q",
+              "seriesId": "sts_trtu_q.EU27_2020.G47.VOL_SLS.I21.SCA",
+              "role": "forecastable",
+              "fetchedAt": "2026-12-28T14:54:58.824146+00:00"
             }
           ],
           "label": "OFFICIAL PUBLIC DATA + DETERMINISTIC LEDGER — refusal is not a forecast"

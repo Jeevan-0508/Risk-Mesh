@@ -146,7 +146,7 @@ function baseSource(def, loaded, retrievedAt, sourceTimestamp = null) {
     sourceTimestamp,
     freshness: sourceTimestamp ? `source timestamp ${sourceTimestamp}` : 'timestamp not supplied by source',
     sourceUrls: loaded.urls,
-    origin: loaded.origins.includes('local') ? 'local checkout' : 'GitHub raw snapshot',
+    origin: loaded.origins.includes('local') ? 'local checkout' : loaded.origins.includes('github') ? 'GitHub raw snapshot' : 'unknown',
   };
 }
 
@@ -399,22 +399,22 @@ function publicPayload(generatedAt, sources, updates) {
   };
 }
 
-export async function buildBriefing({ now = new Date().toISOString() } = {}) {
-  const previous = await readPrevious();
+export async function buildBriefing({ now = new Date().toISOString(), previous: suppliedPrevious, load = loadSource } = {}) {
+  const previous = suppliedPrevious ?? await readPrevious();
   const sources = [];
   const sourceStates = {};
   const updates = [];
   for (const def of SOURCE_DEFINITIONS) {
     const prior = previous.sourceStates?.[def.id];
     try {
-      const loaded = await loadSource(def);
-      const previousUpdate = previous.payload?.updates?.find((update) => update.sourceProject === def.name);
+      const loaded = await load(def);
+      const previousUpdate = previous.payload?.updates?.find((update) => update.id === `${def.id}:briefing`);
       const normalized = NORMALIZERS[def.id](def, loaded, prior, now, previousUpdate);
       const sourceState = {
         ...normalized.source,
         fingerprint: loaded.fingerprint,
         records: normalized.records,
-        retrievedAt: loaded.fingerprint === prior?.fingerprint && prior?.retrievedAt ? prior.retrievedAt : now,
+        retrievedAt: loaded.fingerprint === prior?.fingerprint && prior?.status === 'AVAILABLE' && prior?.retrievedAt ? prior.retrievedAt : now,
         status: 'AVAILABLE',
         error: null,
       };
@@ -423,25 +423,30 @@ export async function buildBriefing({ now = new Date().toISOString() } = {}) {
       sourceStates[def.id] = sourceState;
       if (normalized.update) updates.push(normalized.update);
     } catch (error) {
+      const priorHealth = previous.payload?.updates?.find(update => update.sourceProject === def.name && update.status === 'UNAVAILABLE');
+      const lastSuccessfulState = prior?.status === 'AVAILABLE' ? prior : priorHealth?.details?.lastSuccessfulState || null;
+      const successfulAt = prior?.fingerprint ? prior.retrievedAt : null;
       const sourceState = {
-        ...(prior || baseSource(def, { urls: [rawUrl(def.repo, def.files[0].path)], origin: 'unknown' }, now)),
+        ...(prior || baseSource(def, { urls: def.files.map(file => rawUrl(def.repo, file.path)), origins: [] }, null)),
         status: 'UNAVAILABLE',
         error: error instanceof Error ? error.message : String(error),
-        retrievedAt: prior?.retrievedAt || now,
-        freshness: prior?.retrievedAt ? `last successful check ${prior.retrievedAt}; latest check failed` : 'latest check failed; no successful snapshot available',
+        retrievedAt: successfulAt,
+        freshness: successfulAt ? `last successful check ${successfulAt}; latest check failed` : 'latest check failed; no successful snapshot available',
       };
       sources.push(sourceState);
       sourceStates[def.id] = sourceState;
+      const healthId = `${def.id}:unavailable:${hash(sourceState.error)}`;
+      if (prior?.status === 'UNAVAILABLE' && prior.error === sourceState.error && priorHealth?.id === healthId) continue;
       updates.push({
-        id: `${def.id}:unavailable:${hash(sourceState.error)}`,
+        id: healthId,
         sourceProject: def.name,
         timestamp: now,
         title: `${def.name} source unavailable`,
-        summary: prior?.retrievedAt ? `The latest check failed. MESH is showing the last successful snapshot from ${prior.retrievedAt}; this is not a no-risk result.` : 'The latest check failed and no source snapshot is available; this is not a no-risk result.',
+        summary: successfulAt ? `The latest check failed. MESH is showing the last successful snapshot from ${successfulAt}; this is not a no-risk result.` : 'The latest check failed and no source snapshot is available; this is not a no-risk result.',
         category: 'source-health', importance: 'high', evidenceType: def.evidenceType, sourceType: def.sourceType,
         links: [link(`Open ${def.name} repository`, repoUrl(def.repo))],
-        provenance: { sourceProject: def.name, status: 'UNAVAILABLE', retrievedAt: prior?.retrievedAt || null, error: sourceState.error, sourceFiles: def.files.map((file) => file.path) },
-        details: { error: sourceState.error, lastSuccessfulState: prior || null, label: 'UNAVAILABLE — absence of data is not absence of risk' },
+        provenance: { sourceProject: def.name, status: 'UNAVAILABLE', retrievedAt: successfulAt, error: sourceState.error, sourceFiles: def.files.map((file) => file.path) },
+        details: { error: sourceState.error, lastSuccessfulState, label: 'UNAVAILABLE — absence of data is not absence of risk' },
         status: 'UNAVAILABLE', fingerprint: hash(sourceState.error),
       });
     }
@@ -449,7 +454,7 @@ export async function buildBriefing({ now = new Date().toISOString() } = {}) {
   const changed = JSON.stringify(sourceStates) !== JSON.stringify(previous.sourceStates || {});
   const generatedAt = changed || !previous.generated_at ? now : previous.generated_at;
   const priorUpdates = Array.isArray(previous.payload?.updates) ? previous.payload.updates : [];
-  const updateById = new Map(priorUpdates.map((update) => [update.id, update]));
+  const updateById = new Map(priorUpdates.filter(update => update.status !== 'UNAVAILABLE' || sources.some(source => source.name === update.sourceProject && source.status === 'UNAVAILABLE' && update.id === `${source.id}:unavailable:${hash(source.error)}`)).map((update) => [update.id, update]));
   for (const update of updates) updateById.set(update.id, update);
   const visibleUpdates = [...updateById.values()];
   for (const update of visibleUpdates) {

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-12-30T17:23:33.901Z",
+  "generated_at": "2026-12-31T17:37:16.543Z",
   "sourceStates": {
     "fomo": {
       "id": "fomo",
@@ -14,15 +14,15 @@
         "new external freight-risk signals",
         "source titles and links"
       ],
-      "retrievedAt": "2026-12-30T17:23:33.901Z",
+      "retrievedAt": "2026-12-31T17:37:16.543Z",
       "sourceTimestamp": "2026-12-28T09:01:54.000Z",
-      "freshness": "source timestamp 2026-12-28T09:01:54.000Z; checked 2026-12-30T17:23:33.901Z",
+      "freshness": "source timestamp 2026-12-28T09:01:54.000Z; checked 2026-12-31T17:37:16.543Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
       ],
       "origin": "GitHub raw snapshot",
-      "recordCount": 1626,
-      "fingerprint": "25353aa3066309d4a65ece5017f4199262b03f9a63acce4df5995491779635b9",
+      "recordCount": 1630,
+      "fingerprint": "dd6557fe969bc17bd3e9e48408ecf49cb7578c29492f565a5f115a7fae43a6db",
       "records": {
         "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGQTJVX2Uxajk1OU95QjlCanZtR01rZ0k4T0k1SDdNTDBlM3B6d3RLMVpXc056eTlkOFJOYWtkMktmdzFTbnJ6X1RtYi04Ymo3SVZTZFRmcw?oc=5": "6d0448978fb26ed82decc3444796019c52412248179b5157ba609a0101b0cf0c",
         "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMWd5SUtZcC1BUmVvdkxPU1BPdWJDWUpNMGpua3pKMDl5ZFhJZkJSaVNacWhIUktHVjhVajdNQ3RWTGFJSFZ1Y0lfM0Z6RmxoYW9yOTBfSmZ4OV8xbVZaZ21yZ25jN1A5UUN5djBTV3d3aTJpdUVVTHRSNEJvVzBRcg?oc=5": "64eb9fbfbd598648f99d5c973780aab2529733f101fb5135c16d681da833bb5b",
@@ -1649,7 +1649,11 @@
         "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnl6eVVBWjQ2M1JkTWNwTFA0N1Fzc3U2bUhad2UwbDV0ZGJBLVhsdndDbm9lZ2VHMkpsRUFCaVF4Mkd5b1VLUk9JM01PTEZDRlZ1WW9IRGVzNUc4b25zN1N6UFAxdUpUNjlGY1pOa0IwOG9UMDRXd2NER244NHlVTXJ1c08xVEZDYWdZeTB6LWxUNVFHQjRYVVhpVlV1bkNPS2l0dlJNNkdZOG50b3VwRnpHRG9tR1lycHlnck5kc0RlVXBRNUVnbzRn?oc=5": "ac55bc5cbba600ce3d3bb0d85e3e376c1f2142b62f18fc4f75cfce7e61da1f90",
         "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR013SVFMZWJETWloUU1hOUR1SlFNMEZfT29SVUw1Y1B0djBVOUczYW5Gc0NiZVJLNmYwbzF3cmVZTDBnYUd6aEJZbnJGNWs5OG56VXFLN1dnX1lRTnJfMWpwVzlDOWpwdldnUlI3Wkx1NVZPUW1rTzMwU1RMbHNYMUt6QjdJaUc2amgxYkVmUXVVU25Nc0RuSEpTQVcwZTJDX3l6OHpZMlJ0LXRLZ3FxQ3ZtOA?oc=5": "dba0b3bf55196d93fc6e02660880ad21ba9e71c2dedd1b77a4fbf11b55aeaf97",
         "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTWNzbG92UjBqbm0zaHYwOUxnRFROdmRTcTk2NzFzTjFQX1FpMFFRSDRqUzVOU29KOUVxT01QejBsTFFrRTJNLTNFa3VXMU5DSWxNbFVaQUtIeGRUSDFtV0ZJQW0zLVFKa3FsMi0zOGZFTmswRkVmMUxkNjZNUlFZa0V2RQ?oc=5": "4f5fdc5e30697f58469cd3634d9782774e6d5c56db18f4520f83d9cc44bf85c1",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2JyY3ZreFViblhkQ21ycW5jSUQxYlhST3Y2WlR1LTAyNUVSRktvdUJScnFLSzA3LVk2ZXAxUWZtTUhCc1phS2ZRZE5Ia3BobzVFZjJJTk5TcXNzMHpjWlFWVTBaWTF5UDN3ZlBHS0ZCdEJocFNVQ2tIREtyMU9DZUVnUGFiS1Z4WXM3Z2hhUEI4dmFXNlZlQ21QSzM0djh6Slp5SzlB?oc=5": "6648d456b41c290c380571dd6a8378ce2188846d823ccdd65fa099c79ecb43f6"
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2JyY3ZreFViblhkQ21ycW5jSUQxYlhST3Y2WlR1LTAyNUVSRktvdUJScnFLSzA3LVk2ZXAxUWZtTUhCc1phS2ZRZE5Ia3BobzVFZjJJTk5TcXNzMHpjWlFWVTBaWTF5UDN3ZlBHS0ZCdEJocFNVQ2tIREtyMU9DZUVnUGFiS1Z4WXM3Z2hhUEI4dmFXNlZlQ21QSzM0djh6Slp5SzlB?oc=5": "6648d456b41c290c380571dd6a8378ce2188846d823ccdd65fa099c79ecb43f6",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMWQ2MDlCQ0pzVW0xeHJQQk5lOEpxVHNaLXlSOGp1cWh0LVhQYWRCNFdiLWVZa1FnLXBiX2xyRjhYalczSjZ0bHpyUVdJdWp0dmRHbDN2MUNWeW1MS1l2LTV2eHlTenRNa3M1NHlSRHpqbFFPUEItakpDbWh3ajBLcy1feUpLVkE?oc=5": "ad53f53e48fe454f0cfd9043b0b7e2cf7c9a03f67f2b742e590ed60aef0d5537",
+        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU2haM2o5d1U4cEZpd3llUThxQzhNT0hFLXFlNHhBT0pwNC1ReGgxc0M1M2dCVGhIdkNNVEktNXJXMzVXamtTenlhOFdid1lzUFEyTmVDTlZjaEJwVG5nU1lxN1FNM3Fhb041VVZMWFVhT0ozdXRwSnByTnJkQWk5VEd0Z0FVTHpiRUZYZjQ4T0I0VHVSQzJsSUlwbUxDbVJOa21oNm9QeTByYl9YTnpRa1JqR3dzMG4zTXFNeVRoajFpdDVHNVVTa3p1aTZzamtCdUxDSERHekVRemI0V2UxaTRLdlY3VkRnd3d5bXp5Zm5KLWlKVjBYbUg1QQ?oc=5": "554d8f627df68b94e8ce1294ad09766aaa2bd53ba338c58bf20df14c7640e4d1",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBNExaVkVfSWsxV1JiVmswY0h1dm15SDlLdjlVaGs3TjNiSmxtZng2UFVzTTVIQ3lNTnFqZmV3RzRnOW1iQlZwNVFaSEVHU3U1cGJFczNmbTZnR0p4SUE?oc=5": "301f4d34231fd9ba4af6f2e40baa7d64e4f7749274b2ba5285340ab3cd913722",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUM0NFZVSTFrNzRUQlk3RGl0VC01bW95eThPS1U1NUlMdHhmemV4MXVWbWRFOGFHVUdnLXdKQkFnN1pZbVowdVNnbzQtNFVGS2NTUW9XRV9fNHNKS0tJYnJVSFlGVm9aUW5YYzgtVFcxNEhnVmE3U0Z3VVpqdTEtSUZtbXN6N0s0SkJlUF8tMm5QemZ6U0JXTDlB?oc=5": "3793a19293f2ef16367edd3038c965d1f7642d2b7de90fab1733a3da2f704f91"
       },
       "error": null
     },
@@ -1665,17 +1669,17 @@
         "synthetic MO and candidate counts",
         "simulation freshness and state"
       ],
-      "retrievedAt": "2026-12-30T17:23:33.901Z",
-      "sourceTimestamp": "simulation day 99, 06:00:00",
-      "freshness": "source timestamp simulation day 99, 06:00:00; checked 2026-12-30T17:23:33.901Z",
+      "retrievedAt": "2026-12-31T17:37:16.543Z",
+      "sourceTimestamp": "simulation day 100, 06:00:00",
+      "freshness": "source timestamp simulation day 100, 06:00:00; checked 2026-12-31T17:37:16.543Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
         "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
       ],
       "origin": "GitHub raw snapshot",
-      "recordCount": 203,
-      "simulationDay": 99,
-      "fingerprint": "46ed1c47bdb4e5c71de6738d8d873e5b08b93042ee3d4eb7a4855a1c12ee7b50",
+      "recordCount": 205,
+      "simulationDay": 100,
+      "fingerprint": "beedc10ab450b20e5770002dc2420d84a46c337fd0eab39a4026ecc713bc2dfe",
       "records": {
         "MO-0001": "0feb7d5b5575064bfb3b54504f56dbe31c377f593a989fab72e8962e0bf7f548",
         "MO-0002": "1c57dce81bfef1cfc493e2e6a7b537a4a1c12ef1d29e196d24f1a4bb1a89a4c0",
@@ -1854,6 +1858,8 @@
         "MO-0175": "55600d96e48daa4c2828f87bf964fffa9359e191ef046f2e0c4ea0cded847c0f",
         "MO-0176": "2bc44315bcf6a4c9f955553f6f4b63afef6df2885b1e059968b2da04534e2dc5",
         "MO-0177": "c29087bbebe7e2bf8a81b06f4a1f736da5cb11d82551c7ac5e72d58d7bf712f9",
+        "MO-0178": "f9989323f1364809f6c209970d7192c89c5615b7e501d7c9f855b56c92d97eb3",
+        "MO-0179": "43caa49cbbdad0e7f92632a0dac549e046f32382b46f2d65cf4d994e513eb066",
         "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED": "315d0ddbe5e150bbabdd5c50a243af93934c253224131d9ff656f01939007e5e",
         "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN+UNEXPECTED_STOP": "d07e41fe4ea1b0fd276782c28adcb60cb1e86d488adf55f69a065087d8023cb4",
         "fraud-watch:CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP": "2f7060f90d7f25327b5711aabe7d9336c4f6e97a3cc82bf08e7bd31bd865e62a",
@@ -1895,18 +1901,18 @@
         "synthetic day, incidents and verdicts",
         "carrier-network snapshot"
       ],
-      "retrievedAt": "2026-12-30T17:23:33.901Z",
-      "sourceTimestamp": "2026-12-30T10:55:29.347Z",
-      "freshness": "source timestamp 2026-12-30T10:55:29.347Z; checked 2026-12-30T17:23:33.901Z",
+      "retrievedAt": "2026-12-31T17:37:16.543Z",
+      "sourceTimestamp": "2026-12-31T11:15:03.567Z",
+      "freshness": "source timestamp 2026-12-31T11:15:03.567Z; checked 2026-12-31T17:37:16.543Z",
       "sourceUrls": [
         "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
       ],
       "origin": "GitHub raw snapshot",
       "recordCount": 1,
-      "simulationDay": 100,
-      "fingerprint": "03460441b01a967f111f6b7439265b8217785403777bd3575c3732affc678669",
+      "simulationDay": 101,
+      "fingerprint": "ce54cd41e6a61fa1323d2aa6cd09659ed9d49892c1a3b6f63d74e2dae39875a3",
       "records": {
-        "snapshot": "12ed85beb973a9d1f9eca648642014b861f2cb4498439211c6954eddb0d07038"
+        "snapshot": "e1de76e73c6c102fe111d19fe7fd452abef0de8516ac502e6d7ad4f83412f5a0"
       },
       "error": null
     },
@@ -2054,7 +2060,7 @@
   },
   "payload": {
     "schema_version": "1.2",
-    "generatedAt": "2026-12-30T17:23:33.901Z",
+    "generatedAt": "2026-12-31T17:37:16.543Z",
     "headline": "Good morning, Jeevan. 7 source updates are ready.",
     "sources": [
       {
@@ -2069,14 +2075,14 @@
           "new external freight-risk signals",
           "source titles and links"
         ],
-        "retrievedAt": "2026-12-30T17:23:33.901Z",
+        "retrievedAt": "2026-12-31T17:37:16.543Z",
         "sourceTimestamp": "2026-12-28T09:01:54.000Z",
-        "freshness": "source timestamp 2026-12-28T09:01:54.000Z; checked 2026-12-30T17:23:33.901Z",
+        "freshness": "source timestamp 2026-12-28T09:01:54.000Z; checked 2026-12-31T17:37:16.543Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
         ],
         "origin": "GitHub raw snapshot",
-        "recordCount": 1626,
+        "recordCount": 1630,
         "error": null
       },
       {
@@ -2091,16 +2097,16 @@
           "synthetic MO and candidate counts",
           "simulation freshness and state"
         ],
-        "retrievedAt": "2026-12-30T17:23:33.901Z",
-        "sourceTimestamp": "simulation day 99, 06:00:00",
-        "freshness": "source timestamp simulation day 99, 06:00:00; checked 2026-12-30T17:23:33.901Z",
+        "retrievedAt": "2026-12-31T17:37:16.543Z",
+        "sourceTimestamp": "simulation day 100, 06:00:00",
+        "freshness": "source timestamp simulation day 100, 06:00:00; checked 2026-12-31T17:37:16.543Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
           "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
         ],
         "origin": "GitHub raw snapshot",
-        "recordCount": 203,
-        "simulationDay": 99,
+        "recordCount": 205,
+        "simulationDay": 100,
         "error": null
       },
       {
@@ -2115,15 +2121,15 @@
           "synthetic day, incidents and verdicts",
           "carrier-network snapshot"
         ],
-        "retrievedAt": "2026-12-30T17:23:33.901Z",
-        "sourceTimestamp": "2026-12-30T10:55:29.347Z",
-        "freshness": "source timestamp 2026-12-30T10:55:29.347Z; checked 2026-12-30T17:23:33.901Z",
+        "retrievedAt": "2026-12-31T17:37:16.543Z",
+        "sourceTimestamp": "2026-12-31T11:15:03.567Z",
+        "freshness": "source timestamp 2026-12-31T11:15:03.567Z; checked 2026-12-31T17:37:16.543Z",
         "sourceUrls": [
           "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
         ],
         "origin": "GitHub raw snapshot",
         "recordCount": 1,
-        "simulationDay": 100,
+        "simulationDay": 101,
         "error": null
       },
       {
@@ -2255,9 +2261,9 @@
       {
         "id": "fomo:briefing",
         "sourceProject": "FOMO",
-        "timestamp": "2026-12-30T17:23:33.901Z",
+        "timestamp": "2026-12-31T17:37:16.543Z",
         "title": "New external freight-risk signals",
-        "summary": "6 new and 0 updated external freight-risk reports detected.",
+        "summary": "4 new and 0 updated external freight-risk reports detected.",
         "category": "risk-intelligence",
         "importance": "high",
         "evidenceType": "EXTERNAL_SOURCE",
@@ -2280,24 +2286,94 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/FOMO/main/data/signals.json"
           ],
-          "retrievedAt": "2026-12-30T17:23:33.901Z",
+          "retrievedAt": "2026-12-31T17:37:16.543Z",
           "status": "SNAPSHOT",
           "origin": "GitHub raw snapshot",
           "freshness": "source timestamp 2026-12-28T09:01:54.000Z",
           "changedRecords": [
-            "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hV1gybWxYSmVjSFdfZU1oMTk4TjE1M09uQUlHRjBCRTBaeEpWN1Z2NnM5bVlYZ2Q4bGd4aFNwV1VxLUticVctQnJxMWxDVFVzcXdkOWVieHQzSDVXTHVj?oc=5",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUnVyWjRlNDRUdXBwVk5oVlBQOG9hbEhzVFdKdzNSTmxBZldRSl81Vjh0NXRPTmhLUy1PSHBtXzh5cEJRUXlmY29xYy1ieGxFd1dJai1iOWd1RGFKcV9jazkwYzRoNzBadS1nQlpBT3ZkYTNIUUlvTHpTUFFXWmVQcw?oc=5",
-            "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnl6eVVBWjQ2M1JkTWNwTFA0N1Fzc3U2bUhad2UwbDV0ZGJBLVhsdndDbm9lZ2VHMkpsRUFCaVF4Mkd5b1VLUk9JM01PTEZDRlZ1WW9IRGVzNUc4b25zN1N6UFAxdUpUNjlGY1pOa0IwOG9UMDRXd2NER244NHlVTXJ1c08xVEZDYWdZeTB6LWxUNVFHQjRYVVhpVlV1bkNPS2l0dlJNNkdZOG50b3VwRnpHRG9tR1lycHlnck5kc0RlVXBRNUVnbzRn?oc=5",
-            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR013SVFMZWJETWloUU1hOUR1SlFNMEZfT29SVUw1Y1B0djBVOUczYW5Gc0NiZVJLNmYwbzF3cmVZTDBnYUd6aEJZbnJGNWs5OG56VXFLN1dnX1lRTnJfMWpwVzlDOWpwdldnUlI3Wkx1NVZPUW1rTzMwU1RMbHNYMUt6QjdJaUc2amgxYkVmUXVVU25Nc0RuSEpTQVcwZTJDX3l6OHpZMlJ0LXRLZ3FxQ3ZtOA?oc=5",
-            "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTWNzbG92UjBqbm0zaHYwOUxnRFROdmRTcTk2NzFzTjFQX1FpMFFRSDRqUzVOU29KOUVxT01QejBsTFFrRTJNLTNFa3VXMU5DSWxNbFVaQUtIeGRUSDFtV0ZJQW0zLVFKa3FsMi0zOGZFTmswRkVmMUxkNjZNUlFZa0V2RQ?oc=5",
-            "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2JyY3ZreFViblhkQ21ycW5jSUQxYlhST3Y2WlR1LTAyNUVSRktvdUJScnFLSzA3LVk2ZXAxUWZtTUhCc1phS2ZRZE5Ia3BobzVFZjJJTk5TcXNzMHpjWlFWVTBaWTF5UDN3ZlBHS0ZCdEJocFNVQ2tIREtyMU9DZUVnUGFiS1Z4WXM3Z2hhUEI4dmFXNlZlQ21QSzM0djh6Slp5SzlB?oc=5"
+            "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMWQ2MDlCQ0pzVW0xeHJQQk5lOEpxVHNaLXlSOGp1cWh0LVhQYWRCNFdiLWVZa1FnLXBiX2xyRjhYalczSjZ0bHpyUVdJdWp0dmRHbDN2MUNWeW1MS1l2LTV2eHlTenRNa3M1NHlSRHpqbFFPUEItakpDbWh3ajBLcy1feUpLVkE?oc=5",
+            "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU2haM2o5d1U4cEZpd3llUThxQzhNT0hFLXFlNHhBT0pwNC1ReGgxc0M1M2dCVGhIdkNNVEktNXJXMzVXamtTenlhOFdid1lzUFEyTmVDTlZjaEJwVG5nU1lxN1FNM3Fhb041VVZMWFVhT0ozdXRwSnByTnJkQWk5VEd0Z0FVTHpiRUZYZjQ4T0I0VHVSQzJsSUlwbUxDbVJOa21oNm9QeTByYl9YTnpRa1JqR3dzMG4zTXFNeVRoajFpdDVHNVVTa3p1aTZzamtCdUxDSERHekVRemI0V2UxaTRLdlY3VkRnd3d5bXp5Zm5KLWlKVjBYbUg1QQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBNExaVkVfSWsxV1JiVmswY0h1dm15SDlLdjlVaGs3TjNiSmxtZng2UFVzTTVIQ3lNTnFqZmV3RzRnOW1iQlZwNVFaSEVHU3U1cGJFczNmbTZnR0p4SUE?oc=5",
+            "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUM0NFZVSTFrNzRUQlk3RGl0VC01bW95eThPS1U1NUlMdHhmemV4MXVWbWRFOGFHVUdnLXdKQkFnN1pZbVowdVNnbzQtNFVGS2NTUW9XRV9fNHNKS0tJYnJVSFlGVm9aUW5YYzgtVFcxNEhnVmE3U0Z3VVpqdTEtSUZtbXN6N0s0SkJlUF8tMm5QemZ6U0JXTDlB?oc=5"
           ]
         },
         "details": {
-          "recordCount": 1626,
-          "newCount": 6,
+          "recordCount": 1630,
+          "newCount": 4,
           "updatedCount": 0,
           "records": [
+            {
+              "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUM0NFZVSTFrNzRUQlk3RGl0VC01bW95eThPS1U1NUlMdHhmemV4MXVWbWRFOGFHVUdnLXdKQkFnN1pZbVowdVNnbzQtNFVGS2NTUW9XRV9fNHNKS0tJYnJVSFlGVm9aUW5YYzgtVFcxNEhnVmE3U0Z3VVpqdTEtSUZtbXN6N0s0SkJlUF8tMm5QemZ6U0JXTDlB?oc=5",
+              "title": "Interos' cloud AI helps ease supply chain disruption - Supply Chain Digital",
+              "summary": null,
+              "timestamp": "2022-03-03T08:00:00.000Z",
+              "foundAt": "2026-12-31T14:10:58.095Z",
+              "location": null,
+              "category": "Operational Disruption",
+              "severity": "medium",
+              "source": "Supply Chain Digital",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUM0NFZVSTFrNzRUQlk3RGl0VC01bW95eThPS1U1NUlMdHhmemV4MXVWbWRFOGFHVUdnLXdKQkFnN1pZbVowdVNnbzQtNFVGS2NTUW9XRV9fNHNKS0tJYnJVSFlGVm9aUW5YYzgtVFcxNEhnVmE3U0Z3VVpqdTEtSUZtbXN6N0s0SkJlUF8tMm5QemZ6U0JXTDlB?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBNExaVkVfSWsxV1JiVmswY0h1dm15SDlLdjlVaGs3TjNiSmxtZng2UFVzTTVIQ3lNTnFqZmV3RzRnOW1iQlZwNVFaSEVHU3U1cGJFczNmbTZnR0p4SUE?oc=5",
+              "title": "Invitation: Webinar “European due diligence legislation & the role of the German Council Presidency” - Thu 11/6, 15:30 - 17 CEST - Sven Giegold",
+              "summary": null,
+              "timestamp": "2020-06-19T07:00:00.000Z",
+              "foundAt": "2026-12-31T05:48:18.445Z",
+              "location": null,
+              "category": "Regulatory / Compliance Risk",
+              "severity": "low",
+              "source": "Sven Giegold",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBNExaVkVfSWsxV1JiVmswY0h1dm15SDlLdjlVaGs3TjNiSmxtZng2UFVzTTVIQ3lNTnFqZmV3RzRnOW1iQlZwNVFaSEVHU3U1cGJFczNmbTZnR0p4SUE?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMWQ2MDlCQ0pzVW0xeHJQQk5lOEpxVHNaLXlSOGp1cWh0LVhQYWRCNFdiLWVZa1FnLXBiX2xyRjhYalczSjZ0bHpyUVdJdWp0dmRHbDN2MUNWeW1MS1l2LTV2eHlTenRNa3M1NHlSRHpqbFFPUEItakpDbWh3ajBLcy1feUpLVkE?oc=5",
+              "title": "Forto beantragt Insolvenz und sucht Investoren - Loginfo24",
+              "summary": null,
+              "timestamp": "2026-12-17T09:50:00.000Z",
+              "foundAt": "2026-12-30T23:26:41.971Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "Loginfo24",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMWQ2MDlCQ0pzVW0xeHJQQk5lOEpxVHNaLXlSOGp1cWh0LVhQYWRCNFdiLWVZa1FnLXBiX2xyRjhYalczSjZ0bHpyUVdJdWp0dmRHbDN2MUNWeW1MS1l2LTV2eHlTenRNa3M1NHlSRHpqbFFPUEItakpDbWh3ajBLcy1feUpLVkE?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
+            {
+              "id": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU2haM2o5d1U4cEZpd3llUThxQzhNT0hFLXFlNHhBT0pwNC1ReGgxc0M1M2dCVGhIdkNNVEktNXJXMzVXamtTenlhOFdid1lzUFEyTmVDTlZjaEJwVG5nU1lxN1FNM3Fhb041VVZMWFVhT0ozdXRwSnByTnJkQWk5VEd0Z0FVTHpiRUZYZjQ4T0I0VHVSQzJsSUlwbUxDbVJOa21oNm9QeTByYl9YTnpRa1JqR3dzMG4zTXFNeVRoajFpdDVHNVVTa3p1aTZzamtCdUxDSERHekVRemI0V2UxaTRLdlY3VkRnd3d5bXp5Zm5KLWlKVjBYbUg1QQ?oc=5",
+              "title": "Insolvenzwelle im Transportwesen: Europa erreicht einen 13-Jahres-Höchststand bei Insolvenzen. Was bedeutet das für Ihre Geschäftspartner? - Eurodebt.eu",
+              "summary": null,
+              "timestamp": "2026-10-30T07:00:00.000Z",
+              "foundAt": "2026-12-30T23:26:41.971Z",
+              "location": null,
+              "category": "Corporate Insolvency",
+              "severity": "high",
+              "source": "Eurodebt.eu",
+              "links": [
+                {
+                  "label": "Open original source",
+                  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU2haM2o5d1U4cEZpd3llUThxQzhNT0hFLXFlNHhBT0pwNC1ReGgxc0M1M2dCVGhIdkNNVEktNXJXMzVXamtTenlhOFdid1lzUFEyTmVDTlZjaEJwVG5nU1lxN1FNM3Fhb041VVZMWFVhT0ozdXRwSnByTnJkQWk5VEd0Z0FVTHpiRUZYZjQ4T0I0VHVSQzJsSUlwbUxDbVJOa21oNm9QeTByYl9YTnpRa1JqR3dzMG4zTXFNeVRoajFpdDVHNVVTa3p1aTZzamtCdUxDSERHekVRemI0V2UxaTRLdlY3VkRnd3d5bXp5Zm5KLWlKVjBYbUg1QQ?oc=5"
+                }
+              ],
+              "classification": "REAL_WORLD_SIGNAL"
+            },
             {
               "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR013SVFMZWJETWloUU1hOUR1SlFNMEZfT29SVUw1Y1B0djBVOUczYW5Gc0NiZVJLNmYwbzF3cmVZTDBnYUd6aEJZbnJGNWs5OG56VXFLN1dnX1lRTnJfMWpwVzlDOWpwdldnUlI3Wkx1NVZPUW1rTzMwU1RMbHNYMUt6QjdJaUc2amgxYkVmUXVVU25Nc0RuSEpTQVcwZTJDX3l6OHpZMlJ0LXRLZ3FxQ3ZtOA?oc=5",
               "title": "Cybercriminals exploit remote tools to steal global cargo worth USD $34 billion - SecurityBrief Australia",
@@ -31573,9 +31649,9 @@
       {
         "id": "fraud-watch:briefing",
         "sourceProject": "Fraud Watch",
-        "timestamp": "2026-12-30T17:23:33.901Z",
+        "timestamp": "2026-12-31T17:37:16.543Z",
         "title": "Fraud Watch simulation state changed",
-        "summary": "Synthetic simulation day 99 contains 26 candidate methods of operation and 0 open investigations.",
+        "summary": "Synthetic simulation day 100 contains 26 candidate methods of operation and 2 open investigations.",
         "category": "risk-intelligence",
         "importance": "medium",
         "evidenceType": "SIMULATION",
@@ -31604,22 +31680,22 @@
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/dashboard-summary.json",
             "https://raw.githubusercontent.com/Jeevan-0508/fraud-watch/main/data/world-state.json"
           ],
-          "retrievedAt": "2026-12-30T17:23:33.901Z",
+          "retrievedAt": "2026-12-31T17:37:16.543Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp simulation day 99, 06:00:00",
+          "freshness": "source timestamp simulation day 100, 06:00:00",
           "changedRecords": [
-            "MO-0177",
-            "MO-0176"
+            "MO-0178",
+            "MO-0179"
           ]
         },
         "details": {
           "simulation": {
-            "day": 99,
+            "day": 100,
             "timeOfDay": "06:00:00",
-            "activeSignals": 6,
-            "openInvestigations": 0,
-            "totalCases": 177
+            "activeSignals": 1,
+            "openInvestigations": 2,
+            "totalCases": 179
           },
           "candidates": [
             {
@@ -31754,161 +31830,6 @@
             }
           ],
           "methods": [
-            {
-              "id": "MO-0166",
-              "status": "DISMISSED",
-              "classification": "POTENTIAL_NEW_MO",
-              "confidenceBand": "MINIMAL",
-              "noveltyScore": 82,
-              "signature": "DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
-              "entities": {
-                "truckId": "TRU-014",
-                "driverId": "DRI-013",
-                "trailerId": "TRA-023",
-                "carrierId": "CAR-008",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 7835100,
-                  "type": "DUPLICATE_ASSET_ID"
-                },
-                {
-                  "t": 7838108,
-                  "type": "UNEXPECTED_STOP"
-                },
-                {
-                  "t": 7838400,
-                  "type": "STAGED_BREAKDOWN"
-                },
-                {
-                  "t": 7839820,
-                  "type": "HANDOVER_GAP"
-                },
-                {
-                  "t": 7839900,
-                  "type": "FALSE_MILESTONE_STAMP"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-005320",
-                  "signalType": "DUPLICATE_ASSET_ID",
-                  "contribution": 2,
-                  "reliability": 0.65,
-                  "at": 7835100,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-005323",
-                  "signalType": "UNEXPECTED_STOP",
-                  "contribution": 0.6,
-                  "reliability": 0.6,
-                  "at": 7838108,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-005322",
-                  "signalType": "STAGED_BREAKDOWN",
-                  "contribution": 1,
-                  "reliability": 0.5,
-                  "at": 7838400,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-005326",
-                  "signalType": "HANDOVER_GAP",
-                  "contribution": 1.1,
-                  "reliability": 0.55,
-                  "at": 7839820,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-005325",
-                  "signalType": "FALSE_MILESTONE_STAMP",
-                  "contribution": 1.7,
-                  "reliability": 0.55,
-                  "at": 7839900,
-                  "facilityId": null,
-                  "facilityName": null
-                }
-              ]
-            },
-            {
-              "id": "MO-0167",
-              "status": "DISMISSED",
-              "classification": "KNOWN_MO",
-              "confidenceBand": "MINIMAL",
-              "noveltyScore": 10,
-              "signature": "CARRIER_UNRESPONSIVE+EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
-              "entities": {
-                "truckId": "TRU-019",
-                "driverId": "DRI-019",
-                "trailerId": "TRA-033",
-                "carrierId": "CAR-007",
-                "facilityId": null
-              },
-              "timeline": [
-                {
-                  "t": 7857900,
-                  "type": "CARRIER_UNRESPONSIVE"
-                },
-                {
-                  "t": 7858523,
-                  "type": "MANIFEST_CHANGED"
-                },
-                {
-                  "t": 7858800,
-                  "type": "EQUIPMENT_CARRIER_MISMATCH"
-                },
-                {
-                  "t": 7862400,
-                  "type": "GPS_SIGNAL_LOST"
-                }
-              ],
-              "evidence": [
-                {
-                  "signalId": "SIG-005346",
-                  "signalType": "CARRIER_UNRESPONSIVE",
-                  "contribution": 1,
-                  "reliability": 0.5,
-                  "at": 7857900,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-005348",
-                  "signalType": "MANIFEST_CHANGED",
-                  "contribution": 1.3,
-                  "reliability": 0.65,
-                  "at": 7858523,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-005347",
-                  "signalType": "EQUIPMENT_CARRIER_MISMATCH",
-                  "contribution": 2.1,
-                  "reliability": 0.7,
-                  "at": 7858800,
-                  "facilityId": null,
-                  "facilityName": null
-                },
-                {
-                  "signalId": "SIG-005352",
-                  "signalType": "GPS_SIGNAL_LOST",
-                  "contribution": 1.2,
-                  "reliability": 0.6,
-                  "at": 7862400,
-                  "facilityId": "FAC-009",
-                  "facilityName": "Inland Depot Sud"
-                }
-              ]
-            },
             {
               "id": "MO-0168",
               "status": "DISMISSED",
@@ -32618,6 +32539,109 @@
                   "facilityName": null
                 }
               ]
+            },
+            {
+              "id": "MO-0178",
+              "status": "NEW",
+              "classification": "KNOWN_MO",
+              "confidenceBand": "MINIMAL",
+              "noveltyScore": 28,
+              "signature": "ROUTE_DEVIATION+SEAL_MISMATCH",
+              "entities": {
+                "truckId": "TRU-017",
+                "driverId": "DRI-009",
+                "trailerId": "TRA-025",
+                "carrierId": "CAR-005",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 8539800,
+                  "type": "SEAL_MISMATCH"
+                },
+                {
+                  "t": 8545200,
+                  "type": "ROUTE_DEVIATION"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-005803",
+                  "signalType": "SEAL_MISMATCH",
+                  "contribution": 2.3,
+                  "reliability": 0.75,
+                  "at": 8539800,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-005807",
+                  "signalType": "ROUTE_DEVIATION",
+                  "contribution": 1.4,
+                  "reliability": 0.7,
+                  "at": 8545200,
+                  "facilityId": "FAC-010",
+                  "facilityName": "East Gate"
+                }
+              ]
+            },
+            {
+              "id": "MO-0179",
+              "status": "NEW",
+              "classification": "KNOWN_MO",
+              "confidenceBand": "MINIMAL",
+              "noveltyScore": 5,
+              "signature": "CARRIER_UNRESPONSIVE+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
+              "entities": {
+                "truckId": "TRU-023",
+                "driverId": "DRI-004",
+                "trailerId": "TRA-005",
+                "carrierId": "CAR-007",
+                "facilityId": null
+              },
+              "timeline": [
+                {
+                  "t": 8556764,
+                  "type": "HANDOVER_GAP"
+                },
+                {
+                  "t": 8556900,
+                  "type": "FALSE_MILESTONE_STAMP"
+                },
+                {
+                  "t": 8557800,
+                  "type": "CARRIER_UNRESPONSIVE"
+                }
+              ],
+              "evidence": [
+                {
+                  "signalId": "SIG-005812",
+                  "signalType": "HANDOVER_GAP",
+                  "contribution": 1.1,
+                  "reliability": 0.55,
+                  "at": 8556764,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-005811",
+                  "signalType": "FALSE_MILESTONE_STAMP",
+                  "contribution": 1.7,
+                  "reliability": 0.55,
+                  "at": 8556900,
+                  "facilityId": null,
+                  "facilityName": null
+                },
+                {
+                  "signalId": "SIG-005814",
+                  "signalType": "CARRIER_UNRESPONSIVE",
+                  "contribution": 1,
+                  "reliability": 0.5,
+                  "at": 8557800,
+                  "facilityId": null,
+                  "facilityName": null
+                }
+              ]
             }
           ],
           "label": "SYNTHETIC SIMULATION — not real-world fraud cases"
@@ -32627,11 +32651,11 @@
       {
         "id": "shadow-network:briefing",
         "sourceProject": "Shadow Network",
-        "timestamp": "2026-12-30T17:23:33.901Z",
+        "timestamp": "2026-12-31T17:37:16.543Z",
         "title": "Shadow Network synthetic snapshot changed",
-        "summary": "Synthetic network day 100 was refreshed: 1 incident and 1 verdict are recorded in the latest state.",
+        "summary": "Synthetic network day 101 was refreshed: 0 incidents and 0 verdicts are recorded in the latest state.",
         "category": "risk-intelligence",
-        "importance": "medium",
+        "importance": "low",
         "evidenceType": "SIMULATION",
         "sourceType": "SYNTHETIC",
         "links": [
@@ -32652,59 +32676,19 @@
           "sourceUrls": [
             "https://raw.githubusercontent.com/Jeevan-0508/shadow-network/main/data/latest.json"
           ],
-          "retrievedAt": "2026-12-30T17:23:33.901Z",
+          "retrievedAt": "2026-12-31T17:37:16.543Z",
           "status": "SIMULATED",
           "origin": "GitHub raw snapshot",
-          "freshness": "source timestamp 2026-12-30T10:55:29.347Z",
+          "freshness": "source timestamp 2026-12-31T11:15:03.567Z",
           "changedRecords": [
             "snapshot"
           ]
         },
         "details": {
-          "day": 100,
-          "generatedAt": "2026-12-30T10:55:29.347Z",
-          "incidents": [
-            {
-              "id": "INC-100-1",
-              "day": 100,
-              "kind": "anomaly",
-              "severity": "low",
-              "carrierIds": [
-                "CAR-0107"
-              ],
-              "laneId": "LN-010",
-              "groundTruthFraud": false,
-              "causalTrace": [
-                "Carrier CAR-0107 legitimacy 81.3 is well above the corruption threshold.",
-                "A one-off operational anomaly on lane LN-010 tripped a detection rule with no corroborating signal."
-              ]
-            }
-          ],
-          "verdicts": [
-            {
-              "event": {
-                "id": "INC-100-1",
-                "day": 100,
-                "kind": "anomaly",
-                "severity": "low",
-                "carrierIds": [
-                  "CAR-0107"
-                ],
-                "laneId": "LN-010",
-                "groundTruthFraud": false,
-                "causalTrace": [
-                  "Carrier CAR-0107 legitimacy 81.3 is well above the corruption threshold.",
-                  "A one-off operational anomaly on lane LN-010 tripped a detection rule with no corroborating signal."
-                ]
-              },
-              "verdict": {
-                "eventId": "INC-100-1",
-                "decision": "clear",
-                "confidence": 0.88,
-                "reasoning": "CAR-0107 shows an average legitimacy signal of 81.3 on a low severity flag. Recommending clear."
-              }
-            }
-          ],
+          "day": 101,
+          "generatedAt": "2026-12-31T11:15:03.567Z",
+          "incidents": [],
+          "verdicts": [],
           "carrierCount": 120,
           "relationshipCount": 0,
           "label": "SYNTHETIC SIMULATION — not real carrier-network intelligence"
